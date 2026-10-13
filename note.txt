@@ -1,0 +1,87 @@
+following important feature are :-
+
+ram / RAM Ram 
+website
+storage / 
+backup
+cdn 
+cpu
+cpanel
+
+
+
+//also handle the true values keys 
+like set :-
+            "5 MariaDB Databases": true,
+            to:
+            MariaDb : 5 
+
+            100GB SSD Space
+            to 
+            storage : 100gb
+
+
+
+requirements:-
+questions:- 
+    types:- wordpress, ecommerce, blog, website, web_apps
+    experience:- newbie, handson, experience
+    traffic:- 5k, 20k, 50k, 100k
+    location:- eurpian, north american, south american, asian, soutasain, oceania
+    budget:- $3, $5, etc
+    priority:- ease of use, high performance, 
+    tenure:- 1, 12, 48, etc
+
+
+
+
+common requirements:- free_domain, free_ssl, backups, cdn, email_accounts, websites, web_apps, ai_tools, price, inodes
+
+e-commerce:-  ram             cpu            storage
+    20k         2                2              30
+    50k         4               3                40
+    100k        6               4                50
+    
+
+blog/websites:-         ram             cpu            storage
+    20k         1               1              10
+    50k         1               1                15
+    100k        2               2                20
+
+
+wordpress:-     ram             cpu            storage
+    20k         1               1              10
+    50k         2               2                15
+    100k        3               3                20
+
+
+
+let req = r#"{
+        "types": "wordpress",
+        "experience": "newbie",
+        "traffic": "50k",
+        "location": "european",
+        "budget": "$4",
+        "priority": "high performance",
+        "tenure": 12
+    }"#;
+
+
+
+
+
+
+
+
+fix the prices features for the plans, TMDHosting, Verpex, Fastcomet, Hostinger, NameCheap, StableHost, hostpapa, mochahost
+
+issues:
+hostpapa and hostinger has prices in rupees which is not currently supported
+tmdhosting tenure is just for 2 months and is not normalized
+fastcomet and StableHost doesn't have tenure
+verpex and mochahost price hasn't been extracted
+namecheap prices are nested and not normalized
+
+
+
+the pickprice, is depeneded on tenure, that shouldn't be the case

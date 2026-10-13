@@ -1,0 +1,45 @@
+{
+  "cpu": [
+    "cpu",
+    "cpu cores",
+    "cpu-core",
+    "cpu-cores",
+    "cores",
+    "vcore",
+    "vcores",
+    "vcpu",
+    "virtual cpu"
+  ],
+  "ram": [
+    "ram",
+    "memory",
+    "physical memory"
+  ],
+  "storage": [
+    "storage",
+    "disk space",
+    "disk storage",
+    "ssd storage",
+    "nvme storage",
+    "web space"
+  ],
+  "bandwidth": [
+    "bandwidth",
+    "data transfer",
+    "monthly transfer",
+    "monthly traffic"
+  ],
+  "websites": [
+    "websites",
+    "websites allowed",
+    "website limit",
+    "number of websites",
+    "sites hosted"
+  ],
+  "backup": [
+    "backup",
+    "backups",
+    "automatic backup",
+    "daily backup"
+  ]
+}

@@ -1,0 +1,65 @@
+[
+    {
+        "provider": "Hostinger",
+        "url": "https://www.hostinger.com/in/pricing?plan=shared_and_cloud_grouped_short#compare-table",
+        "output_file": "./scrape/html/hostinger.html"
+    },
+    {
+        "provider": "NameCheap",
+        "url": "https://www.namecheap.com/hosting/shared/",
+        "output_file": "./scrape/html/namecheap.html"
+    },{
+        "provider": "HostArmada",
+        "url": "https://my.hostarmada.com/cart.php?gid=1",
+        "output_file": "./scrape/html/HostArmada.html"
+    },{
+        "provider": "ChemiCloud",
+        "url": "https://chemicloud.com/web-hosting#compare-our-web-hosting-packages",
+        "output_file": "./scrape/html/ChemiCloud.html"
+    },{
+        "provider": "FastComet",
+        "url": "https://www.fastcomet.com/pricing",
+        "output_file": "./scrape/html/FastComet.html"
+    },
+        {
+        "provider": "StableHost",
+        "url": "https://www.stablehost.com/web-hosting.php",
+        "output_file": "./scrape/html/StableHost.html",
+        "field_mapping": {
+
+    "plan_name": ".package-head h4",
+
+    "price": ".orignal-price strong",
+
+    "old_price" : ".off-plan-price",
+
+    "renewal_price": ".plan-price-box p span",
+
+    "features": ".large-only"
+}
+    },{
+        "provider": "ScalaHosting",
+        "url": "https://www.scalahosting.com/web-hosting-for-small-business.html",
+        "output_file": "./scrape/html/ScalaHosting.html"
+    },{
+        "provider": "MochaHost",
+        "url": "https://mochahost.com/web-hosting",
+        "output_file": "./scrape/html/MochaHost.html"
+    },{
+        "provider": "Verpex",
+        "url": "https://verpex.com/web-hosting",
+        "output_file": "./scrape/html/Verpex.html"
+    },{
+        "provider": "TMDHosting",
+        "url": "https://www.tmdhosting.com/shared-hosting.html",
+        "output_file": "./scrape/html/TMDHosting.html"
+    },{
+        "provider": "HostPapa",
+        "url": "https://www.hostpapa.in/web-hosting-plan/#detailed-chart",
+        "output_file": "./scrape/html/HostPapa.html"
+    },{
+        "provider": "DreamHost",
+        "url": "https://www.dreamhost.com/hosting/web-hosting/",
+        "output_file": "./scrape/html/DreamHost.html"
+    }
+]

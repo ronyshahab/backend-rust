@@ -1,0 +1,1826 @@
+[
+  {
+    "provider_name": "MochaHost",
+    "plans": [
+      {
+        "plan_name": "Soho",
+        "price": null,
+        "old_price": null,
+        "renewal_price": null,
+        "features": {
+          "Website": "1",
+          "NVMe SSD Storage": "30GB",
+          "Bandwidth": "Unlimited",
+          "vCPU Core": "1",
+          "Virtual Memory": "1GB",
+          "Web Server": "LiteSpeed",
+          "Control Panel": "cPanel",
+          "+7 Location Choices": "USIndia",
+          "Security Protection": "Imunify360",
+          "SSL Certificates": "Free",
+          "Migrations": "Free",
+          "Weekly Backups": "Free",
+          "Domain Name (paid extra)": false,
+          "Premium Daily Backups": false
+        }
+      },
+      {
+        "plan_name": "Business",
+        "price": null,
+        "old_price": null,
+        "renewal_price": null,
+        "features": {
+          "Websites": "Unlimited",
+          "NVMe SSD Storage": "50GB",
+          "Bandwidth": "Unlimited",
+          "vCPU Core": "1",
+          "Virtual Memory": "1GB",
+          "Web Server": "LiteSpeed",
+          "Control Panel": "cPanel",
+          "+7 Location Choices": "USIndia",
+          "Security Protection": "Imunify360",
+          "SSL Certificates": "Free",
+          "Migrations": "Free",
+          "Weekly Backups": "Free",
+          "Domain Name": "Free",
+          "Premium Daily Backups": false
+        }
+      },
+      {
+        "plan_name": "Mocha",
+        "price": null,
+        "old_price": null,
+        "renewal_price": null,
+        "features": {
+          "Websites": "Unlimited",
+          "NVMe SSD Storage": "100GB",
+          "Bandwidth": "Unlimited",
+          "vCPU Cores": "2",
+          "Virtual Memory": "4GB",
+          "Web Server": "LiteSpeed",
+          "Control Panel": "cPanel",
+          "+7 Location Choices": "USIndia",
+          "Security Protection": "Imunify360",
+          "SSL Certificates": "Free",
+          "Migrations": "Free",
+          "Weekly Backups": "Free",
+          "Domain Name": "Free",
+          "Premium Daily Backups": false
+        }
+      },
+      {
+        "plan_name": "Ultimate",
+        "price": null,
+        "old_price": null,
+        "renewal_price": null,
+        "features": {
+          "Websites": "Unlimited",
+          "NVMe SSD Storage": "Unlimited",
+          "Bandwidth": "Unlimited",
+          "vCPU Cores": "3",
+          "Virtual Memory": "5GB",
+          "Web Server": "LiteSpeed",
+          "Control Panel": "cPanel",
+          "+7 Location Choices": "USIndia",
+          "Security Protection": "Imunify360",
+          "SSL Certificates": "Free",
+          "Migrations": "Free",
+          "Weekly Backups": "Free",
+          "Domain Name": "Free",
+          "Premium Daily Backups": "Free"
+        }
+      }
+    ]
+  },
+  {
+    "provider_name": "Verpex",
+    "plans": [
+      {
+        "plan_name": "Bronze",
+        "price": [
+          {
+            "tenure": "Monthly",
+            "price": null
+          },
+          {
+            "tenure": "12 Months - Best value",
+            "price": null
+          },
+          {
+            "tenure": "36 Months",
+            "price": null
+          }
+        ],
+        "old_price": null,
+        "renewal_price": null,
+        "features": {
+          "1 Website": true,
+          "Unlimited Bandwidth": true,
+          "30 GB NVMe SSD Disk Space": true,
+          "1-click WordPress Installation": true,
+          "*Free Domain Registration/Transfer": true,
+          "Free SSL Certificates": true,
+          "Free Migrations": true,
+          "Free Daily Backups ($21.06 value)": true,
+          "LiteSpeed Webserver": true,
+          "cPanel Control Panel": true,
+          "30 Day Money Back Guarantee": true
+        }
+      },
+      {
+        "plan_name": "Silver",
+        "price": [
+          {
+            "tenure": "Monthly",
+            "price": null
+          },
+          {
+            "tenure": "12 Months - Best value",
+            "price": null
+          },
+          {
+            "tenure": "36 Months",
+            "price": null
+          }
+        ],
+        "old_price": null,
+        "renewal_price": null,
+        "features": {
+          "100 Websites": true,
+          "Unlimited Bandwidth": true,
+          "50GB NVMe SSD disk space": true,
+          "1-click WordPress Installation": true,
+          "*Free Domain Registration/Transfer": true,
+          "Free SSL Certificates": true,
+          "Free Migrations": true,
+          "Free Daily Backups ($21.06 value)": true,
+          "LiteSpeed Webserver": true,
+          "cPanel Control Panel": true,
+          "30 Day Money Back Guarantee": true
+        }
+      },
+      {
+        "plan_name": "Gold",
+        "price": [
+          {
+            "tenure": "Monthly",
+            "price": null
+          },
+          {
+            "tenure": "12 Months - Best value",
+            "price": null
+          },
+          {
+            "tenure": "36 Months",
+            "price": null
+          }
+        ],
+        "old_price": null,
+        "renewal_price": null,
+        "features": {
+          "Unlimited Websites": true,
+          "Unlimited Bandwidth": true,
+          "100GB NVMe SSD disk space": true,
+          "1-click WordPress Installation": true,
+          "*Free Domain Registration/Transfer": true,
+          "Free SSL Certificates": true,
+          "Free Migrations": true,
+          "Free Daily Backups ($21.06 value)": true,
+          "LiteSpeed Webserver": true,
+          "cPanel Control Panel": true,
+          "30 Day Money Back Guarantee": true
+        }
+      }
+    ]
+  },
+  {
+    "provider_name": "NameCheap",
+    "plans": [
+      {
+        "plan_name": "Stellar",
+        "price": {
+          "plan_name": "Stellar",
+          "prices": [
+            {
+              "tenure": "Monthly",
+              "price": "$5.88/mo"
+            },
+            {
+              "tenure": "Yearly",
+              "price": "$2.28/mo"
+            },
+            {
+              "tenure": "Bi-yearly",
+              "price": "$1.88/mo"
+            }
+          ]
+        },
+        "features": {}
+      },
+      {
+        "plan_name": "Stellar Plus",
+        "price": {
+          "plan_name": "Stellar Plus",
+          "prices": [
+            {
+              "tenure": "Monthly",
+              "price": "$7.88/mo"
+            },
+            {
+              "tenure": "Yearly",
+              "price": "$2.98/mo"
+            },
+            {
+              "tenure": "Bi-yearly",
+              "price": "$2.28/mo"
+            }
+          ]
+        },
+        "features": {}
+      },
+      {
+        "plan_name": "Stellar Business",
+        "price": {
+          "plan_name": "Stellar Business",
+          "prices": [
+            {
+              "tenure": "Monthly",
+              "price": "$11.88/mo"
+            },
+            {
+              "tenure": "Yearly",
+              "price": "$4.98/mo"
+            },
+            {
+              "tenure": "Bi-yearly",
+              "price": "$4.48/mo"
+            }
+          ]
+        },
+        "features": {}
+      }
+    ]
+  },
+  {
+    "provider_name": "HostArmada",
+    "plans": [
+      {
+        "plan_name": "Start Dock",
+        "price": [
+          {
+            "tenure": "Triennially",
+            "price": "$ 1.99/mo"
+          },
+          {
+            "tenure": "Biennially",
+            "price": "$ 2.19/mo"
+          },
+          {
+            "tenure": "Annually",
+            "price": "$ 2.39/mo"
+          },
+          {
+            "tenure": "Monthly",
+            "price": "$ 12.95/mo"
+          }
+        ],
+        "features": {
+          "storage": "15 GB NVMe Storage",
+          "cpu": "2 Cores CPU",
+          "ram": "2 GB RAM",
+          "websites": "1 Website(s)",
+          "free_ssl": "FREE SSL for all Websites",
+          "default_hosting_features": "Default Hosting Features",
+          "launch_features": "Prepare for Launch Features",
+          "backups": "7 Daily Backups",
+          "speed_reaper": "Speed Reaper Features",
+          "dynamic_caching": "Dynamic Caching",
+          "malware_scan": "Malware Scan",
+          "malware_removal": "Malware Removal",
+          "waf_ip_firewall": "WAF & IP Firewall"
+        }
+      },
+      {
+        "plan_name": "Web Warp",
+        "price": [
+          {
+            "tenure": "Triennially",
+            "price": "$ 3.29/mo"
+          },
+          {
+            "tenure": "Biennially",
+            "price": "$ 3.51/mo"
+          },
+          {
+            "tenure": "Annually",
+            "price": "$ 3.73/mo"
+          },
+          {
+            "tenure": "Monthly",
+            "price": "$ 19.75/mo"
+          }
+        ],
+        "features": {
+          "storage": "30 GB NVMe Storage",
+          "cpu": "4 Cores CPU",
+          "ram": "4 GB RAM",
+          "websites": "Unlimited Website(s)",
+          "free_ssl": "FREE SSL for all Websites",
+          "default_hosting_features": "Default Hosting Features",
+          "launch_features": "Prepare for Launch Features",
+          "backups": "14 Daily Backups",
+          "speed_reaper": "Speed Reaper Features",
+          "dynamic_caching": "Dynamic Caching",
+          "malware_scan": "Malware Scan",
+          "malware_removal": "Malware Removal",
+          "waf_ip_firewall": "WAF & IP Firewall"
+        }
+      },
+      {
+        "plan_name": "Speed Reaper",
+        "price": [
+          {
+            "tenure": "Triennially",
+            "price": "$ 3.95/mo"
+          },
+          {
+            "tenure": "Biennially",
+            "price": "$ 4.17/mo"
+          },
+          {
+            "tenure": "Annually",
+            "price": "$ 4.39/mo"
+          },
+          {
+            "tenure": "Monthly",
+            "price": "$ 23.05/mo"
+          }
+        ],
+        "features": {
+          "storage": "40 GB NVMe Storage",
+          "cpu": "6 Cores CPU",
+          "ram": "6 GB RAM",
+          "websites": "Unlimited Website(s)",
+          "free_ssl": "FREE SSL for all Websites",
+          "default_hosting_features": "Default Hosting Features",
+          "launch_features": "Prepare for Launch Features",
+          "backups": "21 Daily Backups",
+          "speed_reaper": "Speed Reaper Features",
+          "dynamic_caching": "Dynamic Caching",
+          "malware_scan": "Malware Scan",
+          "malware_removal": "Malware Removal",
+          "waf_ip_firewall": "WAF & IP Firewall"
+        }
+      }
+    ]
+  },
+  {
+    "provider_name": "StableHost",
+    "plans": [
+      {
+        "plan_name": "MINI",
+        "old_price": "$2.11",
+        "renewal_price": null,
+        "features": {
+          "1 Month Renewal Pricing": "-",
+          "12 Month Renewal Pricing": "$ 2.11 / month",
+          "Disk Space": "5GB",
+          "Bandwidth": "500GB",
+          "Websites": "1",
+          "SiteBuilder": true,
+          "Support Methods": "24/7/365 ( Email, Chat )",
+          "VIP Support": false,
+          "Accounts Per Server": "500",
+          "Max Files (INodes)": "150,000",
+          "CPU": "1 Full CPU Core",
+          "MySQL Connections": "-",
+          "SLA": "99.9%",
+          "Script Troubleshooting": false,
+          "Hacked / Compromised Repair": false,
+          "Spam Filtering": true,
+          "DDoS Protection - 2Gbit/s": true
+        },
+        "price": "1.58"
+      },
+      {
+        "plan_name": "STARTER",
+        "old_price": "$12.71",
+        "renewal_price": null,
+        "features": {
+          "1 Month Renewal Pricing": "$ 12.71 / month",
+          "12 Month Renewal Pricing": "$ 12.71 / month",
+          "Disk Space": "Unlimited",
+          "Bandwidth": "Unlimited",
+          "Websites": "1",
+          "SiteBuilder": true,
+          "Support Methods": "24/7/365 ( Email, Chat )",
+          "VIP Support": false,
+          "Accounts Per Server": "500",
+          "Max Files (INodes)": "250,000",
+          "CPU": "1 Full CPU Core",
+          "MySQL Connections": "25",
+          "SLA": "99.9%",
+          "Script Troubleshooting": false,
+          "Hacked / Compromised Repair": false,
+          "Spam Filtering": true,
+          "DDoS Protection - 2Gbit/s": true
+        },
+        "price": "6.35"
+      },
+      {
+        "plan_name": "PRO",
+        "old_price": "$20.13",
+        "renewal_price": null,
+        "features": {
+          "1 Month Renewal Pricing": "$ 20.13 / month",
+          "12 Month Renewal Pricing": "$ 20.13 / month",
+          "Disk Space": "Unlimited",
+          "Bandwidth": "Unlimited",
+          "Websites": "Unlimited",
+          "SiteBuilder": true,
+          "Support Methods": "24/7/365 ( Email, Chat )",
+          "VIP Support": false,
+          "Accounts Per Server": "500",
+          "Max Files (INodes)": "250,000",
+          "CPU": "1 Full CPU Core",
+          "MySQL Connections": "25",
+          "SLA": "99.9%",
+          "Script Troubleshooting": false,
+          "Hacked / Compromised Repair": false,
+          "Spam Filtering": true,
+          "DDoS Protection - 2Gbit/s": true
+        },
+        "price": "10.06"
+      },
+      {
+        "plan_name": "PLATINUM",
+        "old_price": null,
+        "renewal_price": null,
+        "features": {
+          "1 Month Renewal Pricing": "$ 46.51 / month",
+          "12 Month Renewal Pricing": "$ 46.51 / month",
+          "Disk Space": "Unlimited",
+          "Bandwidth": "Unlimited",
+          "Websites": "Unlimited",
+          "SiteBuilder": true,
+          "Support Methods": "24/7/365 ( Email, Chat )",
+          "VIP Support": true,
+          "Accounts Per Server": "50",
+          "Max Files (INodes)": "500,000",
+          "CPU": "2 Full CPU Cores",
+          "MySQL Connections": "50",
+          "SLA": "99.99%",
+          "Script Troubleshooting": true,
+          "Hacked / Compromised Repair": true,
+          "Spam Filtering": true,
+          "DDoS Protection - 2Gbit/s": true
+        },
+        "price": "46.51"
+      }
+    ]
+  },
+  {
+    "provider_name": "TMDHosting",
+    "plans": [
+      {
+        "plan_name": "Starter",
+        "price": [
+          {
+            "tenure": "Paid Triennially. Save 20%!",
+            "price": "$9.52/mo",
+            "old_price": "$11.90/mo"
+          }
+        ],
+        "features": {
+          "1 Website": true,
+          "50GB SSD Space": true,
+          "Standard Performance": true,
+          "Free SSL Certificates": true,
+          "No Backups": false
+        },
+        "common_features": {
+          "Essentials": {
+            "Free Website Transfer": true,
+            "LiteSpeed Web Server": true,
+            "Unlimited Email Accounts": true,
+            "24/7/365 Premium Support": true,
+            "99.9% Uptime Guarantee": true,
+            "Free cPanel": true
+          },
+          "Package details": {
+            "SpamExperts Mail Filter": true,
+            "Multiple Server Locations": true,
+            "Unlimited Sub & Parked Domains": true,
+            "5 MariaDB Databases": true,
+            "Premium Caching": true,
+            "CloudLinux Powered Servers": true,
+            "Softaculous Autoinstaller": true,
+            "Free CloudFlare CDN": true,
+            "No Contract": true
+          },
+          "Security Solutions": {
+            "Hardware Redundancy": true,
+            "Power Redundancy": true,
+            "In-house Server Monitoring": true,
+            "Reinforced DDoS Protection": true,
+            "Proactive Updates and Patches": true,
+            "Malware Scanning": true,
+            "Web Firewall": true
+          },
+          "Support Center": {
+            "24/7/365 Premium Support": true,
+            "15 Minutes Response Time": true,
+            "Free Script Installations": true,
+            "Free Module Installations": true,
+            "Free Template Installations": true,
+            "Text & Video Tutorials": true
+          },
+          "Development Resources": {
+            "Latest PHP 8": true,
+            "Legacy Versions PHP 5, PHP 7": true,
+            "SSH and SFTP Access": true,
+            "MariaDB 10.6": true,
+            "phpMyAdmin": true,
+            "Unlimited FTP Accounts": true,
+            "HTTP/2 enabled servers": true
+          }
+        }
+      },
+      {
+        "plan_name": "Business",
+        "price": [
+          {
+            "tenure": "Paid Triennially. Save 20%!",
+            "price": "$12.72/mo",
+            "old_price": "$15.90/mo"
+          }
+        ],
+        "features": {
+          "Unlimited Websites": true,
+          "100GB SSD Space": true,
+          "Performance x2": true,
+          "Free SSL Certificates": true,
+          "30 Backup Copies": true
+        },
+        "common_features": {
+          "Essentials": {
+            "Free Website Transfer": true,
+            "LiteSpeed Web Server": true,
+            "Unlimited Email Accounts": true,
+            "24/7/365 Premium Support": true,
+            "99.9% Uptime Guarantee": true,
+            "Free cPanel": true
+          },
+          "Package details": {
+            "SpamExperts Mail Filter": true,
+            "Multiple Server Locations": true,
+            "Unlimited Sub & Parked Domains": true,
+            "5 MariaDB Databases": true,
+            "Premium Caching": true,
+            "CloudLinux Powered Servers": true,
+            "Softaculous Autoinstaller": true,
+            "Free CloudFlare CDN": true,
+            "No Contract": true
+          },
+          "Security Solutions": {
+            "Hardware Redundancy": true,
+            "Power Redundancy": true,
+            "In-house Server Monitoring": true,
+            "Reinforced DDoS Protection": true,
+            "Proactive Updates and Patches": true,
+            "Malware Scanning": true,
+            "Web Firewall": true
+          },
+          "Support Center": {
+            "24/7/365 Premium Support": true,
+            "15 Minutes Response Time": true,
+            "Free Script Installations": true,
+            "Free Module Installations": true,
+            "Free Template Installations": true,
+            "Text & Video Tutorials": true
+          },
+          "Development Resources": {
+            "Latest PHP 8": true,
+            "Legacy Versions PHP 5, PHP 7": true,
+            "SSH and SFTP Access": true,
+            "MariaDB 10.6": true,
+            "phpMyAdmin": true,
+            "Unlimited FTP Accounts": true,
+            "HTTP/2 enabled servers": true
+          }
+        }
+      },
+      {
+        "plan_name": "Enterprise",
+        "price": [
+          {
+            "tenure": "Paid Triennially. Save 20%!",
+            "price": "$19.12/mo",
+            "old_price": "$23.90/mo"
+          }
+        ],
+        "features": {
+          "Unlimited Websites": true,
+          "Unlimited SSD Space": true,
+          "Performance x4": true,
+          "Free SSL Certificates": true,
+          "30 Backup Copies": true
+        },
+        "common_features": {
+          "Essentials": {
+            "Free Website Transfer": true,
+            "LiteSpeed Web Server": true,
+            "Unlimited Email Accounts": true,
+            "24/7/365 Premium Support": true,
+            "99.9% Uptime Guarantee": true,
+            "Free cPanel": true
+          },
+          "Package details": {
+            "SpamExperts Mail Filter": true,
+            "Multiple Server Locations": true,
+            "Unlimited Sub & Parked Domains": true,
+            "5 MariaDB Databases": true,
+            "Premium Caching": true,
+            "CloudLinux Powered Servers": true,
+            "Softaculous Autoinstaller": true,
+            "Free CloudFlare CDN": true,
+            "No Contract": true
+          },
+          "Security Solutions": {
+            "Hardware Redundancy": true,
+            "Power Redundancy": true,
+            "In-house Server Monitoring": true,
+            "Reinforced DDoS Protection": true,
+            "Proactive Updates and Patches": true,
+            "Malware Scanning": true,
+            "Web Firewall": true
+          },
+          "Support Center": {
+            "24/7/365 Premium Support": true,
+            "15 Minutes Response Time": true,
+            "Free Script Installations": true,
+            "Free Module Installations": true,
+            "Free Template Installations": true,
+            "Text & Video Tutorials": true
+          },
+          "Development Resources": {
+            "Latest PHP 8": true,
+            "Legacy Versions PHP 5, PHP 7": true,
+            "SSH and SFTP Access": true,
+            "MariaDB 10.6": true,
+            "phpMyAdmin": true,
+            "Unlimited FTP Accounts": true,
+            "HTTP/2 enabled servers": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "provider_name": "FastComet",
+    "plans": [
+      {
+        "plan_name": "Starter",
+        "renewal_price": "$9.95",
+        "price": "$1.99",
+        "features": {
+          "compareTablePlansHeader": "Starter $1.99/mo START NOW",
+          "Websites": "1",
+          "SSD-Storage": "10 GB",
+          "Traffic": "20480 ?",
+          "Unique-Visits": "~ 10 000",
+          "Free-Domain-Transfer": false,
+          "Custom-Optimized-Server-Setup": true,
+          "Guaranteed-Resources": true,
+          "CPU": "1 Cores",
+          "RAM": "1 GB",
+          "Resource-Quotas": "Starter",
+          "Immediate-Account-Setup": true,
+          "Free-Website-Transfer": "1",
+          "Multiple-Server-Locations": true,
+          "Money-Back": true
+        }
+      },
+      {
+        "plan_name": "Essential",
+        "renewal_price": "$12.95",
+        "price": "$2.99",
+        "features": {
+          "compareTablePlansHeader": "Essential $2.99/mo START NOW",
+          "Websites": "1",
+          "SSD-Storage": "20 GB",
+          "Traffic": "35840 ?",
+          "Unique-Visits": "~ 25 000",
+          "Free-Domain-Transfer": true,
+          "Custom-Optimized-Server-Setup": true,
+          "Guaranteed-Resources": true,
+          "CPU": "2 Cores",
+          "RAM": "2 GB",
+          "Resource-Quotas": "Essential",
+          "Immediate-Account-Setup": true,
+          "Free-Website-Transfer": "1",
+          "Multiple-Server-Locations": true,
+          "Money-Back": true
+        }
+      },
+      {
+        "plan_name": "Plus",
+        "renewal_price": "$17.95",
+        "price": "$3.99",
+        "features": {
+          "compareTablePlansHeader": "Plus $3.99/mo START NOW",
+          "Websites": "Unlimited",
+          "SSD-Storage": "30 GB",
+          "Traffic": "66560 ?",
+          "Unique-Visits": "~ 50 000",
+          "Free-Domain-Transfer": true,
+          "Custom-Optimized-Server-Setup": true,
+          "Guaranteed-Resources": true,
+          "CPU": "3 Cores",
+          "RAM": "3 GB",
+          "Resource-Quotas": "Plus",
+          "Immediate-Account-Setup": true,
+          "Free-Website-Transfer": "2",
+          "Multiple-Server-Locations": true,
+          "Money-Back": true
+        }
+      },
+      {
+        "plan_name": "Extra",
+        "renewal_price": "$24.95",
+        "price": "$5.49",
+        "features": {
+          "compareTablePlansHeader": "Extra $5.49/mo START NOW",
+          "Websites": "Unlimited",
+          "SSD-Storage": "40 GB",
+          "Traffic": "97280 ?",
+          "Unique-Visits": "~ 100 000",
+          "Free-Domain-Transfer": true,
+          "Custom-Optimized-Server-Setup": true,
+          "Guaranteed-Resources": true,
+          "CPU": "4 Cores",
+          "RAM": "4 GB",
+          "Resource-Quotas": "Extra",
+          "Immediate-Account-Setup": true,
+          "Free-Website-Transfer": "3",
+          "Multiple-Server-Locations": true,
+          "Money-Back": true
+        }
+      }
+    ]
+  },
+  {
+    "provider_name": "Hostinger",
+    "plans": [
+      {
+        "plan_name": "Single",
+        "prices": [
+          {
+            "tenure": "1 month",
+            "price": "₹399/mo"
+          },
+          {
+            "tenure": "12 months",
+            "price": "₹159/mo"
+          },
+          {
+            "tenure": "24 months",
+            "price": "₹119/mo"
+          },
+          {
+            "tenure": "48 months Best value",
+            "price": "₹69/mo"
+          }
+        ],
+        "features": {
+          "Websites": "1",
+          "GB storage": "10 GB",
+          "Daily backups": false,
+          "Free CDN": false,
+          "WordPress": true,
+          "AI Builder credits": "5",
+          "Web Apps": false,
+          "Free domain": false,
+          "Free domain WHOIS privacy protection value": false,
+          "Mailboxes per website - free for 1 year": false,
+          "Free email marketing": false,
+          "Priority 24/7 expert support": false,
+          "AI tools": false,
+          "AI SEO ready": true,
+          "99.9% uptime guarantee": true,
+          "Global Data Centres": true,
+          "Free automatic website migration": true,
+          "Unlimited free SSL": true,
+          "Files and directories (inodes)": "200 000",
+          "PHP workers": "20",
+          "databases": "2",
+          "Database size": "3 GB",
+          "RAM": "1 GB",
+          "CPU cores": "1",
+          "Unlimited bandwidth": true,
+          "Dedicated IP address": false,
+          "Databases": "2"
+        }
+      },
+      {
+        "plan_name": "Premium",
+        "prices": [
+          {
+            "tenure": "1 month",
+            "price": "₹599/mo"
+          },
+          {
+            "tenure": "12 months",
+            "price": "₹219/mo"
+          },
+          {
+            "tenure": "24 months",
+            "price": "₹179/mo"
+          },
+          {
+            "tenure": "48 months Best value",
+            "price": "₹149/mo"
+          }
+        ],
+        "features": {
+          "Websites": "3",
+          "GB storage": "20 GB",
+          "Daily backups": false,
+          "Free CDN": false,
+          "WordPress": true,
+          "AI Builder credits": "5",
+          "Web Apps": false,
+          "Free domain": true,
+          "Free domain WHOIS privacy protection value": "₹899",
+          "Mailboxes per website - free for 1 year": true,
+          "Free email marketing": false,
+          "Priority 24/7 expert support": false,
+          "AI tools": false,
+          "AI SEO ready": true,
+          "99.9% uptime guarantee": true,
+          "Global Data Centres": true,
+          "Free automatic website migration": true,
+          "Unlimited free SSL": true,
+          "Files and directories (inodes)": "400 000",
+          "PHP workers": "40",
+          "Databases": "10",
+          "Database size": "3 GB",
+          "RAM": "2 GB",
+          "CPU cores": "1",
+          "Unlimited bandwidth": true,
+          "Dedicated IP address": false
+        }
+      },
+      {
+        "plan_name": "Unlimited",
+        "prices": [
+          {
+            "tenure": "1 month",
+            "price": "₹699/mo"
+          },
+          {
+            "tenure": "12 months",
+            "price": "₹379/mo"
+          },
+          {
+            "tenure": "24 months",
+            "price": "₹299/mo"
+          },
+          {
+            "tenure": "48 months Best value",
+            "price": "₹249/mo"
+          }
+        ],
+        "features": {
+          "Websites": "Unlimited",
+          "GB storage": "50 GB",
+          "Daily backups": true,
+          "Free CDN": true,
+          "WordPress": true,
+          "AI Builder credits": "15",
+          "Web Apps": "5",
+          "Free domain": true,
+          "Free domain WHOIS privacy protection value": "₹899",
+          "Mailboxes per website - free for 1 year": "Unlimited",
+          "Free email marketing": true,
+          "Priority 24/7 expert support": true,
+          "AI tools": true,
+          "AI SEO ready": true,
+          "99.9% uptime guarantee": true,
+          "Global Data Centres": true,
+          "Free automatic website migration": true,
+          "Unlimited free SSL": true,
+          "Files and directories (inodes)": "600 000",
+          "PHP workers": "60",
+          "Databases": "150",
+          "Database size": "3 GB",
+          "RAM": "3 GB",
+          "CPU cores": "2",
+          "Unlimited bandwidth": true,
+          "Dedicated IP address": false
+        }
+      },
+      {
+        "plan_name": "Cloud Startup",
+        "prices": [
+          {
+            "tenure": "1 month",
+            "price": "₹1,699/mo"
+          },
+          {
+            "tenure": "12 months",
+            "price": "₹799/mo"
+          },
+          {
+            "tenure": "24 months",
+            "price": "₹699/mo"
+          },
+          {
+            "tenure": "48 months Best value",
+            "price": "₹599/mo"
+          }
+        ],
+        "features": {
+          "Websites": "Unlimited",
+          "GB storage": "100 GB",
+          "Daily backups": true,
+          "Free CDN": true,
+          "WordPress": true,
+          "AI Builder credits": "15",
+          "Web Apps": "10",
+          "Free domain": true,
+          "Free domain WHOIS privacy protection value": "₹899",
+          "Mailboxes per website - free for 1 year": true,
+          "Free email marketing": true,
+          "Priority 24/7 expert support": true,
+          "AI tools": true,
+          "AI SEO ready": true,
+          "99.9% uptime guarantee": true,
+          "Global Data Centres": true,
+          "Free automatic website migration": true,
+          "Unlimited free SSL": true,
+          "Files and directories (inodes)": "2 000 000",
+          "PHP workers": "100",
+          "Databases": "300",
+          "Database size": "6 GB",
+          "RAM": "4 GB",
+          "CPU cores": "4",
+          "Unlimited bandwidth": true,
+          "Dedicated IP address": true
+        }
+      }
+    ]
+  },
+  {
+    "provider_name": "ChemiCloud",
+    "plans": [
+      {
+        "plan_name": "Starter",
+        "features": {
+          "Websites Hosted": "1 Website",
+          "NVME Disk Space": "20 GB",
+          "Suitable Monthly Visits": "~25 000 Visits",
+          "Bandwidth": "Unlimited",
+          "Addon Domains": false,
+          "Subdomains": "Unlimited",
+          "Parked Domains": "Unlimited",
+          "Free domain registration": true,
+          "Free Website Transfer": true,
+          "Free Daily Backups": "10 Days",
+          "CPU Cores": "1 Core",
+          "RAM Memory": "2 GB",
+          "Inodes": "250 000",
+          "Free SSL Certificates": true,
+          "Immediate Account Activation": true,
+          "24/7 Support": true,
+          "Softaculous 1-Click Install": true,
+          "Multiple Server Locations": true,
+          "45 Days MoneyBack Guarantee": true
+        },
+        "renewal_price": null,
+        "storage": null,
+        "old_price": "$ 11.95",
+        "price": [
+          {
+            "tenure": "triennially",
+            "price": "1.95"
+          },
+          {
+            "tenure": "annually",
+            "price": "3.49"
+          },
+          {
+            "tenure": "monthly",
+            "price": "14.95"
+          }
+        ]
+      },
+      {
+        "plan_name": "Pro",
+        "features": {
+          "Websites Hosted": "Unlimited Websites",
+          "NVME Disk Space": "35 GB",
+          "Suitable Monthly Visits": "~50 000 Visits",
+          "Bandwidth": "Unlimited",
+          "Addon Domains": "Unlimited",
+          "Subdomains": "Unlimited",
+          "Parked Domains": "Unlimited",
+          "Free domain registration": true,
+          "Free Website Transfer": true,
+          "Free Daily Backups": "20 Days",
+          "CPU Cores": "2 Cores",
+          "RAM Memory": "4 GB",
+          "Inodes": "350 000",
+          "Free SSL Certificates": true,
+          "Immediate Account Activation": true,
+          "24/7 Support": true,
+          "Softaculous 1-Click Install": true,
+          "Multiple Server Locations": true,
+          "45 Days MoneyBack Guarantee": true
+        },
+        "renewal_price": null,
+        "storage": null,
+        "old_price": "$ 17.95",
+        "price": [
+          {
+            "tenure": "triennially",
+            "price": "2.95"
+          },
+          {
+            "tenure": "annually",
+            "price": "4.49"
+          },
+          {
+            "tenure": "monthly",
+            "price": "19.95"
+          }
+        ]
+      },
+      {
+        "plan_name": "Turbo",
+        "features": {
+          "Websites Hosted": "Unlimited Websites",
+          "NVME Disk Space": "50 GB",
+          "Suitable Monthly Visits": "~100 000 Visits",
+          "Bandwidth": "Unlimited",
+          "Addon Domains": "Unlimited",
+          "Subdomains": "Unlimited",
+          "Parked Domains": "Unlimited",
+          "Free domain registration": true,
+          "Free Website Transfer": true,
+          "Free Daily Backups": "30 Days",
+          "CPU Cores": "3 Cores",
+          "RAM Memory": "6 GB",
+          "Inodes": "500 000",
+          "Free SSL Certificates": true,
+          "Immediate Account Activation": true,
+          "24/7 Support": true,
+          "Softaculous 1-Click Install": true,
+          "Multiple Server Locations": true,
+          "45 Days MoneyBack Guarantee": true
+        },
+        "renewal_price": null,
+        "storage": null,
+        "old_price": "$ 21.95",
+        "price": [
+          {
+            "tenure": "triennially",
+            "price": "3.95"
+          },
+          {
+            "tenure": "annually",
+            "price": "5.49"
+          },
+          {
+            "tenure": "monthly",
+            "price": "23.95"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "provider_name": "HostPapa",
+    "plans": [
+      {
+        "plan_name": "Essentials",
+        "price": [
+          {
+            "tenure": "per month 2",
+            "price": "₹149.95",
+            "old_price": null
+          }
+        ],
+        "features": {
+          "All the hosting basics you need to succeed:": {
+            "Number of supported websites": "1",
+            "Storage space": "25GB",
+            "Email addresses": "2",
+            "Inbox storage": "1GB",
+            "Website staging": false,
+            "Softaculous script installer": true,
+            "CMS scripts 1-click setup (WordPress, Joomla!, Drupal etc.)": true,
+            "Free domain registration or transfer1": true
+          },
+          "Beginner-friendly, easy-to-use Website Builder:": {
+            "Number of pages": false,
+            "No-code, easy wizard-driven setup": false,
+            "Site backups": false,
+            "Multilingual sites": false,
+            "Build from any device": false,
+            "Responsive, mobile-ready sites": false,
+            "SEO optimization tools": false
+          },
+          "Stay connected with robust email features:": {
+            "Email addresses": "2",
+            "Email forwarding accounts": "2",
+            "Email autoresponders": "Unlimited",
+            "IMAP/IMAP-SSL connections": "25",
+            "POP3/POP3-SSL connections": true,
+            "SMTP/SMTP-SSL connections": true,
+            "Email aliases": true,
+            "Email virus scanning": true,
+            "SpamAssassin spam protection": true,
+            "Outgoing filtering": true,
+            "Webmail": true,
+            "Business-grade email available": true,
+            "Individual mailbox storage": "1GB",
+            "Overall mailbox storage": "2GB",
+            "Email sends per hour": "200",
+            "Email attachment size": "20MB"
+          },
+          "Incredible security with HostPapa’s Protection Power tool:": {
+            "Daily malware scan": false,
+            "Content Delivery Network (CDN)": false,
+            "Protected pages": false,
+            "Manual vulnerability scan": false,
+            "Secure website trust seal": false,
+            "Automated malware detection": false,
+            "Real-time notifications and alerts": false,
+            "Malware removal assistance": false,
+            "Website performance acceleration": false,
+            "Improved page load speed": false,
+            "Dynamic website acceleration": false,
+            "Asset preloading": false,
+            "Anycast DNS": false,
+            "Speed 10/40/100GBPS": false,
+            "Layer 7 DDoS protection": false,
+            "Layer 3, 4, 5, 6 DDoS protection": false,
+            "Instant purge": false
+          },
+          "Our servers offer robust security and ensure data safety:": {
+            "Server firewall, monitoring, and intrusion detection": true,
+            "DDoS attack prevention and responses": true,
+            "Multi-factor biometric access data centre": true,
+            "Redundant network carriers": true,
+            "Network monitoring": true,
+            "Brute force detection": true,
+            "CloudLinux O/S protection": true,
+            "Imunify360": true,
+            "ModSecurity": true,
+            "Standard SSL": true,
+            "Domain privacy protection": false,
+            "Premium SSL": false,
+            "Automated website backup": false
+          },
+          "Our servers feature exceptional technical specifications, guaranteeing peak performance and reliability:": {
+            "Server resources": null,
+            "Entry points": "10",
+            "CPU cores": "1 Core",
+            "MySQL usage": "1 Core MySQL",
+            "Select Your PHP Version (Supported: 5.1, 5.2, 5.3, 5.4, 5.6, 7.0, 7.1, 7.2, 7.3, 7.4, 8.0, 8.1, 8.2, 8.3, 8.4, 8.5)": true,
+            "Memory": "1,024MB",
+            "I/O Usage": "2,048 KB/s",
+            "Inodes": "150,000",
+            "Minimum cron job interval": "30 Minutes",
+            "Database size": "500MB",
+            "Table size": "250MB",
+            "Hosted domains": "1",
+            "Subdomains": "20",
+            "Unlimited add-on domains": false,
+            "Unlimited parked domains": false
+          }
+        }
+      },
+      {
+        "plan_name": "Growth",
+        "price": [
+          {
+            "tenure": "per month 2",
+            "price": "₹260.95",
+            "old_price": null
+          }
+        ],
+        "features": {
+          "All the hosting basics you need to succeed:": {
+            "Number of supported websites": "5",
+            "Storage space": "100GB",
+            "Email addresses": "10",
+            "Inbox storage": "1GB",
+            "Website staging": true,
+            "Softaculous script installer": true,
+            "CMS scripts 1-click setup (WordPress, Joomla!, Drupal etc.)": true,
+            "Free domain registration or transfer1": true
+          },
+          "Beginner-friendly, easy-to-use Website Builder:": {
+            "Number of pages": "2",
+            "No-code, easy wizard-driven setup": true,
+            "Site backups": "2 Latest versions",
+            "Multilingual sites": "2 Languages",
+            "Build from any device": true,
+            "Responsive, mobile-ready sites": true,
+            "SEO optimization tools": true
+          },
+          "Stay connected with robust email features:": {
+            "Email addresses": "10",
+            "Email forwarding accounts": "10",
+            "Email autoresponders": "Unlimited",
+            "IMAP/IMAP-SSL connections": "25",
+            "POP3/POP3-SSL connections": true,
+            "SMTP/SMTP-SSL connections": true,
+            "Email aliases": true,
+            "Email virus scanning": true,
+            "SpamAssassin spam protection": true,
+            "Outgoing filtering": true,
+            "Webmail": true,
+            "Business-grade email available": true,
+            "Individual mailbox storage": "1GB",
+            "Overall mailbox storage": "5GB",
+            "Email sends per hour": "200",
+            "Email attachment size": "20MB"
+          },
+          "Incredible security with HostPapa’s Protection Power tool:": {
+            "Daily malware scan": true,
+            "Content Delivery Network (CDN)": true,
+            "Protected pages": true,
+            "Manual vulnerability scan": true,
+            "Secure website trust seal": true,
+            "Automated malware detection": true,
+            "Real-time notifications and alerts": true,
+            "Malware removal assistance": "One-time",
+            "Website performance acceleration": true,
+            "Improved page load speed": true,
+            "Dynamic website acceleration": true,
+            "Asset preloading": true,
+            "Anycast DNS": true,
+            "Speed 10/40/100GBPS": true,
+            "Layer 7 DDoS protection": true,
+            "Layer 3, 4, 5, 6 DDoS protection": true,
+            "Instant purge": true
+          },
+          "Our servers offer robust security and ensure data safety:": {
+            "Server firewall, monitoring, and intrusion detection": true,
+            "DDoS attack prevention and responses": true,
+            "Multi-factor biometric access data centre": true,
+            "Redundant network carriers": true,
+            "Network monitoring": true,
+            "Brute force detection": true,
+            "CloudLinux O/S protection": true,
+            "Imunify360": true,
+            "ModSecurity": true,
+            "Standard SSL": true,
+            "Domain privacy protection": false,
+            "Premium SSL": false,
+            "Automated website backup": "5GB"
+          },
+          "Our servers feature exceptional technical specifications, guaranteeing peak performance and reliability:": {
+            "Server resources": null,
+            "Entry points": "20",
+            "CPU cores": "2 Core",
+            "MySQL usage": "2 Core MySQL",
+            "Select Your PHP Version (Supported: 5.1, 5.2, 5.3, 5.4, 5.6, 7.0, 7.1, 7.2, 7.3, 7.4, 8.0, 8.1, 8.2, 8.3, 8.4, 8.5)": true,
+            "Memory": "1,024MB",
+            "I/O Usage": "3,072 KB/s",
+            "Inodes": "300,000",
+            "Minimum cron job interval": "30 Minutes",
+            "Database size": "1GB",
+            "Table size": "500MB",
+            "Hosted domains": "5",
+            "Subdomains": "100",
+            "Unlimited add-on domains": false,
+            "Unlimited parked domains": false
+          }
+        }
+      },
+      {
+        "plan_name": "Premium",
+        "price": [
+          {
+            "tenure": "per month 2",
+            "price": "₹349.95",
+            "old_price": null
+          }
+        ],
+        "features": {
+          "All the hosting basics you need to succeed:": {
+            "Number of supported websites": "Unlimited",
+            "Storage space": "200GB",
+            "Email addresses": "40",
+            "Inbox storage": "2GB",
+            "Website staging": true,
+            "Softaculous script installer": true,
+            "CMS scripts 1-click setup (WordPress, Joomla!, Drupal etc.)": true,
+            "Free domain registration or transfer1": true
+          },
+          "Beginner-friendly, easy-to-use Website Builder:": {
+            "Number of pages": "2",
+            "No-code, easy wizard-driven setup": true,
+            "Site backups": "2 Latest versions",
+            "Multilingual sites": "2 Languages",
+            "Build from any device": true,
+            "Responsive, mobile-ready sites": true,
+            "SEO optimization tools": true
+          },
+          "Stay connected with robust email features:": {
+            "Email addresses": "40",
+            "Email forwarding accounts": "40",
+            "Email autoresponders": "Unlimited",
+            "IMAP/IMAP-SSL connections": "25",
+            "POP3/POP3-SSL connections": true,
+            "SMTP/SMTP-SSL connections": true,
+            "Email aliases": true,
+            "Email virus scanning": true,
+            "SpamAssassin spam protection": true,
+            "Outgoing filtering": true,
+            "Webmail": true,
+            "Business-grade email available": true,
+            "Individual mailbox storage": "2GB",
+            "Overall mailbox storage": "10GB",
+            "Email sends per hour": "300",
+            "Email attachment size": "20MB"
+          },
+          "Incredible security with HostPapa’s Protection Power tool:": {
+            "Daily malware scan": true,
+            "Content Delivery Network (CDN)": true,
+            "Protected pages": true,
+            "Manual vulnerability scan": true,
+            "Secure website trust seal": true,
+            "Automated malware detection": true,
+            "Real-time notifications and alerts": true,
+            "Malware removal assistance": "One-time",
+            "Website performance acceleration": true,
+            "Improved page load speed": true,
+            "Dynamic website acceleration": true,
+            "Asset preloading": true,
+            "Anycast DNS": true,
+            "Speed 10/40/100GBPS": true,
+            "Layer 7 DDoS protection": true,
+            "Layer 3, 4, 5, 6 DDoS protection": true,
+            "Instant purge": true
+          },
+          "Our servers offer robust security and ensure data safety:": {
+            "Server firewall, monitoring, and intrusion detection": true,
+            "DDoS attack prevention and responses": true,
+            "Multi-factor biometric access data centre": true,
+            "Redundant network carriers": true,
+            "Network monitoring": true,
+            "Brute force detection": true,
+            "CloudLinux O/S protection": true,
+            "Imunify360": true,
+            "ModSecurity": true,
+            "Standard SSL": true,
+            "Domain privacy protection": false,
+            "Premium SSL": true,
+            "Automated website backup": "5GB"
+          },
+          "Our servers feature exceptional technical specifications, guaranteeing peak performance and reliability:": {
+            "Server resources": null,
+            "Entry points": "40",
+            "CPU cores": "4 Core",
+            "MySQL usage": "4 Core MySQL",
+            "Select Your PHP Version (Supported: 5.1, 5.2, 5.3, 5.4, 5.6, 7.0, 7.1, 7.2, 7.3, 7.4, 8.0, 8.1, 8.2, 8.3, 8.4, 8.5)": true,
+            "Memory": "1,024MB",
+            "I/O Usage": "4,096 KB/s",
+            "Inodes": "450,000",
+            "Minimum cron job interval": "20 Minutes",
+            "Database size": "2GB",
+            "Table size": "1GB",
+            "Hosted domains": "Unlimited",
+            "Subdomains": "Unlimited",
+            "Unlimited add-on domains": true,
+            "Unlimited parked domains": true
+          }
+        }
+      },
+      {
+        "plan_name": "Elite",
+        "price": [
+          {
+            "tenure": "per month 2",
+            "price": "₹590.95",
+            "old_price": null
+          }
+        ],
+        "features": {
+          "All the hosting basics you need to succeed:": {
+            "Number of supported websites": "Unlimited",
+            "Storage space": "Unmetered",
+            "Email addresses": "Unlimited",
+            "Inbox storage": "2GB",
+            "Website staging": true,
+            "Softaculous script installer": true,
+            "CMS scripts 1-click setup (WordPress, Joomla!, Drupal etc.)": true,
+            "Free domain registration or transfer1": true
+          },
+          "Beginner-friendly, easy-to-use Website Builder:": {
+            "Number of pages": "2",
+            "No-code, easy wizard-driven setup": true,
+            "Site backups": "2 Latest versions",
+            "Multilingual sites": "2 Languages",
+            "Build from any device": true,
+            "Responsive, mobile-ready sites": true,
+            "SEO optimization tools": true
+          },
+          "Stay connected with robust email features:": {
+            "Email addresses": "Unlimited",
+            "Email forwarding accounts": "Unlimited",
+            "Email autoresponders": "Unlimited",
+            "IMAP/IMAP-SSL connections": "25",
+            "POP3/POP3-SSL connections": true,
+            "SMTP/SMTP-SSL connections": true,
+            "Email aliases": true,
+            "Email virus scanning": true,
+            "SpamAssassin spam protection": true,
+            "Outgoing filtering": true,
+            "Webmail": true,
+            "Business-grade email available": true,
+            "Individual mailbox storage": "2GB",
+            "Overall mailbox storage": "20GB",
+            "Email sends per hour": "600",
+            "Email attachment size": "20MB"
+          },
+          "Incredible security with HostPapa’s Protection Power tool:": {
+            "Daily malware scan": true,
+            "Content Delivery Network (CDN)": true,
+            "Protected pages": true,
+            "Manual vulnerability scan": true,
+            "Secure website trust seal": true,
+            "Automated malware detection": true,
+            "Real-time notifications and alerts": true,
+            "Malware removal assistance": "One-time",
+            "Website performance acceleration": true,
+            "Improved page load speed": true,
+            "Dynamic website acceleration": true,
+            "Asset preloading": true,
+            "Anycast DNS": true,
+            "Speed 10/40/100GBPS": true,
+            "Layer 7 DDoS protection": true,
+            "Layer 3, 4, 5, 6 DDoS protection": true,
+            "Instant purge": true
+          },
+          "Our servers offer robust security and ensure data safety:": {
+            "Server firewall, monitoring, and intrusion detection": true,
+            "DDoS attack prevention and responses": true,
+            "Multi-factor biometric access data centre": true,
+            "Redundant network carriers": true,
+            "Network monitoring": true,
+            "Brute force detection": true,
+            "CloudLinux O/S protection": true,
+            "Imunify360": true,
+            "ModSecurity": true,
+            "Standard SSL": true,
+            "Domain privacy protection": true,
+            "Premium SSL": true,
+            "Automated website backup": "10GB"
+          },
+          "Our servers feature exceptional technical specifications, guaranteeing peak performance and reliability:": {
+            "Server resources": null,
+            "Entry points": "80",
+            "CPU cores": "8 Core",
+            "MySQL usage": "8 Core MySQL",
+            "Select Your PHP Version (Supported: 5.1, 5.2, 5.3, 5.4, 5.6, 7.0, 7.1, 7.2, 7.3, 7.4, 8.0, 8.1, 8.2, 8.3, 8.4, 8.5)": true,
+            "Memory": "2,048MB",
+            "I/O Usage": "8,192 KB/s",
+            "Inodes": "600,000",
+            "Minimum cron job interval": "10 Minutes",
+            "Database size": "4GB",
+            "Table size": "2GB",
+            "Hosted domains": "Unlimited",
+            "Subdomains": "Unlimited",
+            "Unlimited add-on domains": true,
+            "Unlimited parked domains": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "provider_name": "DreamHost",
+    "plans": [
+      {
+        "plan_name": "Web Hosting Launch",
+        "price": [
+          {
+            "tenure": "Monthly",
+            "price": "$4.99"
+          },
+          {
+            "tenure": "1 Year",
+            "price": "$2.89"
+          },
+          {
+            "tenure": "2 Years",
+            "price": "$2.49"
+          },
+          {
+            "tenure": "4 Years",
+            "price": "$1.99"
+          }
+        ],
+        "renewal_price": "$7.99",
+        "features": {
+          "25 Websites": true,
+          "40k Monthly Visits": true,
+          "25 GB NVMe SSD storage": true,
+          "Unmetered Bandwidth": true,
+          "Daily Automated Backups": true,
+          "On-Demand Performance Scans NEW": true,
+          "Unlimited Free SSL Certificates": true,
+          "3 Months Free - 20 Mailboxes": true,
+          "Free Domain for 1 Year": true,
+          "30-Day Money-Back Guarantee": true,
+          "Built-in Traffic Analytics": true,
+          "Visual Access & Error Logs": true,
+          "AI Error Log Analyzer": true,
+          "Free WordPress Migration Tool": true,
+          "WordPress Install Assistant": true,
+          "Automatic WordPress Updates: Core & Security": true,
+          "WP-CLI and SSH": true,
+          "Business Planner": true,
+          "Business Advisor": true,
+          "Content Creator": true,
+          "Web Application Firewall": true,
+          "1-click Backup Restore": true,
+          "DDoS Protection": true,
+          "Free Domain Privacy": true,
+          "100% Uptime Guarantee": true,
+          "Global Data Centers": true,
+          "24/7 Support": true,
+          "25 Subdomains": true,
+          "Unlimited FTP/SFTP/Shell Users": true,
+          "25 MySQL Databases": true,
+          "250k Inodes": true,
+          "Cron Job Support": true,
+          "SSH access": true,
+          "Custom-built Control Panel": true
+        }
+      },
+      {
+        "plan_name": "Web Hosting Growth",
+        "price": [
+          {
+            "tenure": "Monthly",
+            "price": "$5.99"
+          },
+          {
+            "tenure": "1 Year",
+            "price": "$3.99"
+          },
+          {
+            "tenure": "2 Years",
+            "price": "$3.59"
+          },
+          {
+            "tenure": "4 Years",
+            "price": "$3.49"
+          }
+        ],
+        "renewal_price": "$8.99",
+        "features": {
+          "50 Websites": true,
+          "200k Monthly Visits": true,
+          "50 GB NVMe SSD storage": true,
+          "Unmetered Bandwidth": true,
+          "Daily Automated Backups": true,
+          "On-Demand Performance Scans NEW": true,
+          "Unlimited Free SSL Certificates": true,
+          "3 Months Free - 40 Mailboxes": true,
+          "Free Domain for 1 Year": true,
+          "30-Day Money-Back Guarantee": true,
+          "Built-in Traffic Analytics": true,
+          "Visual Access & Error Logs": true,
+          "AI Error Log Analyzer": true,
+          "Free WordPress Migration Tool": true,
+          "WordPress Install Assistant": true,
+          "Automatic WordPress Updates: Core & Security": true,
+          "WP-CLI and SSH": true,
+          "Business Planner": true,
+          "Business Advisor": true,
+          "Content Creator": true,
+          "Web Application Firewall": true,
+          "1-click Backup Restore": true,
+          "DDoS Protection": true,
+          "Free Domain Privacy": true,
+          "100% Uptime Guarantee": true,
+          "Global Data Centers": true,
+          "24/7 Support": true,
+          "50 Subdomains": true,
+          "Unlimited FTP/SFTP/Shell Users": true,
+          "50 MySQL Databases": true,
+          "500k Inodes": true,
+          "Cron Job Support": true,
+          "SSH access": true,
+          "Custom-built Control Panel": true
+        }
+      },
+      {
+        "plan_name": "Web Hosting Scale",
+        "price": [
+          {
+            "tenure": "Monthly",
+            "price": "$12.99"
+          },
+          {
+            "tenure": "1 Year",
+            "price": "$9.99"
+          },
+          {
+            "tenure": "2 Years",
+            "price": "$8.99"
+          },
+          {
+            "tenure": "4 Years",
+            "price": "$7.99"
+          }
+        ],
+        "renewal_price": "$19.99",
+        "features": {
+          "100 Websites": true,
+          "400k Monthly Visits": true,
+          "100 GB NVMe SSD storage": true,
+          "Unmetered Bandwidth": true,
+          "Daily Automated Backups": true,
+          "On-Demand Performance Scans NEW": true,
+          "Unlimited Free SSL Certificates": true,
+          "3 Months Free - 60 Mailboxes": true,
+          "Free Domain for 1 Year": true,
+          "30-Day Money-Back Guarantee": true,
+          "Built-in Traffic Analytics": true,
+          "Visual Access & Error Logs": true,
+          "AI Error Log Analyzer": true,
+          "Free WordPress Migration Tool": true,
+          "WordPress Install Assistant": true,
+          "Automatic WordPress Updates: Core & Security": true,
+          "WP-CLI and SSH": true,
+          "Business Planner": true,
+          "Business Advisor": true,
+          "Content Creator": true,
+          "Web Application Firewall": true,
+          "1-click Backup Restore": true,
+          "DDoS Protection": true,
+          "Free Domain Privacy": true,
+          "100% Uptime Guarantee": true,
+          "Global Data Centers": true,
+          "24/7 Support": true,
+          "100 Subdomains": true,
+          "Unlimited FTP/SFTP/Shell Users": true,
+          "300 MySQL Databases": true,
+          "1M Inodes": true,
+          "Cron Job Support": true,
+          "SSH access": true,
+          "Custom-built Control Panel": true
+        }
+      }
+    ]
+  },
+  {
+    "provider_name": "ScalaHosting",
+    "plans": [
+      {
+        "plan_name": "Mini",
+        "price": [
+          {
+            "tenure": "annually",
+            "price": "2.95"
+          },
+          {
+            "tenure": "monthly",
+            "price": "11.95"
+          }
+        ],
+        "old_price": null,
+        "renewal_price": "11.95",
+        "features": {
+          "\"CPU & RAM\"": "Shared",
+          "\" Security\"": "Standard",
+          "\" Fixed NVMe SSD\"": "10GB",
+          "\"Host Website\"": "1",
+          "\" Limits\"": "No Bandwidth",
+          "\" Technical Support\"": "Expert",
+          "\" Application Installation\"": "Free",
+          "\" Website Migration\"": "Free",
+          "\" Email Migration\"": "Free",
+          "\"AI WordPress \"": "Sitebuilder",
+          "\" Certificates\"": "Free SSL",
+          "\" Integration\"": "CDN",
+          "\" and Available\"": "WP-CLI SSH",
+          "\"Real-time \"": "Malware Protection",
+          "\" Databases\"": "Unlimited",
+          "\"\"": "Automated Backups"
+        }
+      },
+      {
+        "plan_name": "Start",
+        "price": [
+          {
+            "tenure": "annually",
+            "price": "5.95"
+          },
+          {
+            "tenure": "monthly",
+            "price": "14.95"
+          }
+        ],
+        "old_price": null,
+        "renewal_price": "14.95",
+        "features": {
+          "\"CPU & RAM\"": "Shared",
+          "\" Security\"": "Standard",
+          "\" Fixed NVMe SSD\"": "50GB",
+          "\"Host Websites\"": "Unlimited",
+          "\" Limits\"": "No Bandwidth",
+          "\" Technical Support\"": "Expert",
+          "\" Application Installation\"": "Free",
+          "\" Website Migration\"": "Free",
+          "\" Email Migration\"": "Free",
+          "\"AI WordPress \"": "Sitebuilder",
+          "\" Certificates\"": "Free SSL",
+          "\" Integration\"": "CDN",
+          "\" and Available\"": "WP-CLI SSH",
+          "\"Real-time \"": "Malware Protection",
+          "\" Databases\"": "Unlimited",
+          "\"\"": "Automated Backups"
+        }
+      },
+      {
+        "plan_name": "Advanced",
+        "price": [
+          {
+            "tenure": "annually",
+            "price": "9.95"
+          },
+          {
+            "tenure": "monthly",
+            "price": "19.95"
+          }
+        ],
+        "old_price": null,
+        "renewal_price": "19.95",
+        "features": {
+          "\"CPU & RAM\"": "Shared",
+          "\" Security\"": "Standard",
+          "\" Fixed NVMe SSD\"": "100GB",
+          "\"Host Websites\"": "Unlimited",
+          "\" Limits\"": "No Bandwidth",
+          "\" Technical Support\"": "Expert",
+          "\" Application Installation\"": "Free",
+          "\" Website Migration\"": "Free",
+          "\" Email Migration\"": "Free",
+          "\"AI WordPress \"": "Sitebuilder",
+          "\" Certificates\"": "Free SSL",
+          "\" Integration\"": "CDN",
+          "\" and Available\"": "WP-CLI SSH",
+          "\"Real-time \"": "Malware Protection",
+          "\" Databases\"": "Unlimited",
+          "\"\"": "Automated Backups"
+        }
+      },
+      {
+        "plan_name": "Entry Cloud",
+        "price": [
+          {
+            "tenure": "triennially",
+            "price": "24.95"
+          },
+          {
+            "tenure": "annually",
+            "price": "14.95"
+          },
+          {
+            "tenure": "monthly",
+            "price": "34.95"
+          }
+        ],
+        "old_price": null,
+        "renewal_price": "39.95",
+        "features": {
+          "Dedicated 2 CPU's & 2GB RAM": true,
+          "\" Security\"": "Advanced",
+          "\"Host Websites\"": "Unlimited",
+          "\" Limits\"": "No Bandwidth",
+          "\" Technical Support\"": "Expert",
+          "\" Application Installation\"": "Free",
+          "\" Website Migration\"": "Free",
+          "\" Email Migration\"": "Free",
+          "\"AI WordPress \"": "Sitebuilder",
+          "\" Certificates\"": "Free SSL",
+          "\" Integration\"": "CDN",
+          "\" and Available\"": "WP-CLI SSH",
+          "\"Real-time \"": "Malware Protection",
+          "\" Databases\"": "Unlimited",
+          "\"\"": "Sub-users & Collaborators"
+        }
+      }
+    ]
+  }
+]
