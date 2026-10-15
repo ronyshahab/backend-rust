@@ -1,8 +1,8 @@
 
-#[path = "../models.rs"]
-mod models;
+// #[path = "../models.rs"]
+// mod models;
 
-use models::{Plan, PriceEntry, Provider, Recommendation, Requirement};
+use crate::models::{Plan, PriceEntry, Provider, Recommendation, Requirement};
 use serde_json::{Map, Value};
 use std::error::Error;
 use std::fs;
@@ -25,9 +25,9 @@ const W_PRICE: f64 = 0.25;
 const W_PRIORITY: f64 = 0.10;
 
 struct Needs {
-    ram: f64,
-    cpu: f64,
-    storage: f64,
+    ram: u64,
+    cpu: u64,
+    storage: u64,
 }
 
 
@@ -205,9 +205,9 @@ fn parse_price(price: &str) -> Option<f64> {
 }
 
 // Select the price entry closest to the requested tenure.
-// A plan with missing, null, empty, or invalid prices is skipped.
+// A plan with missing, null, empty, or invalid prices is skipped.JJ
 fn pick_price(plan: &Plan, tenure: f64) -> Option<(PriceEntry, f64)> {
-    plan.price
+    plan.prices
         .as_ref()?
         .iter()
         .filter_map(|entry| {
@@ -222,10 +222,10 @@ fn pick_price(plan: &Plan, tenure: f64) -> Option<(PriceEntry, f64)> {
         .map(|(entry, value)| (entry.clone(), value))
 }
 
-fn required_resources(kind: &str, traffic: f64) -> Needs {
-    let tier = if traffic <= 20_000.0 {
+fn required_resources(kind: &str, traffic: u64) -> Needs {
+    let tier = if traffic <= 20_000 {
         0
-    } else if traffic <= 50_000.0 {
+    } else if traffic <= 50_000 {
         1
     } else {
         2
@@ -235,27 +235,27 @@ fn required_resources(kind: &str, traffic: f64) -> Needs {
         .to_lowercase()
         .replace(['-', ' ', '_'], "");
 
-    let table: [(f64, f64, f64); 3] = match normalized.as_str() {
+    let table: [(u64, u64, u64); 3] = match normalized.as_str() {
         "ecommerce" => [
-            (2.0, 2.0, 30.0),
-            (4.0, 3.0, 40.0),
-            (6.0, 4.0, 50.0),
+            (2, 2, 30),
+            (4, 3, 40),
+            (6, 4, 50),
         ],
         "wordpress" => [
-            (1.0, 1.0, 10.0),
-            (2.0, 2.0, 15.0),
-            (3.0, 3.0, 20.0),
+            (1, 1, 10),
+            (2, 2, 15),
+            (3, 3, 20),
         ],
         "blog" | "website" => [
-            (1.0, 1.0, 10.0),
-            (1.0, 1.0, 15.0),
-            (2.0, 2.0, 20.0),
+            (1, 1, 10),
+            (1, 1, 15),
+            (2, 2, 20),
         ],
         // Web apps currently use the ecommerce resource requirements.
         _ => [
-            (2.0, 2.0, 30.0),
-            (4.0, 3.0, 40.0),
-            (6.0, 4.0, 50.0),
+            (2, 2, 30),
+            (4, 3, 40),
+            (6, 4, 50),
         ],
     };
 
@@ -272,9 +272,9 @@ fn resource_score(features: &Map<String, Value>, needs: &Needs) -> f64 {
         &["storage", "disk", "disk_space", "ssd_storage"],
     );
 
-    let ram_score = (ram / needs.ram).clamp(0.0, 1.0);
-    let cpu_score = (cpu / needs.cpu).clamp(0.0, 1.0);
-    let storage_score = (storage / needs.storage).clamp(0.0, 1.0);
+    let ram_score = (ram / needs.ram as f64).clamp(0.0, 1.0);
+    let cpu_score = (cpu / needs.cpu as f64).clamp(0.0, 1.0);
+    let storage_score = (storage / needs.storage as f64).clamp(0.0, 1.0);
 
     (ram_score + cpu_score + storage_score) / 3.0
 }
@@ -397,7 +397,7 @@ fn recommend(
     providers: &[Provider],
     top_n: usize,
 ) -> Vec<Recommendation> {
-    let traffic = parse_number(&requirement.traffic).unwrap_or(20_000.0);
+    let traffic = requirement.traffic.as_u64().unwrap_or(20000) ;
     let tenure = parse_number(&requirement.tenure).unwrap_or(12.0);
     let budget = requirement.budget.as_ref().and_then(parse_number);
 
@@ -468,29 +468,28 @@ fn recommend(
 }
 
 
-fn recommend_from_files(
-    requirement_file: &str,
-    providers_file: &str,
+pub fn recommend_from_files(
+    requirements: &Requirement,
 ) -> Result<Vec<Recommendation>, Box<dyn Error>> {
-    let requirement_json = fs::read_to_string(requirement_file)?;
-    let requirement: Requirement = serde_json::from_str(&requirement_json)?;
+    // let requirement_json = fs::read_to_string(requirement_file)?;
+    // let requirement: Requirement = serde_json::from_str(&requirement_json)?;
 
-    let providers = load_providers(providers_file)?;
+    let providers = load_providers("src/json/output.json")?;
 
-    Ok(recommend(&requirement, &providers, 5))
+    Ok(recommend(&requirements, &providers, 5))
 }
 
 
-fn main() -> Result<(), Box<dyn Error>> {
+// fn main() -> Result<(), Box<dyn Error>> {
 
 
-    let recommendations = recommend_from_files(
-        "./src/json/requirement.json",
-        "./src/json/output.json",
-    )?;
+//     let recommendations = recommend_from_files(
+//         "./src/json/requirement.json",
+//         "./src/json/output.json",
+//     )?;
 
-    let output = serde_json::to_string_pretty(&recommendations)?;
-    println!("{output}");
+//     let output = serde_json::to_string_pretty(&recommendations)?;
+//     println!("{output}");
 
-    Ok(())
-}
+//     Ok(())
+// }

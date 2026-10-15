@@ -7,34 +7,72 @@
         "prices": [
           {
             "tenure": 1,
-            "price": "$12.99"
+            "price": 12.99,
+            "price_inr": 1299.92,
+            "price_eur":12.47,
+            "price_gbp":11.04
           },{
             "tenure": 12,
-            "price": "$3.99"
+            "price": 3.99,
+            "price_inr":399.24,
+            "price_eur":3.83,
+            "price_gbp":3.39
           }, {
             "tenure": 24,
-            "price": "$11.69"
+            "price": 11.69,
+            "price_inr":1169.66,
+            "price_eur":11.22,
+            "price_gbp":9.94
           }, {
             "tenure": 36,
-            "price": "$9.09"
+            "price": 9.09,
+            "price_inr":909.73,
+            "price_eur":8.73,
+            "price_gbp":7.73
           }
         ] ,
-        "old_price": 12.99,
-        "renewal_price": 12.99,
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 12.99,
+            "price_inr": 1299.62,
+            "price_eur":12.47,
+            "price_gbp":11.04
+          },{
+            "tenure": 12,
+            "price": 12.99,
+            "price_inr": 1299.62,
+            "price_eur":12.47,
+            "price_gbp":11.04
+          }, {
+            "tenure": 24,
+            "price": 12.99,
+            "price_inr": 1299.62,
+            "price_eur":12.47,
+            "price_gbp":11.04
+          }, {
+            "tenure": 36,
+            "price": 12.99,
+            "price_inr": 1299.62,
+            "price_eur":12.47,
+            "price_gbp":11.04
+          }
+        ],
+        "type":"webhosting",
         "features": {
-          "Website": 1,
-          "backups": "Free",
+          "website": 1,
           "storage": 30,
-          "bandwidth": null,
+          "bandwidth": true,
           "cpu": 1,
-          "Web Server": "LiteSpeed",
+          "web_server": "LiteSpeed",
           "ram": 1,
-          "+7 Location Choices": "USIndia",
-          "Security Protection": 360,
-          "control_panel": "cPanel",
-          "Migrations": "Free",
-          "ssl": "Free",
-          "Domain Name (paid extra)": false
+          "security": true,
+          "control_panel": true,
+          "migration": true,
+          "ssl": true,
+          "backups": false,
+          "location": ["america", "india"],
+          "wordpress":false
         }
       },
       {
@@ -42,34 +80,74 @@
         "prices": [
           {
             "tenure": 1,
-            "price": "$14.99"
+            "price": 14.99,
+            "price_inr": 1499.71,
+            "price_eur":14.39,
+            "price_gbp":12.74
           },{
             "tenure": 12,
-            "price": "$4.99"
+            "price": 4.99,
+            "price_inr": 499.25,
+            "price_eur":4.79,
+            "price_gbp":4.24
           }, {
             "tenure": 24,
-            "price": "$13.49"
+            "price": 13.49,
+            "price_inr": 1349.74,
+            "price_eur":12.95,
+            "price_gbp":11.47
           }, {
             "tenure": 36,
-            "price": "$10.49"
+            "price": 10.49,
+            "price_inr": 1049.80,
+            "price_eur":10.07,
+            "price_gbp":8.92
           }
         ],
-        "old_price": "$20.99",
-        "renewal_price": "$20.99",
+        
+        "type":"webhosting",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 14.99,
+            "price_inr": 1299.62,
+            "price_eur":14.39,
+            "price_gbp":12.74
+          },{
+            "tenure": 12,
+            "price": 14.99,
+            "price_inr": 1299.62,
+            "price_eur":14.39,
+            "price_gbp":12.74
+          }, {
+            "tenure": 24,
+            "price": 14.99,
+            "price_inr": 1299.62,
+            "price_eur":14.39,
+            "price_gbp":12.74
+          }, {
+            "tenure": 36,
+            "price": 14.99,
+            "price_inr": 1299.62,
+            "price_eur":14.39,
+            "price_gbp":12.74
+          }
+        ],
         "features": {
-          "free_domain": "Free",
+          "free_domain": true,
           "websites": true,
           "storage": 50,
-          "bandwidth": null,
+          "bandwidth": true,
           "cpu": 1,
-          "Web Server": "LiteSpeed",
+          "web_server": "LiteSpeed",
           "ram": 1,
-          "+7 Location Choices": "USIndia",
-          "Security Protection": 360,
-          "control_panel": "cPanel",
-          "Migrations": "Free",
-          "ssl": "Free",
-          "backups": "Free"
+          "location": ["america", "india"],
+          "security": true,
+          "control_panel": true,
+          "migration": true,
+          "ssl": true,
+          "backups": false,
+          "wordpress":false
         }
       },
       {
@@ -77,34 +155,74 @@
         "prices": [
           {
             "tenure": 1,
-            "price": "$20.99"
+            "price": 20.99,
+            "price_inr":2100,
+            "price_eur":20.15,
+            "price_gbp":17.84
           },{
             "tenure": 12,
-            "price": "$9.99"
+            "price": 9.99,
+            "price_inr":999.39,
+            "price_eur":9.59,
+            "price_gbp":8.49
           }, {
             "tenure": 24,
-            "price": "$18.89"
+            "price": 18.89,
+            "price_inr":1890,
+            "price_eur":18.14,
+            "price_gbp":16.06
           }, {
             "tenure": 36,
-            "price": "$14.69"
+            "price": 14.69,
+            "price_inr":1470,
+            "price_eur":14.11,
+            "price_gbp":12.49
           }
         ],
-        "old_price": "$20.99",
-        "renewal_price": "$20.99",
+        "type": "webhosting",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 20.99,
+            "price_inr": 2100,
+            "price_eur":20.15,
+            "price_gbp":17.84
+          },{
+            "tenure": 12,
+            "price": 20.99,
+            "price_inr": 2100,
+            "price_eur":20.15,
+            "price_gbp":17.84
+            
+          }, {
+            "tenure": 24,
+            "price": 20.99,
+            "price_inr": 2100,
+            "price_eur":20.15,
+            "price_gbp":17.84
+          }, {
+            "tenure": 36,
+            "price": 20.99,
+            "price_inr": 2100,
+            "price_eur":20.15,
+            "price_gbp":17.84
+          }
+        ],
         "features": {
-          "free_domain": "Free",
+          "free_domain": true,
           "websites": true,
           "storage": 100,
-          "bandwidth": null,
+          "bandwidth": true,
           "cpu": 2,
-          "Web Server": "LiteSpeed",
+          "web_server": "LiteSpeed",
           "ram": 4,
-          "+7 Location Choices": "USIndia",
-          "Security Protection": 360,
-          "control_panel": "cPanel",
-          "Migrations": "Free",
-          "ssl": "Free",
-          "backups": "Free"
+          "location": ["america","india"],
+          "security": true,
+          "control_panel":true,
+          "migration": true,
+          "ssl": true,
+          "backups": true,
+          "wordpress":false
         }
       },
       {
@@ -112,37 +230,740 @@
         "prices": [
           {
             "tenure": 1,
-            "price": "$34.99"
+            "price": 34.99,
+            "price_inr":3500.67,
+            "price_eur":33.59,
+            "price_gbp":29.74
           },{
             "tenure": 12,
-            "price": "$14.99"
+            "price": 14.99,
+            "price_inr":1499.69,
+            "price_eur":14.39,
+            "price_gbp":12.74
           }, {
             "tenure": 24,
-            "price": "$31.49"
+            "price": 31.49,
+            "price_inr":3150.60,
+            "price_eur":30.23,
+            "price_gbp":26.77
           }, {
             "tenure": 36,
-            "price": "$24.49"
+            "price": 24.49,
+            "price_inr":2450.47,
+            "price_eur":23.51,
+            "price_gbp":20.82
           }
         ],
-        "old_price": "$34.99",
-        "renewal_price": "$34.99",
+        "type": "webhosting",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 34.99,
+            "price_inr": 3500.67,
+            "price_eur":33.59,
+            "price_gbp":29.74
+          },{
+            "tenure": 12,
+            "price": 34.99,
+            "price_inr": 3500.67,
+            "price_eur":33.59,
+            "price_gbp":29.74
+          }, {
+            "tenure": 24,
+            "price": 34.99,
+            "price_inr": 3500.67,
+            "price_eur":33.59,
+            "price_gbp":29.74
+          }, {
+            "tenure": 36,
+            "price": 34.99,
+            "price_inr": 3500.67,
+            "price_eur":33.59,
+            "price_gbp":29.74
+          }
+        ],
         "features": {
-          "free_domain": "Free",
+          "free_domain": true,
           "websites": true,
           "storage": true,
           "bandwidth": true,
           "cpu": 3,
-          "Web Server": "LiteSpeed",
+          "web_server": "LiteSpeed",
           "ram": 5,
-          "+7 Location Choices": "USIndia",
-          "Security Protection": 360,
-          "control_panel": "cPanel",
-          "Migrations": "Free",
-          "ssl": "Free",
-          "backups": "Free"
+          "location": ["america","india"],
+          "security": true,
+          "control_panel": true,
+          "migration": true,
+          "ssl": true,
+          "backups": true,
+          "wordpress":false
+        }
+      },
+            {
+        "plan_name": "Lite",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 1,
+            "price_inr":99.89,
+            "price_eur":0.96,
+            "price_gbp":0.85
+          },{
+            "tenure": 12,
+            "price": 12.44,
+            "price_inr":1242.99,
+            "price_eur":11.94,
+            "price_gbp":10.58
+          }, {
+            "tenure": 24,
+            "price": 11.24,
+            "price_inr":1123.18,
+            "price_eur":10.79,
+            "price_gbp":9.65
+          }, {
+            "tenure": 36,
+            "price": 10.04,
+            "price_inr":1003.37,
+            "price_eur":9.64,
+            "price_gbp":8.54          }
+        ],
+        "type": "wordpress",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 14.99,
+            "price_inr": 1497.57,
+            "price_eur":14.39,
+            "price_gbp":12.74
+          },{
+            "tenure": 12,
+            "price": 14.99,
+            "price_inr": 1497.57,
+            "price_eur":14.39,
+            "price_gbp":12.74
+          }, {
+            "tenure": 24,
+            "price": 14.99,
+            "price_inr": 1497.57,
+            "price_eur":14.39,
+            "price_gbp":12.74
+          }, {
+            "tenure": 36,
+            "price": 14.99,
+            "price_inr": 1497.57,
+            "price_eur":14.39,
+            "price_gbp":12.74
+          }
+        ],
+        "features": {
+          "websites": true,
+          "storage": 5,
+          "bandwidth": 25,
+          "traffic":true, 
+          "php":true,
+          "cpu": null,
+          "ram": null,
+          "security": true,
+          "control_panel": true,
+          "cdn":true,
+          "migration": true,
+          "ssl": true,
+          "backups": true,
+          "wordpress":1,
+          "wp_rockets":false
+        }
+      },
+                  {
+        "plan_name": "Starter",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 1,
+            "price_inr":99.77,
+            "price_eur":0.96,
+            "price_gbp":0.85
+          },{
+            "tenure": 12,
+            "price": 24.89,
+            "price_inr":2486.80,
+            "price_eur":23.90,
+            "price_gbp":21.16
+          }, {
+            "tenure": 24,
+            "price": 22.89,
+            "price_inr":2247.11,
+            "price_eur":21.59,
+            "price_gbp":19.12
+          }, {
+            "tenure": 36,
+            "price": 20.09,
+            "price_inr":2007.42,
+            "price_eur":19.29,
+            "price_gbp":17.08
+          }
+        ],
+        "type": "wordpress",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 29.99,
+            "price_inr": 2996.15,
+            "price_eur":28.79,
+            "price_gbp":25.49
+          },{
+            "tenure": 12,
+            "price": 29.99,
+            "price_inr": 2996.15,
+            "price_eur":28.79,
+            "price_gbp":25.49
+          }, {
+            "tenure": 24,
+            "price": 29.99,
+            "price_inr": 2996.15,
+            "price_eur":28.79,
+            "price_gbp":25.49
+          }, {
+            "tenure": 36,
+            "price": 29.99,
+            "price_inr": 2996.15,
+            "price_eur":28.79,
+            "price_gbp":25.49
+          }
+        ],
+        "features": {
+          "websites": true,
+          "storage": 10,
+          "bandwidth": 50,
+          "traffic":true, 
+          "php":true,
+          "cpu": null,
+          "ram": null,
+          "security": true,
+          "control_panel": true,
+          "cdn":true,
+          "migration": true,
+          "ssl": true,
+          "backups": true,
+          "wordpress":1,
+          "wp_rockets":true
+        }
+      },
+        {
+        "plan_name": "Pro",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 1,
+            "price_inr":100.09,
+            "price_eur":0.96,
+            "price_gbp":0.85
+          },{
+            "tenure": 12,
+            "price": 49.79,
+            "price_inr":4974.43,
+            "price_eur":47.80,
+            "price_gbp":42.32
+          }, {
+            "tenure": 24,
+            "price": 44.99,
+            "price_inr":4494.97,
+            "price_eur":43.19,
+            "price_gbp":38.24
+          }, {
+            "tenure": 36,
+            "price": 40.19,
+            "price_inr":4015.51,
+            "price_eur":38.59,
+            "price_gbp":34.16
+          }
+        ],
+        "type":"wordpress",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 59.99,
+            "price_inr": 5993.29,
+            "price_eur":57.59,
+            "price_gbp":50.99
+          },{
+            "tenure": 12,
+            "price": 59.99,
+            "price_inr": 5993.29,
+            "price_eur":57.59,
+            "price_gbp":50.99
+          }, {
+            "tenure": 24,
+            "price": 59.99,
+            "price_inr": 5993.29,
+            "price_eur":57.59,
+            "price_gbp":50.99
+          }, {
+            "tenure": 36,
+            "price": 59.99,
+            "price_inr": 5993.29,
+            "price_eur":57.59,
+            "price_gbp":50.99
+          }
+        ],
+        "features": {
+          "websites": true,
+          "storage": 20,
+          "bandwidth": 100,
+          "traffic":true, 
+          "php":true,
+          "cpu": null,
+          "ram": null,
+          "security": true,
+          "control_panel": true,
+          "cdn":true,
+          "migration": true,
+          "ssl": true,
+          "backups": true,
+          "wordpress":3,
+          "wp_rockets":true
+        }
+      },                        {
+        "plan_name": "Business",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 1,
+            "price_inr":99.89,
+            "price_eur":0.96,
+            "price_gbp":0.85
+          },{
+            "tenure": 12,
+            "price": 82.99,
+            "price_inr":8291.27,
+            "price_eur":79.67,
+            "price_gbp":70.54
+          }, {
+            "tenure": 24,
+            "price": 74.99,
+            "price_inr":7492.11,
+            "price_eur":71.99,
+            "price_gbp":63.74
+          }, {
+            "tenure": 36,
+            "price": 66.99,
+            "price_inr":6692.96,
+            "price_eur":64.31,
+            "price_gbp":56.94
+          }
+        ],
+        "type":"wordpress",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 99.99,
+            "price_inr": 9989.49,
+            "price_eur":95.99,
+            "price_gbp":84.99
+          },{
+            "tenure": 12,
+            "price": 99.99,
+            "price_inr": 9989.49,
+            "price_eur":95.99,
+            "price_gbp":84.99
+          }, {
+            "tenure": 24,
+            "price": 99.99,
+            "price_inr": 9989.49,
+            "price_eur":95.99,
+            "price_gbp":84.99
+          }, {
+            "tenure": 36,
+            "price": 99.99,
+            "price_inr": 9989.49,
+            "price_eur":95.99,
+            "price_gbp":84.99
+          }
+        ],
+        "features": {
+          "websites": true,
+          "storage": 40,
+          "bandwidth": 300,
+          "traffic":true, 
+          "php":true,
+          "cpu": null,
+          "ram": null,
+          "security": true,
+          "control_panel": true,
+          "cdn":true,
+          "migration": true,
+          "ssl": true,
+          "backups": true,
+          "wordpress":10,
+          "wp_rockets":true
+        }
+      },{
+        "plan_name": "Managed cPanel 4gb",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 69,
+            "price_inr":6893.43,
+            "price_eur":59,
+            "price_gbp":51
+          },{
+            "tenure": 12,
+            "price": 57.50,
+            "price_inr":5744.53,
+            "price_eur":49.17,
+            "price_gbp":42.50
+          }
+        ],
+        "type":"linuxvpsserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 69,
+            "price_inr":6893.43,
+            "price_eur":59,
+            "price_gbp":51
+          },{
+            "tenure": 12,
+            "price": 57.50,
+            "price_inr":5744.53,
+            "price_eur":49.17,
+            "price_gbp":42.50
+          }
+        ],
+        "features": {
+          "storage": 100,
+          "cpu": 2,
+          "ram": 4,
+          "ip": 1,
+          "control_panel": true,
+          "ssl": true,
+          "security":true,
+          "backups":true,
+          "bandwidth":true
+        }
+      },
+      {
+        "plan_name": "Managed cPanel 8gb",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 109,
+            "price_inr":10899.63,
+            "price_eur":95,
+            "price_gbp":79
+          },{
+            "tenure": 12,
+            "price": 90.83,
+            "price_inr":9074.69,
+            "price_eur":79.17,
+            "price_gbp":65.83
+          }
+        ],
+        "type":"linuxvpsserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 109,
+            "price_inr":10899.63,
+            "price_eur":95,
+            "price_gbp":79
+          },{
+            "tenure": 12,
+            "price": 90.83,
+            "price_inr":9074.69,
+            "price_eur":79.17,
+            "price_gbp":65.83
+          }
+        ],
+        "features": {
+          "storage": 150,
+          "cpu": 4,
+          "ram": 8,
+          "ip": 1,
+          "control_panel": true,
+          "ssl": true,
+          "security":true,
+          "backups":true,
+          "bandwidth":true
+        }
+      },
+      {
+        "plan_name": "Managed cPanel 16gb",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 169,
+            "price_inr":16883.92,
+            "price_eur":149,
+            "price_gbp":129
+          },{
+            "tenure": 12,
+            "price": 140.83,
+            "price_inr":14069.93,
+            "price_eur":124.17,
+            "price_gbp":107.50
+          }
+        ],
+        "type":"linuxvpsserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 169,
+            "price_inr":16883.92,
+            "price_eur":149,
+            "price_gbp":129
+          },{
+            "tenure": 12,
+            "price": 140.83,
+            "price_inr":14069.93,
+            "price_eur":124.17,
+            "price_gbp":107.50
+          }
+        ],
+        "features": {
+          "storage": 300,
+          "cpu": 8,
+          "ram": 16,
+          "ip": 1,
+          "control_panel": true,
+          "ssl": true,
+          "security":true,
+          "backups":true,
+          "bandwidth":true
+        }
+      },{
+        "plan_name": "Managed cPanel 32gb",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 279,
+            "price_inr":27873.45,
+            "price_eur":239,
+            "price_gbp":209
+          },{
+            "tenure": 12,
+            "price": 232.50,
+            "price_inr":23227.88,
+            "price_eur":199.17,
+            "price_gbp":174.17
+          }
+        ],
+        "type":"linuxvpsserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 279,
+            "price_inr":27873.45,
+            "price_eur":239,
+            "price_gbp":209
+          },{
+            "tenure": 12,
+            "price": 232.50,
+            "price_inr":23227.88,
+            "price_eur":199.17,
+            "price_gbp":174.17
+          }
+        ],
+        "features": {
+          "storage": 400,
+          "cpu": 16,
+          "ram": 32,
+          "ip": 1,
+          "control_panel": true,
+          "ssl": true,
+          "security":true,
+          "backups":true,
+          "bandwidth":true
+        }
+      },
+      {
+        "plan_name": "Managed cPanel 64gb",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 499,
+            "price_inr":49852.52,
+            "price_eur":449,
+            "price_gbp":389
+          },{
+            "tenure": 12,
+            "price": 415.83,
+            "price_inr":41543.77,
+            "price_eur":374.17,
+            "price_gbp":324.17
+          }
+        ],
+        "type":"linuxvpsserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 499,
+            "price_inr":49852.52,
+            "price_eur":449,
+            "price_gbp":389
+          },{
+            "tenure": 12,
+            "price": 415.83,
+            "price_inr":41543.77,
+            "price_eur":374.17,
+            "price_gbp":324.17
+          }
+        ],
+        "features": {
+          "storage": 800,
+          "cpu": 24,
+          "ram": 64,
+          "ip": 1,
+          "control_panel": true,
+          "ssl": true,
+          "security":true,
+          "backups":true,
+          "bandwidth":true
+        }
+      },
+      {
+        "plan_name": "Managed cPanel 128gb",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 1099,
+            "price_inr":109795.43,
+            "price_eur":949,
+            "price_gbp":819
+          },{
+            "tenure": 12,
+            "price": 915.83,
+            "price_inr":91496.19,
+            "price_eur":790.83,
+            "price_gbp":682.50
+          }
+        ],
+        "type":"linuxvpsserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 1099,
+            "price_inr":109795.43,
+            "price_eur":949,
+            "price_gbp":819
+          },{
+            "tenure": 12,
+            "price": 915.83,
+            "price_inr":91496.19,
+            "price_eur":790.83,
+            "price_gbp":682.50
+          }
+        ],
+        "features": {
+          "storage": 1228,
+          "cpu": 32,
+          "ram": 128,
+          "ip": 1,
+          "control_panel": true,
+          "ssl": true,
+          "security":true,
+          "backups":true,
+          "bandwidth":true
+        }
+      },
+      {
+        "plan_name": "Managed cPanel 160gb",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 1399,
+            "price_inr":139766.89,
+            "price_eur":1199,
+            "price_gbp":1039
+          },{
+            "tenure": 12,
+            "price": 1165.83,
+            "price_inr":116472.41,
+            "price_eur":999.17,
+            "price_gbp":865.83
+          }
+        ],
+        "type":"linuxvpsserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 1399,
+            "price_inr":139766.89,
+            "price_eur":1199,
+            "price_gbp":1039
+          },{
+            "tenure": 12,
+            "price": 1165.83,
+            "price_inr":116472.41,
+            "price_eur":999.17,
+            "price_gbp":865.83
+          }
+        ],
+        "features": {
+          "storage": 1433,
+          "cpu": 48,
+          "ram": 160,
+          "ip": 1,
+          "control_panel": true,
+          "ssl": true,
+          "security":true,
+          "backups":true,
+          "bandwidth":true
+        }
+      },
+      {
+        "plan_name": "Managed cPanel 256gb",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 2199,
+            "price_inr":219690.77,
+            "price_eur":1899,
+            "price_gbp":1599
+          },{
+            "tenure": 12,
+            "price": 1832.50,
+            "price_inr":183075.64,
+            "price_eur":1582.50,
+            "price_gbp":1332.50
+          }
+        ],
+        "type":"linuxvpsserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 2199,
+            "price_inr":219690.77,
+            "price_eur":1899,
+            "price_gbp":1599
+          },{
+            "tenure": 12,
+            "price": 1832.50,
+            "price_inr":183075.64,
+            "price_eur":1582.50,
+            "price_gbp":1332.50
+          }
+        ],
+        "features": {
+          "storage": 2048,
+          "cpu": 64,
+          "ram": 256,
+          "ip": 1,
+          "control_panel": true,
+          "ssl": true,
+          "security":true,
+          "backups":true,
+          "bandwidth":true
         }
       }
-    ]
+      
+    ],
+    "support": {
+  "livechatbot": true,
+  "aichatbot": false,
+  "ticket": true,
+  "whatsapp": false,
+  "call": true
+}
   },
   {
     "provider_name": "NameCheap",
@@ -235,7 +1056,7 @@
     "plans": [
       {
         "plan_name": "Start Dock",
-        "price": [
+        "prices": [
           {
             "tenure": 36,
             "price": "$1.99"
@@ -730,20 +1551,27 @@
           "Softaculous 1-Click Install": true,
           "ssl": true
         },
-        "renewal_price": "$ 11.95",
-        "old_price": "$ 11.95",
-        "price": [
+        "renewal_price": "$11.95",
+        "old_price": "$11.95",
+        "support":{
+          "livechatbot":null,
+          "aichatbot": null,
+          "ticket": null,
+          "whatsapp": null,
+          "call":null
+        },
+        "prices": [
           {
             "tenure": 36,
-            "price": "1.95"
+            "price": "$1.95"
           },
           {
             "tenure": 12,
-            "price": "3.49"
+            "price": "$3.49"
           },
           {
             "tenure": 1,
-            "price": "14.95"
+            "price": "$14.95"
           }
         ]
       },
@@ -770,19 +1598,19 @@
           "ssl": true
         },
         "renewal_price": null,
-        "old_price": "$ 17.95",
+        "old_price": "$17.95",
         "price": [
           {
             "tenure": 36,
-            "price": "2.95"
+            "price": "$2.95"
           },
           {
             "tenure": 12,
-            "price": "4.49"
+            "price": "$4.49"
           },
           {
             "tenure": 1,
-            "price": "19.95"
+            "price": "$19.95"
           }
         ]
       },
@@ -809,19 +1637,19 @@
           "ssl": true
         },
         "renewal_price": null,
-        "old_price": "$ 21.95",
+        "old_price": "$21.95",
         "price": [
           {
             "tenure": 36,
-            "price": "3.95"
+            "price": "$3.95"
           },
           {
             "tenure": 12,
-            "price": "5.49"
+            "price": "$5.49"
           },
           {
             "tenure": 1,
-            "price": "23.95"
+            "price": "$23.95"
           }
         ]
       }
@@ -996,19 +1824,19 @@
         "prices": [
           {
             "tenure": 36,
-            "price": "Rs 149.95"
+            "price": "Rs149.95"
           },
           {
             "tenure": 24,
-            "price": "Rs 199.95"
+            "price": "Rs199.95"
           },
           {
             "tenure": 12,
-            "price": "Rs 249.95"
+            "price": "Rs249.95"
           },
           {
             "tenure": 1,
-            "price": "Rs 649.99"
+            "price": "Rs649.99"
           }
         ],
         "features": {
@@ -1092,19 +1920,19 @@
         "prices": [
           {
             "tenure": 36,
-            "price": "Rs 260.95"
+            "price": "R260.95"
           },
           {
             "tenure": 24,
-            "price": "Rs 300.95"
+            "price": "R300.95"
           },
           {
             "tenure": 12,
-            "price": "Rs 360.95"
+            "price": "R360.95"
           },
           {
             "tenure": 1,
-            "price": "Rs 861.99"
+            "price": "R861.99"
           }
         ],
         "features": {
@@ -1188,19 +2016,19 @@
         "prices": [
           {
             "tenure": 36,
-            "price": "Rs 349.95"
+            "price": "R349.95"
           },
           {
             "tenure": 24,
-            "price": "Rs 399.95"
+            "price": "R399.95"
           },
           {
             "tenure": 12,
-            "price": "Rs 449.95"
+            "price": "R449.95"
           },
           {
             "tenure": 1,
-            "price": "Rs 1249.99"
+            "price": "R1249.99"
           }
         ],
         "features": {
@@ -1284,19 +2112,19 @@
         "prices": [
           {
             "tenure": 36,
-            "price": "Rs 590.95"
+            "price": "R590.95"
           },
           {
             "tenure": 24,
-            "price": "Rs 640.95"
+            "price": "Rs640.95"
           },
           {
             "tenure": 12,
-            "price": "Rs 690.95"
+            "price": "R690.95"
           },
           {
             "tenure": 1,
-            "price": "Rs 1572.99"
+            "price": "R1572.99"
           }
         ],
         "features": {
@@ -1382,7 +2210,7 @@
     "plans": [
       {
         "plan_name": "Web Hosting Launch",
-        "price": [
+        "prices": [
           {
             "tenure": 1,
             "price": "$4.99"
@@ -1785,7 +2613,7 @@
     "plans": [
       {
         "plan_name": "Bronze",
-        "price": [
+        "prices": [
           {
             "tenure": 1,
             "price": "$0.60"
@@ -1796,7 +2624,7 @@
           },
           {
             "tenure": 36,
-            "price": "2.69"
+            "price": "$2.69"
           }
         ],
         "old_price": "$6.00",
@@ -1886,17 +2714,17 @@
     "plans": [
       {
         "plan_name": "Mini",
-        "price": [
+        "prices": [
           {
             "tenure": 12,
-            "price": "2.95"
+            "price": "$2.95"
           },
           {
             "tenure": 1,
-            "price": "11.95"
+            "price": "$11.95"
           },{
             "tenure": 36,
-            "price": "2.95"
+            "price": "$2.95"
           }
         ],
         "old_price": null,
@@ -1922,21 +2750,21 @@
       },
       {
         "plan_name": "Start",
-        "price": [
+        "prices": [
           {
             "tenure": 12,
-            "price": "5.95"
+            "price": "$5.95"
           },{
             "tenure": 36,
-            "price": "5.95"
+            "price": "$5.95"
           },
           {
             "tenure": 1,
-            "price": "14.95"
+            "price": "$14.95"
           }
         ],
         "old_price": null,
-        "renewal_price": "14.95",
+        "renewal_price": "$14.95",
         "features": {
           "backups": "Automated Backups",
           "security": "Standard",
@@ -1958,21 +2786,21 @@
       },
       {
         "plan_name": "Advanced",
-        "price": [
+        "prices": [
           {
             "tenure": 12,
-            "price": "9.95"
+            "price": "$9.95"
           },{
             "tenure": 36,
-            "price": "9.95"
+            "price": "$9.95"
           },
           {
             "tenure": 1,
-            "price": "19.95"
+            "price": "$19.95"
           }
         ],
         "old_price": null,
-        "renewal_price": "19.95",
+        "renewal_price": "$19.95",
         "features": {
           "backups": "Automated Backups",
           "security": "Standard",
@@ -1994,22 +2822,22 @@
       },
       {
         "plan_name": "Entry Cloud",
-        "price": [
+        "prices": [
           {
             "tenure": 36,
-            "price": "24.95"
+            "price": "$24.95"
           },
           {
             "tenure": 12,
-            "price": "14.95"
+            "price": "$14.95"
           },
           {
             "tenure": 1,
-            "price": "34.95"
+            "price": "$34.95"
           }
         ],
         "old_price": null,
-        "renewal_price": "39.95",
+        "renewal_price": "$39.95",
         "features": {
           "Dedicated 2 CPU's & 2GB RAM": true,
           "cpu": 2,

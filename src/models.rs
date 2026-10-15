@@ -38,7 +38,7 @@ pub struct Plan {
     pub plan_name: String,
 
     #[serde(default)]
-    pub price: Option<Vec<PriceEntry>>,
+    pub prices: Option<Vec<PriceEntry>>,
 
     #[serde(default)]
     pub features: Option<Map<String, Value>>,
