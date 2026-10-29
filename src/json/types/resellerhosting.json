@@ -1,0 +1,2073 @@
+[
+    {
+    "provider_name": "NameCheap",
+    "plans": [
+{
+        "plan_name": "Nebula",
+          "prices": [
+          {
+            "tenure": 1,
+            "price":25.88,
+            "price_inr": 2456.79,
+            "price_eur":23.06,
+            "price_gbp":19.41
+          },{
+            "tenure": 3,
+            "price":24.88,
+            "price_inr": 2361.86,
+            "price_eur":22.16,
+            "price_gbp":18.66
+          }, {
+            "tenure": 12,
+            "price":22.88,
+            "price_inr": 2172.00,
+            "price_eur":20.38,
+            "price_gbp":17.16
+          }
+        ],
+        "type": "reseller",
+        "renewal_price": 
+          [
+          {
+            "tenure": 1,
+            "price":25.88,
+            "price_inr":2456.79,
+            "price_eur":23.06,
+            "price_gbp":19.41
+          },{
+            "tenure": 3,
+            "price":25.88,
+            "price_inr":2456.79,
+            "price_eur":23.06,
+            "price_gbp":19.41
+          }, {
+            "tenure": 12,
+            "price":25.88,
+            "price_inr":2456.79,
+            "price_eur":23.06,
+            "price_gbp":19.41
+          }],
+        "features": {
+          "storage": 30,
+          "inodes":600000,
+          "bandwidth": true,
+          "cpanel":true,
+          "cpanel_accounts":25,
+          "ai_tools" : true,
+          "money_back":30,
+          "security":true,
+          "cdn":true,
+          "free_ssl":true,
+          "migration":true,
+          "free_domain":true,
+          "email":true,
+          "email_accounts":30,
+          "email_forwards_mailbox":20,
+          "email_forwards_domain":200,
+          "mysql":true,
+          "postgresql":true,
+          "apache":true,
+          "php":true,
+          "mariadb":true,
+          "perl":true,
+          "javascript":true,
+          "ruby":true
+        }
+      },
+      {
+        "plan_name": "Galaxy Expert",
+          "prices": [
+          {
+            "tenure": 1,
+            "price":51.88,
+            "price_inr": 4924.97,
+            "price_eur":46.22,
+            "price_gbp":38.92
+          },{
+            "tenure": 3,
+            "price":48.88,
+            "price_inr": 4640.18,
+            "price_eur":43.55,
+            "price_gbp":36.67
+          }, {
+            "tenure": 12,
+            "price":47.88,
+            "price_inr": 4545.25,
+            "price_eur":42.65,
+            "price_gbp":35.92
+          }
+        ],
+        "type": "reseller",
+        "renewal_price": 
+          [
+          {
+            "tenure": 1,
+            "price":51.88,
+            "price_inr":4924.97,
+            "price_eur":46.22,
+            "price_gbp":38.92
+          },{
+            "tenure": 3,
+            "price":51.88,
+            "price_inr":4924.97,
+            "price_eur":46.22,
+            "price_gbp":38.92
+          }, {
+            "tenure": 12,
+            "price":51.88,
+            "price_inr":4924.97,
+            "price_eur":46.22,
+            "price_gbp":38.92
+          }],
+        "features": {
+          "storage": 90,
+          "inodes":900000,
+          "bandwidth": true,
+          "cpanel":true,
+          "cpanel_accounts":100,
+          "ai_tools" : true,
+          "money_back":30,
+          "security":true,
+          "cdn":true,
+          "free_ssl":true,
+          "migration":true,
+          "free_domain":true,
+          "email":true,
+          "email_accounts":true,
+          "email_forwards_mailbox":20,
+          "email_forwards_domain":200,
+          "mysql":true,
+          "postgresql":true,
+          "apache":true,
+          "php":true,
+          "mariadb":true,
+          "perl":true,
+          "javascript":true,
+          "ruby":true
+        }
+      },
+      {
+        "plan_name": "Universe Pro",
+          "prices": [
+          {
+            "tenure": 1,
+            "price":73.88,
+            "price_inr": 7013.43,
+            "price_eur":65.82,
+            "price_gbp":55.42
+          },{
+            "tenure": 3,
+            "price":71.88,
+            "price_inr": 6823.57,
+            "price_eur":64.04,
+            "price_gbp":53.92
+          }, {
+            "tenure": 12,
+            "price":69.88,
+            "price_inr": 6633.71,
+            "price_eur":62.25,
+            "price_gbp":52.42
+          }
+        ],
+        "type": "reseller",
+        "renewal_price": 
+          [
+          {
+            "tenure": 1,
+            "price":26.88,
+            "price_inr": 7013.43,
+            "price_eur":65.82,
+            "price_gbp":55.42
+          },{
+            "tenure": 3,
+            "price":11.57,
+            "price_inr": 7013.43,
+            "price_eur":65.82,
+            "price_gbp":55.42
+          }, {
+            "tenure": 12,
+            "price":10.23,
+            "price_inr": 7013.43,
+            "price_eur":65.82,
+            "price_gbp":55.42
+          }],
+        "features": {
+          "storage": 150,
+          "inodes":1200000,
+          "bandwidth": true,
+          "cpanel":true,
+          "cpanel_accounts":150,
+          "ai_tools" : true,
+          "money_back":30,
+          "security":true,
+          "cdn":true,
+          "free_ssl":true,
+          "migration":true,
+          "free_domain":true,
+          "email":true,
+          "email_accounts":true,
+          "email_forwards_mailbox":20,
+          "email_forwards_domain":200,
+          "mysql":true,
+          "postgresql":true,
+          "apache":true,
+          "php":true,
+          "mariadb":true,
+          "perl":true,
+          "javascript":true,
+          "ruby":true
+        }
+      }         
+    ]
+  },
+   {
+    "provider_name": "StableHost",
+    "plans": [
+           {
+      "plan_name": "Reseller Basic",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 12.71
+        },
+        {
+          "tenure": 3,
+          "price": 12.71
+        },
+        {
+          "tenure": 6,
+          "price": 12.71
+        },
+        {
+          "tenure": 12,
+          "price": 11.65
+        }
+      ],
+      "type": "resellerhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 12.71
+        },
+        {
+          "tenure": 3,
+          "price": 12.71
+        },
+        {
+          "tenure": 6,
+          "price": 12.71
+        },
+        {
+          "tenure": 12,
+          "price": 11.65
+        }
+      ],
+      "features": {
+        "storage": 20,
+        "storage_unit": "GB",
+        "storage_type": "SSD",
+        "bandwidth": true,
+        "bandwidth_unit": true,
+        "client_accounts": 10,
+        "websites": true,
+        "network_speed": 1,
+        "network_speed_unit": "Gbps",
+        "ram": 1,
+        "ram_unit": "GB",
+        "cpu": 1,
+        "cpu_unit": "core",
+        "cpu_allocation": "100%",
+        "io_speed": 3,
+        "io_speed_unit": "MB/s",
+        "iops": 300,
+        "php_processes": 15,
+        "total_max_processes": 30,
+        "mysql_connections": 15,
+        "control_panel": "cPanel",
+        "reseller_control_panel": "WHM",
+        "private_label_reseller": true,
+        "unlimited_mysql_databases": true,
+        "unlimited_ftp_accounts": true,
+        "unlimited_email_accounts": true,
+        "unlimited_email_forwarders": true,
+        "unlimited_email_autoresponders": true,
+        "unlimited_mailing_lists": true,
+        "email_spam_filtering": true,
+        "email_virus_filtering": true,
+        "webmail": true,
+        "imap": true,
+        "pop3": true,
+        "smtp": true,
+        "ssl": true,
+        "ssl_provider": "Let's Encrypt",
+        "daily_backups": true,
+        "backup_software": "R1Soft",
+        "website_builder": true,
+        "website_builder_name": "Site.Pro",
+        "one_click_installer": true,
+        "one_click_installer_name": "Softaculous",
+        "application_count": 400,
+        "web_server": "LiteSpeed",
+        "server_monitoring": "24/7",
+        "support_hours": "24/7/365",
+        "uptime_sla": 99.9,
+        "moneyback_guarantee_days": 45,
+        "free_website_migration": true,
+        "ssh_access": "Available for additional fee",
+        "ssd_drives": true,
+        "clustered_dns": true,
+        "datacenters": [
+          "Phoenix",
+          "Chicago",
+          "Amsterdam"
+        ],
+        "php": true,
+        "mariadb": true,
+        "mysql": true,
+        "perl": true,
+        "server_side_includes": true,
+        "client_account_ram": 1,
+        "client_account_ram_unit": "GB",
+        "client_account_cpu": 1,
+        "client_account_cpu_unit": "core",
+        "client_account_io_speed": 3,
+        "client_account_io_speed_unit": "MB/s",
+        "client_account_php_processes": 15,
+        "client_account_total_max_processes": 30,
+        "client_account_mysql_connections": 15,
+        "client_account_iops": 300
+      }
+    },
+    {
+      "plan_name": "Reseller Pro",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 25.43
+        },
+        {
+          "tenure": 3,
+          "price": 25.43
+        },
+        {
+          "tenure": 6,
+          "price": 25.43
+        },
+        {
+          "tenure": 12,
+          "price": 23.31
+        }
+      ],
+      "type": "resellerhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 25.43
+        },
+        {
+          "tenure": 3,
+          "price": 25.43
+        },
+        {
+          "tenure": 6,
+          "price": 25.43
+        },
+        {
+          "tenure": 12,
+          "price": 23.31
+        }
+      ],
+      "features": {
+        "storage": 40,
+        "storage_unit": "GB",
+        "storage_type": "SSD",
+        "bandwidth": true,
+        "bandwidth_unit": true,
+        "client_accounts": 50,
+        "websites": true,
+        "network_speed": 1,
+        "network_speed_unit": "Gbps",
+        "ram": 1,
+        "ram_unit": "GB",
+        "cpu": 1,
+        "cpu_unit": "core",
+        "cpu_allocation": "100%",
+        "io_speed": 3,
+        "io_speed_unit": "MB/s",
+        "iops": 300,
+        "php_processes": 15,
+        "total_max_processes": 30,
+        "mysql_connections": 15,
+        "control_panel": "cPanel",
+        "reseller_control_panel": "WHM",
+        "private_label_reseller": true,
+        "unlimited_mysql_databases": true,
+        "unlimited_ftp_accounts": true,
+        "unlimited_email_accounts": true,
+        "unlimited_email_forwarders": true,
+        "unlimited_email_autoresponders": true,
+        "unlimited_mailing_lists": true,
+        "email_spam_filtering": true,
+        "email_virus_filtering": true,
+        "webmail": true,
+        "imap": true,
+        "pop3": true,
+        "smtp": true,
+        "ssl": true,
+        "ssl_provider": "Let's Encrypt",
+        "daily_backups": true,
+        "backup_software": "R1Soft",
+        "website_builder": true,
+        "website_builder_name": "Site.Pro",
+        "one_click_installer": true,
+        "one_click_installer_name": "Softaculous",
+        "application_count": 400,
+        "web_server": "LiteSpeed",
+        "server_monitoring": "24/7",
+        "support_hours": "24/7/365",
+        "uptime_sla": 99.9,
+        "moneyback_guarantee_days": 45,
+        "free_website_migration": true,
+        "ssh_access": "Available for additional fee",
+        "ssd_drives": true,
+        "clustered_dns": true,
+        "datacenters": [
+          "Phoenix",
+          "Chicago",
+          "Amsterdam"
+        ],
+        "php": true,
+        "mariadb": true,
+        "mysql": true,
+        "perl": true,
+        "server_side_includes": true,
+        "client_account_ram": 1,
+        "client_account_ram_unit": "GB",
+        "client_account_cpu": 1,
+        "client_account_cpu_unit": "core",
+        "client_account_io_speed": 3,
+        "client_account_io_speed_unit": "MB/s",
+        "client_account_php_processes": 15,
+        "client_account_total_max_processes": 30,
+        "client_account_mysql_connections": 15,
+        "client_account_iops": 300
+      }
+    },
+    {
+      "plan_name": "Reseller Plus",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 38.15
+        },
+        {
+          "tenure": 3,
+          "price": 38.15
+        },
+        {
+          "tenure": 6,
+          "price": 38.15
+        },
+        {
+          "tenure": 12,
+          "price": 34.97
+        }
+      ],
+      "type": "resellerhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 38.15
+        },
+        {
+          "tenure": 3,
+          "price": 38.15
+        },
+        {
+          "tenure": 6,
+          "price": 38.15
+        },
+        {
+          "tenure": 12,
+          "price": 34.97
+        }
+      ],
+      "features": {
+        "storage": 60,
+        "storage_unit": "GB",
+        "storage_type": "SSD",
+        "bandwidth": true,
+        "bandwidth_unit": true,
+        "client_accounts": 100,
+        "websites": true,
+        "network_speed": 1,
+        "network_speed_unit": "Gbps",
+        "ram": 1,
+        "ram_unit": "GB",
+        "cpu": 1,
+        "cpu_unit": "core",
+        "cpu_allocation": "100%",
+        "io_speed": 3,
+        "io_speed_unit": "MB/s",
+        "iops": 300,
+        "php_processes": 15,
+        "total_max_processes": 30,
+        "mysql_connections": 15,
+        "control_panel": "cPanel",
+        "reseller_control_panel": "WHM",
+        "private_label_reseller": true,
+        "unlimited_mysql_databases": true,
+        "unlimited_ftp_accounts": true,
+        "unlimited_email_accounts": true,
+        "unlimited_email_forwarders": true,
+        "unlimited_email_autoresponders": true,
+        "unlimited_mailing_lists": true,
+        "email_spam_filtering": true,
+        "email_virus_filtering": true,
+        "webmail": true,
+        "imap": true,
+        "pop3": true,
+        "smtp": true,
+        "ssl": true,
+        "ssl_provider": "Let's Encrypt",
+        "daily_backups": true,
+        "backup_software": "R1Soft",
+        "website_builder": true,
+        "website_builder_name": "Site.Pro",
+        "one_click_installer": true,
+        "one_click_installer_name": "Softaculous",
+        "application_count": 400,
+        "web_server": "LiteSpeed",
+        "server_monitoring": "24/7",
+        "support_hours": "24/7/365",
+        "uptime_sla": 99.9,
+        "moneyback_guarantee_days": 45,
+        "free_website_migration": true,
+        "ssh_access": "Available for additional fee",
+        "ssd_drives": true,
+        "clustered_dns": true,
+        "datacenters": [
+          "Phoenix",
+          "Chicago",
+          "Amsterdam"
+        ],
+        "php": true,
+        "mariadb": true,
+        "mysql": true,
+        "perl": true,
+        "server_side_includes": true,
+        "client_account_ram": 1,
+        "client_account_ram_unit": "GB",
+        "client_account_cpu": 1,
+        "client_account_cpu_unit": "core",
+        "client_account_io_speed": 3,
+        "client_account_io_speed_unit": "MB/s",
+        "client_account_php_processes": 15,
+        "client_account_total_max_processes": 30,
+        "client_account_mysql_connections": 15,
+        "client_account_iops": 300
+      }
+    }
+
+    ]
+  },
+  {
+    "provider_name": "HostArmada",
+    "plans": [
+                {
+      "plan_name": "Sitedust",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 24.71
+        },
+        {
+          "tenure": 12,
+          "price": 22.24
+        },
+        {
+          "tenure": 24,
+          "price": 21.00
+        },
+        {
+          "tenure": 6,
+          "price": 23.47
+        }
+      ],
+      "type": "resellerhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 32.95
+        },
+        {
+          "tenure": 12,
+          "price": 29.65
+        },
+        {
+          "tenure": 24,
+          "price": 28.00
+        },
+        {
+          "tenure": 6,
+          "price": 31.30
+        }
+      ],
+      "features": {
+        "websites": true,
+        "storage": 50,
+        "storage_unit": "GB",
+        "storage_type": "NVMe SSD",
+        "cpanel_accounts": 40,
+        "bandwidth": 3000,
+        "bandwidth_unit": "TB/month",
+        "cpu": 2,
+        "ram": 2,
+        "ram_unit": "GB",
+        "free_website_transfers": 10,
+        "addon_domains": true,
+        "parked_domains": true,
+        "subdomains": true,
+        "money_back_days": 45,
+        "backups": 30,
+        "backup_frequency": "daily",
+        "free_ssl": true,
+        "ssl_provider": "Sectigo",
+        "free_whitelabel": true,
+        "private_nameservers": true,
+        "whm_access": true,
+        "control_panel": "cPanel",
+        "control_panel_version": "Latest Stable",
+        "web_server": "LiteSpeed Enterprise",
+        "web_server_cache": "Static and dynamic",
+        "http_protocol": "HTTP/3",
+        "dynamic_caching": true,
+        "object_caching": "Memcached",
+        "cloudflare": true,
+        "network_firewall": true,
+        "web_application_firewall": true,
+        "ddos_protection": true,
+        "malware_scanning": true,
+        "malware_removal": true,
+        "account_isolation": true,
+        "live_server_monitoring": "24/7/365",
+        "uptime_guarantee": "99.9%",
+        "ftp_accounts": true,
+        "email_accounts": true,
+        "email_filtering": "Spam Experts",
+        "mysql_databases": true,
+        "php_versions": [
+          "8.3",
+          "8.2",
+          "8.1",
+          "7.4",
+          "7.3",
+          "7.2",
+          "7.1",
+          "7.0",
+          "5.6"
+        ],
+        "one_click_installer": "Softaculous",
+        "wordpress_optimized": true,
+        "wp_cli": true,
+        "wordpress_staging": true,
+        "support": {
+          "live_chat": true,
+          "ticket": true,
+          "call": true,
+          "availability": "24/7/365"
+        }
+      }
+    },
+    {
+      "plan_name": "Protoseller",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 32.96
+        },
+        {
+          "tenure": 12,
+          "price": 29.66
+        },
+        {
+          "tenure": 24,
+          "price": 28.02
+        },
+        {
+          "tenure": 6,
+          "price": 31.31
+        }
+      ],
+      "type": "resellerhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 43.95
+        },
+        {
+          "tenure": 12,
+          "price": 39.55
+        },
+        {
+          "tenure": 24,
+          "price": 37.35
+        },
+        {
+          "tenure": 6,
+          "price": 41.75
+        }
+      ],
+      "features": {
+        "websites": true,
+        "storage": 80,
+        "storage_unit": "GB",
+        "storage_type": "NVMe SSD",
+        "cpanel_accounts": 60,
+        "bandwidth": 6000,
+        "bandwidth_unit": "TB/month",
+        "cpu": 2,
+        "ram": 2,
+        "ram_unit": "GB",
+        "free_website_transfers": 20,
+        "addon_domains": true,
+        "parked_domains": true,
+        "subdomains": true,
+        "money_back_days": 45,
+        "backups": 30,
+        "backup_frequency": "daily",
+        "free_ssl": true,
+        "ssl_provider": "Sectigo",
+        "free_whitelabel": true,
+        "private_nameservers": true,
+        "whm_access": true,
+        "control_panel": "cPanel",
+        "control_panel_version": "Latest Stable",
+        "web_server": "LiteSpeed Enterprise",
+        "web_server_cache": "Static and dynamic",
+        "http_protocol": "HTTP/3",
+        "dynamic_caching": true,
+        "object_caching": "Memcached",
+        "cloudflare": true,
+        "network_firewall": true,
+        "web_application_firewall": true,
+        "ddos_protection": true,
+        "malware_scanning": true,
+        "malware_removal": true,
+        "account_isolation": true,
+        "live_server_monitoring": "24/7/365",
+        "uptime_guarantee": "99.9%",
+        "ftp_accounts": true,
+        "email_accounts": true,
+        "email_filtering": "Spam Experts",
+        "mysql_databases": true,
+        "php_versions": [
+          "8.3",
+          "8.2",
+          "8.1",
+          "7.4",
+          "7.3",
+          "7.2",
+          "7.1",
+          "7.0",
+          "5.6"
+        ],
+        "one_click_installer": "Softaculous",
+        "wordpress_optimized": true,
+        "wp_cli": true,
+        "wordpress_staging": true,
+        "support": {
+          "live_chat": true,
+          "ticket": true,
+          "call": true,
+          "availability": "24/7/365"
+        }
+      }
+    },
+    {
+      "plan_name": "Web Giant",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 41.21
+        },
+        {
+          "tenure": 12,
+          "price": 37.09
+        },
+        {
+          "tenure": 24,
+          "price": 35.03
+        },
+        {
+          "tenure": 6,
+          "price": 39.15
+        }
+      ],
+      "type": "resellerhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 54.95
+        },
+        {
+          "tenure": 12,
+          "price": 49.95
+        },
+        {
+          "tenure": 24,
+          "price": 46.70
+        },
+        {
+          "tenure": 6,
+          "price": 52.20
+        }
+      ],
+      "features": {
+        "websites": true,
+        "storage": 110,
+        "storage_unit": "GB",
+        "storage_type": "NVMe SSD",
+        "cpanel_accounts": 100,
+        "bandwidth": 9000,
+        "bandwidth_unit": "TB/month",
+        "cpu": 2,
+        "ram": 2,
+        "ram_unit": "GB",
+        "free_website_transfers": true,
+        "addon_domains": true,
+        "parked_domains": true,
+        "subdomains": true,
+        "money_back_days": 45,
+        "backups": 30,
+        "backup_frequency": "daily",
+        "free_ssl": true,
+        "ssl_provider": "Sectigo",
+        "free_whitelabel": true,
+        "private_nameservers": true,
+        "whm_access": true,
+        "control_panel": "cPanel",
+        "control_panel_version": "Latest Stable",
+        "web_server": "LiteSpeed Enterprise",
+        "web_server_cache": "Static and dynamic",
+        "http_protocol": "HTTP/3",
+        "dynamic_caching": true,
+        "object_caching": "Memcached",
+        "cloudflare": true,
+        "network_firewall": true,
+        "web_application_firewall": true,
+        "ddos_protection": true,
+        "malware_scanning": true,
+        "malware_removal": true,
+        "account_isolation": true,
+        "live_server_monitoring": "24/7/365",
+        "uptime_guarantee": "99.9%",
+        "ftp_accounts": true,
+        "email_accounts": true,
+        "email_filtering": "Spam Experts",
+        "mysql_databases": true,
+        "php_versions": [
+          "8.3",
+          "8.2",
+          "8.1",
+          "7.4",
+          "7.3",
+          "7.2",
+          "7.1",
+          "7.0",
+          "5.6"
+        ],
+        "one_click_installer": "Softaculous",
+        "wordpress_optimized": true,
+        "wp_cli": true,
+        "wordpress_staging": true,
+        "support": {
+          "live_chat": true,
+          "ticket": true,
+          "call": true,
+          "availability": "24/7/365"
+        }
+      }
+    },
+    {
+      "plan_name": "Site Nova",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 63.49
+        },
+        {
+          "tenure": 6,
+          "price": 60.31
+        },
+        {
+          "tenure": 12,
+          "price": 57.13
+        },
+        {
+          "tenure": 36,
+          "price": 53.96
+        }
+      ],
+      "type": "resellerhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 86.45
+        },
+        {
+          "tenure": 12,
+          "price": 76.18
+        },
+        {
+          "tenure": 24,
+          "price": 71.94
+        },
+        {
+          "tenure": 6,
+          "price": 80.41
+        }
+      ],
+      "features": {
+        "websites": true,
+        "storage": 200,
+        "storage_unit": "GB",
+        "storage_type": "NVMe SSD",
+        "cpanel_accounts": 150,
+        "bandwidth": 1200,
+        "bandwidth_unit": "TB/month",
+        "cpu": 2,
+        "ram": 2,
+        "ram_unit": "GB",
+        "free_website_transfers": true,
+        "addon_domains": true,
+        "parked_domains": true,
+        "subdomains": true,
+        "money_back_days": 45,
+        "backups": 30,
+        "backup_frequency": "daily",
+        "free_ssl": true,
+        "ssl_provider": "Sectigo",
+        "free_whitelabel": true,
+        "private_nameservers": true,
+        "whm_access": true,
+        "control_panel": "cPanel",
+        "control_panel_version": "Latest Stable",
+        "web_server": "LiteSpeed Enterprise",
+        "web_server_cache": "Static and dynamic",
+        "http_protocol": "HTTP/3",
+        "dynamic_caching": true,
+        "object_caching": "Memcached",
+        "cloudflare": true,
+        "network_firewall": true,
+        "web_application_firewall": true,
+        "ddos_protection": true,
+        "malware_scanning": true,
+        "malware_removal": true,
+        "account_isolation": true,
+        "live_server_monitoring": "24/7/365",
+        "uptime_guarantee": "99.9%",
+        "ftp_accounts": true,
+        "email_accounts": true,
+        "email_filtering": "Spam Experts",
+        "mysql_databases": true,
+        "php_versions": [
+          "8.3",
+          "8.2",
+          "8.1",
+          "7.4",
+          "7.3",
+          "7.2",
+          "7.1",
+          "7.0",
+          "5.6"
+        ],
+        "one_click_installer": "Softaculous",
+        "wordpress_optimized": true,
+        "wp_cli": true,
+        "wordpress_staging": true,
+        "support": {
+          "live_chat": true,
+          "ticket": true,
+          "call": true,
+          "availability": "24/7/365"
+        }
+      }
+    }
+ 
+    
+        
+    ]
+
+},
+{
+    "provider_name": "ChemiCloud",
+    "plans": [
+          {
+      "plan_name": "Kickstart",
+      "type": "reseller",
+      "prices": [
+        {"tenure": 1, "price": 17.95},
+        {"tenure": 6, "price": 17.95},
+        {"tenure": 12, "price": 17.95},
+        {"tenure": 24, "price": 24.95},
+        {"tenure": 36, "price": 24.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 34.95},
+        {"tenure": 6, "price": 34.95},
+        {"tenure": 12, "price": 34.95},
+        {"tenure": 24, "price": 34.95},
+        {"tenure": 36, "price": 34.95}
+      ],
+      "features": {
+        "websites": true,
+        "storage": 60,
+        "storage_type": "NVMe",
+        "bandwidth": 3000,
+        "cpanel_accounts": 40,
+        "control_panel": true,
+        "reseller_panel": true,
+        "white_label": true,
+        "private_nameservers": true,
+        "ssl": true,
+        "cpu": 2,
+        "ram": 3,
+        "power_boost": true,
+        "billing_software": true,
+        "blesta": true,
+        "whmcs": false,
+        "daily_backups": true,
+        "backup_retention_days": 30,
+        "free_migration": true,
+        "support": true,
+        "data_center_locations": 9,
+        "money_back_guarantee_days": 45,
+        "uptime_guarantee": "99.99%",
+        "web_server": true,
+        "cloudlinux": true,
+        "account_isolation": true,
+        "imunify360": true,
+        "malware_scanning": true,
+        "malware_quarantine": true,
+        "malware_removal": true,
+        "cloudflare_cdn": true,
+        "litespeed_cache": true,
+        "http3": true,
+        "redis": true,
+        "softaculous": true,
+        "wordpress_installer": true,
+        "php_versions": "5.6 to 8.4",
+        "database_server": "MariaDB 10.6",
+        "databases": true,
+        "inodes": true,
+        "ssh": true,
+        "git": true,
+        "wp_cli": true,
+        "cron_jobs": true,
+        "email_accounts": true,
+        "email_forwarders": true,
+        "mailchannels": true,
+        "free_domain": true,
+        "overselling": true,
+        "upgrade_without_migration": true,
+        "upgrade_without_downtime": true
+      }
+    },
+        {
+      "plan_name": "Kickstart (Account optimized)",
+      "type": "reseller",
+      "prices": [
+        {"tenure": 1, "price": 17.95},
+        {"tenure": 6, "price": 17.95},
+        {"tenure": 12, "price": 17.95},
+        {"tenure": 24, "price": 24.95},
+        {"tenure": 36, "price": 24.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 34.95},
+        {"tenure": 6, "price": 34.95},
+        {"tenure": 12, "price": 34.95},
+        {"tenure": 24, "price": 34.95},
+        {"tenure": 36, "price": 34.95}
+      ],
+      "features": {
+        "websites": true,
+        "storage": 40,
+        "storage_type": "NVMe",
+        "bandwidth": 3000,
+        "cpanel_accounts": 60,
+        "control_panel": true,
+        "reseller_panel": true,
+        "white_label": true,
+        "private_nameservers": true,
+        "ssl": true,
+        "cpu": 2,
+        "ram": 3,
+        "power_boost": true,
+        "billing_software": true,
+        "blesta": true,
+        "whmcs": false,
+        "daily_backups": true,
+        "backup_retention_days": 30,
+        "free_migration": true,
+        "support": true,
+        "data_center_locations": 9,
+        "money_back_guarantee_days": 45,
+        "uptime_guarantee": "99.99%",
+        "web_server": true,
+        "cloudlinux": true,
+        "account_isolation": true,
+        "imunify360": true,
+        "malware_scanning": true,
+        "malware_quarantine": true,
+        "malware_removal": true,
+        "cloudflare_cdn": true,
+        "litespeed_cache": true,
+        "http3": true,
+        "redis": true,
+        "softaculous": true,
+        "wordpress_installer": true,
+        "php_versions": "5.6 to 8.4",
+        "database_server": "MariaDB 10.6",
+        "databases": true,
+        "inodes": true,
+        "ssh": true,
+        "git": true,
+        "wp_cli": true,
+        "cron_jobs": true,
+        "email_accounts": true,
+        "email_forwarders": true,
+        "mailchannels": true,
+        "free_domain": true,
+        "overselling": true,
+        "upgrade_without_migration": true,
+        "upgrade_without_downtime": true
+      }
+    },
+    {
+      "plan_name": "Grow",
+      "type": "reseller",
+      "prices": [
+        {"tenure": 1, "price": 19.95},
+        {"tenure": 6, "price": 19.95},
+        {"tenure": 12, "price": 19.95},
+        {"tenure": 24, "price": 29.95},
+        {"tenure": 36, "price": 29.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 45.95},
+        {"tenure": 6, "price": 45.95},
+        {"tenure": 12, "price": 45.95},
+        {"tenure": 24, "price": 45.95},
+        {"tenure": 36, "price": 45.95}
+      ],
+      "features": {
+        "websites": true,
+        "storage": 120,
+        "storage_type": "NVMe",
+        "bandwidth": 6000,
+        "cpanel_accounts": 60,
+        "control_panel": true,
+        "reseller_panel": true,
+        "white_label": true,
+        "private_nameservers": true,
+        "ssl": true,
+        "cpu": 2,
+        "ram": 3,
+        "power_boost": true,
+        "billing_software": true,
+        "blesta": true,
+        "whmcs": true,
+        "daily_backups": true,
+        "backup_retention_days": 30,
+        "free_migration": true,
+        "support": true,
+        "data_center_locations": 9,
+        "money_back_guarantee_days": 45,
+        "uptime_guarantee": "99.99%",
+        "web_server": true,
+        "cloudlinux": true,
+        "account_isolation": true,
+        "imunify360": true,
+        "malware_scanning": true,
+        "malware_quarantine": true,
+        "malware_removal": true,
+        "cloudflare_cdn": true,
+        "litespeed_cache": true,
+        "http3": true,
+        "redis": true,
+        "softaculous": true,
+        "wordpress_installer": true,
+        "php_versions": "5.6 to 8.4",
+        "database_server": "MariaDB 10.6",
+        "databases": true,
+        "inodes": true,
+        "ssh": true,
+        "git": true,
+        "wp_cli": true,
+        "cron_jobs": true,
+        "email_accounts": true,
+        "email_forwarders": true,
+        "mailchannels": true,
+        "free_domain": true,
+        "overselling": true,
+        "upgrade_without_migration": true,
+        "upgrade_without_downtime": true
+      }
+    },
+        {
+      "plan_name": "Grow (Account optimized)",
+      "type": "reseller",
+      "prices": [
+        {"tenure": 1, "price": 19.95},
+        {"tenure": 6, "price": 19.95},
+        {"tenure": 12, "price": 19.95},
+        {"tenure": 24, "price": 29.95},
+        {"tenure": 36, "price": 29.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 45.95},
+        {"tenure": 6, "price": 45.95},
+        {"tenure": 12, "price": 45.95},
+        {"tenure": 24, "price": 45.95},
+        {"tenure": 36, "price": 45.95}
+      ],
+      "features": {
+        "websites": true,
+        "storage": 60,
+        "storage_type": "NVMe",
+        "bandwidth": 6000,
+        "cpanel_accounts": 90,
+        "control_panel": true,
+        "reseller_panel": true,
+        "white_label": true,
+        "private_nameservers": true,
+        "ssl": true,
+        "cpu": 2,
+        "ram": 3,
+        "power_boost": true,
+        "billing_software": true,
+        "blesta": true,
+        "whmcs": true,
+        "daily_backups": true,
+        "backup_retention_days": 30,
+        "free_migration": true,
+        "support": true,
+        "data_center_locations": 9,
+        "money_back_guarantee_days": 45,
+        "uptime_guarantee": "99.99%",
+        "web_server": true,
+        "cloudlinux": true,
+        "account_isolation": true,
+        "imunify360": true,
+        "malware_scanning": true,
+        "malware_quarantine": true,
+        "malware_removal": true,
+        "cloudflare_cdn": true,
+        "litespeed_cache": true,
+        "http3": true,
+        "redis": true,
+        "softaculous": true,
+        "wordpress_installer": true,
+        "php_versions": "5.6 to 8.4",
+        "database_server": "MariaDB 10.6",
+        "databases": true,
+        "inodes": true,
+        "ssh": true,
+        "git": true,
+        "wp_cli": true,
+        "cron_jobs": true,
+        "email_accounts": true,
+        "email_forwarders": true,
+        "mailchannels": true,
+        "free_domain": true,
+        "overselling": true,
+        "upgrade_without_migration": true,
+        "upgrade_without_downtime": true
+      }
+    },
+    {
+      "plan_name": "Expand",
+      "type": "reseller",
+      "prices": [
+        {"tenure": 1, "price": 34.95},
+        {"tenure": 6, "price": 34.95},
+        {"tenure": 12, "price": 34.95},
+        {"tenure": 24, "price": 44.95},
+        {"tenure": 36, "price": 44.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 61.95},
+        {"tenure": 6, "price": 61.95},
+        {"tenure": 12, "price": 61.95},
+        {"tenure": 24, "price": 61.95},
+        {"tenure": 36, "price": 61.95}
+      ],
+      "features": {
+        "websites": true,
+        "storage": 160,
+        "storage_type": "NVMe",
+        "bandwidth": 9000,
+        "cpanel_accounts": 90,
+        "control_panel": true,
+        "reseller_panel": true,
+        "white_label": true,
+        "private_nameservers": true,
+        "ssl": true,
+        "cpu": 2,
+        "ram": 3,
+        "power_boost": true,
+        "billing_software": true,
+        "blesta": true,
+        "whmcs": true,
+        "daily_backups": true,
+        "backup_retention_days": 30,
+        "free_migration": true,
+        "support": true,
+        "data_center_locations": 9,
+        "money_back_guarantee_days": 45,
+        "uptime_guarantee": "99.99%",
+        "web_server": true,
+        "cloudlinux": true,
+        "account_isolation": true,
+        "imunify360": true,
+        "malware_scanning": true,
+        "malware_quarantine": true,
+        "malware_removal": true,
+        "cloudflare_cdn": true,
+        "litespeed_cache": true,
+        "http3": true,
+        "redis": true,
+        "softaculous": true,
+        "wordpress_installer": true,
+        "php_versions": "5.6 to 8.4",
+        "database_server": "MariaDB 10.6",
+        "databases": true,
+        "inodes": true,
+        "ssh": true,
+        "git": true,
+        "wp_cli": true,
+        "cron_jobs": true,
+        "email_accounts": true,
+        "email_forwarders": true,
+        "mailchannels": true,
+        "free_domain": true,
+        "overselling": true,
+        "upgrade_without_migration": true,
+        "upgrade_without_downtime": true
+      }
+    },
+        {
+      "plan_name": "Expand (Account optimized)",
+      "type": "reseller",
+      "prices": [
+        {"tenure": 1, "price": 34.95},
+        {"tenure": 6, "price": 34.95},
+        {"tenure": 12, "price": 34.95},
+        {"tenure": 24, "price": 44.95},
+        {"tenure": 36, "price": 44.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 61.95},
+        {"tenure": 6, "price": 61.95},
+        {"tenure": 12, "price": 61.95},
+        {"tenure": 24, "price": 61.95},
+        {"tenure": 36, "price": 61.95}
+      ],
+      "features": {
+        "websites": true,
+        "storage": 90,
+        "storage_type": "NVMe",
+        "bandwidth": 9000,
+        "cpanel_accounts": 140,
+        "control_panel": true,
+        "reseller_panel": true,
+        "white_label": true,
+        "private_nameservers": true,
+        "ssl": true,
+        "cpu": 2,
+        "ram": 3,
+        "power_boost": true,
+        "billing_software": true,
+        "blesta": true,
+        "whmcs": true,
+        "daily_backups": true,
+        "backup_retention_days": 30,
+        "free_migration": true,
+        "support": true,
+        "data_center_locations": 9,
+        "money_back_guarantee_days": 45,
+        "uptime_guarantee": "99.99%",
+        "web_server": true,
+        "cloudlinux": true,
+        "account_isolation": true,
+        "imunify360": true,
+        "malware_scanning": true,
+        "malware_quarantine": true,
+        "malware_removal": true,
+        "cloudflare_cdn": true,
+        "litespeed_cache": true,
+        "http3": true,
+        "redis": true,
+        "softaculous": true,
+        "wordpress_installer": true,
+        "php_versions": "5.6 to 8.4",
+        "database_server": "MariaDB 10.6",
+        "databases": true,
+        "inodes": true,
+        "ssh": true,
+        "git": true,
+        "wp_cli": true,
+        "cron_jobs": true,
+        "email_accounts": true,
+        "email_forwarders": true,
+        "mailchannels": true,
+        "free_domain": true,
+        "overselling": true,
+        "upgrade_without_migration": true,
+        "upgrade_without_downtime": true
+      }
+    },
+    {
+      "plan_name": "Established",
+      "type": "reseller",
+      "prices": [
+        {"tenure": 1, "price": 49.95},
+        {"tenure": 6, "price": 49.95},
+        {"tenure": 12, "price": 49.95},
+        {"tenure": 24, "price": 59.95},
+        {"tenure": 36, "price": 59.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 77.95},
+        {"tenure": 6, "price": 77.95},
+        {"tenure": 12, "price": 77.95},
+        {"tenure": 24, "price": 77.95},
+        {"tenure": 36, "price": 77.95}
+      ],
+      "features": {
+        "websites": true,
+        "storage": 250,
+        "storage_type": "NVMe",
+        "bandwidth": 12000,
+        "cpanel_accounts": 130,
+        "control_panel": true,
+        "reseller_panel": true,
+        "white_label": true,
+        "private_nameservers": true,
+        "ssl": true,
+        "cpu": 2,
+        "ram": 3,
+        "power_boost": true,
+        "billing_software": true,
+        "blesta": true,
+        "whmcs": true,
+        "daily_backups": true,
+        "backup_retention_days": 30,
+        "free_migration": true,
+        "support": true,
+        "data_center_locations": 9,
+        "money_back_guarantee_days": 45,
+        "uptime_guarantee": "99.99%",
+        "web_server": true,
+        "cloudlinux": true,
+        "account_isolation": true,
+        "imunify360": true,
+        "malware_scanning": true,
+        "malware_quarantine": true,
+        "malware_removal": true,
+        "cloudflare_cdn": true,
+        "litespeed_cache": true,
+        "http3": true,
+        "redis": true,
+        "softaculous": true,
+        "wordpress_installer": true,
+        "php_versions": "5.6 to 8.4",
+        "database_server": "MariaDB 10.6",
+        "databases": true,
+        "inodes": true,
+        "ssh": true,
+        "git": true,
+        "wp_cli": true,
+        "cron_jobs": true,
+        "email_accounts": true,
+        "email_forwarders": true,
+        "mailchannels": true,
+        "free_domain": true,
+        "overselling": true,
+        "upgrade_without_migration": true,
+        "upgrade_without_downtime": true
+      }
+    },
+        {
+      "plan_name": "Established (Account optimized) ",
+      "type": "reseller",
+      "prices": [
+        {"tenure": 1, "price": 49.95},
+        {"tenure": 6, "price": 49.95},
+        {"tenure": 12, "price": 49.95},
+        {"tenure": 24, "price": 59.95},
+        {"tenure": 36, "price": 59.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 77.95},
+        {"tenure": 6, "price": 77.95},
+        {"tenure": 12, "price": 77.95},
+        {"tenure": 24, "price": 77.95},
+        {"tenure": 36, "price": 77.95}
+      ],
+      "features": {
+        "websites": true,
+        "storage": 100,
+        "storage_type": "NVMe",
+        "bandwidth": 12000,
+        "cpanel_accounts": 200,
+        "control_panel": true,
+        "reseller_panel": true,
+        "white_label": true,
+        "private_nameservers": true,
+        "ssl": true,
+        "cpu": 2,
+        "ram": 3,
+        "power_boost": true,
+        "billing_software": true,
+        "blesta": true,
+        "whmcs": true,
+        "daily_backups": true,
+        "backup_retention_days": 30,
+        "free_migration": true,
+        "support": true,
+        "data_center_locations": 9,
+        "money_back_guarantee_days": 45,
+        "uptime_guarantee": "99.99%",
+        "web_server": true,
+        "cloudlinux": true,
+        "account_isolation": true,
+        "imunify360": true,
+        "malware_scanning": true,
+        "malware_quarantine": true,
+        "malware_removal": true,
+        "cloudflare_cdn": true,
+        "litespeed_cache": true,
+        "http3": true,
+        "redis": true,
+        "softaculous": true,
+        "wordpress_installer": true,
+        "php_versions": "5.6 to 8.4",
+        "database_server": "MariaDB 10.6",
+        "databases": true,
+        "inodes": true,
+        "ssh": true,
+        "git": true,
+        "wp_cli": true,
+        "cron_jobs": true,
+        "email_accounts": true,
+        "email_forwarders": true,
+        "mailchannels": true,
+        "free_domain": true,
+        "overselling": true,
+        "upgrade_without_migration": true,
+        "upgrade_without_downtime": true
+      }
+    }
+    
+        
+    ]
+
+},
+{
+    "provider_name": "FastComet",
+    "plans": [
+          {
+      "plan_name": "Reseller 15",
+      "type": "reseller",
+      "prices": [
+{"tenure": 1, "price": 17.40},
+{"tenure": 12, "price": 14.50}
+],
+"renewal_price": [
+{"tenure": 1, "price": 29.00},
+{"tenure": 12, "price": 24.17}
+],
+      "features": {
+        "storage": 50,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "reseller_accounts": 15,
+        "websites_per_account": true,
+        "cpu_per_account": 1,
+        "ram_per_account": 2,
+        "control_panel": "cPanel",
+        "reseller_panel": "WHM",
+        "white_label": true,
+        "client_control_panel": "cPanel",
+        "free_ssl": true,
+        "daily_backups": true,
+        "free_migration": true,
+        "email_accounts": true,
+        "support": true,
+        "support_hours": "24/7/365",
+        "livechat": true,
+        "ticket_support": true,
+        "uptime_guarantee": "99.9%",
+        "money_back_guarantee_days": 30,
+        "storage_quota_per_account": null,
+        "backup_retention_days": null,
+        "dedicated_ip": null,
+        "whmcs_license": null
+      }
+    },
+    {
+      "plan_name": "Reseller 30",
+      "type": "reseller",
+      "prices": [
+{"tenure": 1, "price": 29.40},
+{"tenure": 12, "price": 24.50}
+],
+"renewal_price": [
+{"tenure": 1, "price": 49.00},
+{"tenure": 12, "price": 40.83}
+],
+      "features": {
+        "storage": 100,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "reseller_accounts": 30,
+        "websites_per_account": true,
+        "cpu_per_account": 1,
+        "ram_per_account": 2,
+        "control_panel": "cPanel",
+        "reseller_panel": "WHM",
+        "white_label": true,
+        "client_control_panel": "cPanel",
+        "free_ssl": true,
+        "daily_backups": true,
+        "free_migration": true,
+        "email_accounts": true,
+        "support": true,
+        "support_hours": "24/7/365",
+        "livechat": true,
+        "ticket_support": true,
+        "uptime_guarantee": "99.9%",
+        "money_back_guarantee_days": 30,
+        "storage_quota_per_account": null,
+        "backup_retention_days": null,
+        "dedicated_ip": null,
+        "whmcs_license": null
+      }
+    },
+    {
+      "plan_name": "Reseller 60",
+      "type": "reseller",
+      "prices": [
+{"tenure": 1, "price": 47.40},
+{"tenure": 12, "price": 39.50}
+],
+"renewal_price": [
+{"tenure": 1, "price": 79.00},
+{"tenure": 12, "price": 65.83}
+],
+      "features": {
+        "storage": 180,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "reseller_accounts": 60,
+        "websites_per_account": true,
+        "cpu_per_account": 1,
+        "ram_per_account": 2,
+        "control_panel": "cPanel",
+        "reseller_panel": "WHM",
+        "white_label": true,
+        "client_control_panel": "cPanel",
+        "free_ssl": true,
+        "daily_backups": true,
+        "free_migration": true,
+        "email_accounts": true,
+        "support": true,
+        "support_hours": "24/7/365",
+        "livechat": true,
+        "ticket_support": true,
+        "uptime_guarantee": "99.9%",
+        "money_back_guarantee_days": 30,
+        "storage_quota_per_account": null,
+        "backup_retention_days": null,
+        "dedicated_ip": null,
+        "whmcs_license": null
+      }
+    },
+    {
+      "plan_name": "Reseller E30",
+      "type": "reseller",
+      "prices": [
+{"tenure": 1, "price": 21.99},
+{"tenure": 12, "price": 18.33}
+],
+"renewal_price": [
+{"tenure": 1, "price": 21.99},
+{"tenure": 12, "price": 18.33}
+],
+      "features": {
+        "storage": 100,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "reseller_accounts": 30,
+        "websites_per_account": true,
+        "cpu_per_account": null,
+        "ram_per_account": 2,
+        "control_panel": "Enhance",
+        "reseller_panel": "Enhance",
+        "white_label": true,
+        "client_control_panel": "Enhance",
+        "free_ssl": true,
+        "daily_backups": true,
+        "free_migration": true,
+        "email_accounts": true,
+        "support": true,
+        "support_hours": "24/7/365",
+        "livechat": true,
+        "ticket_support": true,
+        "uptime_guarantee": "99.9%",
+        "money_back_guarantee_days": 30,
+        "storage_quota_per_account": null,
+        "backup_retention_days": null,
+        "dedicated_ip": null,
+        "whmcs_license": null
+      }
+    },
+    {
+      "plan_name": "Reseller E80",
+      "type": "reseller",
+      "prices": [
+{"tenure": 1, "price": 39.95},
+{"tenure": 12, "price": 33.25}
+],
+"renewal_price": [
+{"tenure": 1, "price": 39.95},
+{"tenure": 12, "price": 33.25}
+],
+      "features": {
+        "storage": 300,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "reseller_accounts": 80,
+        "websites_per_account": true,
+        "cpu_per_account": null,
+        "ram_per_account": 2,
+        "control_panel": "Enhance",
+        "reseller_panel": "Enhance",
+        "white_label": true,
+        "client_control_panel": "Enhance",
+        "free_ssl": true,
+        "daily_backups": true,
+        "free_migration": true,
+        "email_accounts": true,
+        "support": true,
+        "support_hours": "24/7/365",
+        "livechat": true,
+        "ticket_support": true,
+        "uptime_guarantee": "99.9%",
+        "money_back_guarantee_days": 30,
+        "storage_quota_per_account": null,
+        "backup_retention_days": null,
+        "dedicated_ip": null,
+        "whmcs_license": null
+      }
+    },
+    {
+      "plan_name": "Reseller E120",
+      "type": "reseller",
+      "prices": [
+{"tenure": 1, "price": 54.95},
+{"tenure": 12, "price": 45.75}
+],
+"renewal_price": [
+{"tenure": 1, "price": 54.95},
+{"tenure": 12, "price": 45.75}
+],
+      "features": {
+        "storage": 750,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "reseller_accounts": 120,
+        "websites_per_account": true,
+        "cpu_per_account": null,
+        "ram_per_account": 2,
+        "control_panel": "Enhance",
+        "reseller_panel": "Enhance",
+        "white_label": true,
+        "client_control_panel": "Enhance",
+        "free_ssl": true,
+        "daily_backups": true,
+        "free_migration": true,
+        "email_accounts": true,
+        "support": true,
+        "support_hours": "24/7/365",
+        "livechat": true,
+        "ticket_support": true,
+        "uptime_guarantee": "99.9%",
+        "money_back_guarantee_days": 30,
+        "storage_quota_per_account": null,
+        "backup_retention_days": null,
+        "dedicated_ip": null,
+        "whmcs_license": null
+      }
+    }
+
+    
+        
+    ]
+
+},
+{
+    "provider_name": "HostPapa",
+    "plans": [
+          {
+      "plan_name": "Bronze Reseller Hosting",
+      "type": "reseller",
+      "prices": [
+        {"tenure": 1, "price": 22.95, "price_inr": 1465.95, "price_gbp": 22.95, "price_eur": 22.95},
+        {"tenure": 12, "price": 17.95, "price_inr": 1165.95, "price_gbp": 14.95, "price_eur": 17.95},
+        {"tenure": 24, "price": 15.95, "price_inr": 1065.95, "price_gbp": 13.95, "price_eur": 15.96},
+        {"tenure": 36, "price": 14.95, "price_inr": 965.95, "price_gbp": 12.95, "price_eur": 14.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 44.99, "price_inr": 2930.00, "price_gbp": 44.99, "price_eur": 44.99},
+        {"tenure": 12, "price": 34.99, "price_inr": 2330.00, "price_gbp": 29.99, "price_eur": 34.99},
+        {"tenure": 24, "price": 31.99, "price_inr": 2130.00, "price_gbp": 27.99, "price_eur": 31.99},
+        {"tenure": 36, "price": 29.99, "price_inr": 1930.00, "price_gbp": 24.99, "price_eur": 29.99}
+      ],
+      "features": {
+        "control_panel": "cPanel/WHM",
+        "websites": true,
+        "cpanel_accounts": 20,
+        "storage_gb": 50,
+        "storage_type": "NVMe",
+        "cpu_cores": 4,
+        "ram_gb": 2,
+        "bandwidth_gb": 500,
+        "ipv4_addresses": 2,
+        "private_nameservers": true,
+        "white_label": true,
+        "wholesale_domain_reseller": true,
+        "free_migration": true,
+        "billing_software": null,
+        "softaculous": true,
+        "unlimited_email_accounts": true,
+        "unlimited_domains": true,
+        "unlimited_databases": true,
+        "cloudlinux": true,
+        "raid10_storage": true,
+        "acronis_backups": true,
+        "kernelcare": true,
+        "monitoring_and_intrusion_detection": true,
+        "ssl": "Free Standard SSL",
+        "uptime_guarantee": "99.9%",
+        "support_24_7": true,
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Silver Reseller Hosting",
+      "type": "reseller",
+      "prices": [
+        {"tenure": 1, "price": 27.95, "price_inr": 1665.95, "price_gbp": 27.95, "price_eur": 27.95},
+        {"tenure": 12, "price": 22.95, "price_inr": 1465.95, "price_gbp": 19.95, "price_eur": 22.95},
+        {"tenure": 24, "price": 20.95, "price_inr": 1365.95, "price_gbp": 18.95, "price_eur": 20.95},
+        {"tenure": 36, "price": 19.95, "price_inr": 1265.95, "price_gbp": 17.95, "price_eur": 19.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 54.99, "price_inr": 3330.00, "price_gbp": 54.99, "price_eur": 54.99},
+        {"tenure": 12, "price": 44.99, "price_inr": 2930.00, "price_gbp": 39.99, "price_eur": 44.99},
+        {"tenure": 24, "price": 41.99, "price_inr": 2730.00, "price_gbp": 37.99, "price_eur": 41.99},
+        {"tenure": 36, "price": 39.99, "price_inr": 2530.00, "price_gbp": 34.99, "price_eur": 39.99}
+      ],
+      "features": {
+        "control_panel": "cPanel/WHM",
+        "websites": true,
+        "cpanel_accounts": 40,
+        "storage_gb": 100,
+        "storage_type": "NVMe",
+        "cpu_cores": 4,
+        "ram_gb": 4,
+        "bandwidth_gb": 1000,
+        "ipv4_addresses": 2,
+        "private_nameservers": true,
+        "white_label": true,
+        "wholesale_domain_reseller": true,
+        "free_migration": true,
+        "billing_software": null,
+        "softaculous": true,
+        "unlimited_email_accounts": true,
+        "unlimited_domains": true,
+        "unlimited_databases": true,
+        "cloudlinux": true,
+        "raid10_storage": true,
+        "acronis_backups": true,
+        "kernelcare": true,
+        "monitoring_and_intrusion_detection": true,
+        "ssl": "Free Standard SSL",
+        "uptime_guarantee": "99.9%",
+        "support_24_7": true,
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Gold Reseller Hosting",
+      "type": "reseller",
+      "prices": [
+        {"tenure": 1, "price": 42.95, "price_inr": 2165.95, "price_gbp": 42.95, "price_eur": 42.99},
+        {"tenure": 12, "price": 34.95, "price_inr": 1865.95, "price_gbp": 34.95, "price_eur": 34.95},
+        {"tenure": 24, "price": 32.95, "price_inr": 1765.95, "price_gbp": 32.95, "price_eur": 32.95},
+        {"tenure": 36, "price": 27.95, "price_inr": 1665.95, "price_gbp": 27.95, "price_eur": 27.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 84.99, "price_inr": 4330.00, "price_gbp": 84.99, "price_eur": 84.99},
+        {"tenure": 12, "price": 69.99, "price_inr": 3730.00, "price_gbp": 69.99, "price_eur": 69.99},
+        {"tenure": 24, "price": 64.99, "price_inr": 3530.00, "price_gbp": 64.99, "price_eur": 64.99},
+        {"tenure": 36, "price": 54.99, "price_inr": 3330.00, "price_gbp": 54.99, "price_eur": 54.99}
+      ],
+      "features": {
+        "control_panel": "cPanel/WHM",
+        "websites": true,
+        "cpanel_accounts": 60,
+        "storage_gb": 150,
+        "storage_type": "NVMe",
+        "cpu_cores": 8,
+        "ram_gb": 8,
+        "bandwidth_gb": 1500,
+        "ipv4_addresses": 2,
+        "private_nameservers": true,
+        "white_label": true,
+        "wholesale_domain_reseller": true,
+        "free_migration": true,
+        "billing_software": "WHMCS or ClientExec",
+        "billing_software_account_limit": 250,
+        "softaculous": true,
+        "unlimited_email_accounts": true,
+        "unlimited_domains": true,
+        "unlimited_databases": true,
+        "cloudlinux": true,
+        "raid10_storage": true,
+        "acronis_backups": true,
+        "kernelcare": true,
+        "monitoring_and_intrusion_detection": true,
+        "ssl": "Free Standard SSL",
+        "uptime_guarantee": "99.9%",
+        "support_24_7": true,
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Platinum Reseller Hosting",
+      "type": "reseller",
+      "prices": [
+        {"tenure": 1, "price": 57.95, "price_inr": 2965.96, "price_gbp": 57.95, "price_eur": 57.95},
+        {"tenure": 12, "price": 47.95, "price_inr": 2615.95, "price_gbp": 47.95, "price_eur": 47.95},
+        {"tenure": 24, "price": 44.95, "price_inr": 2515.96, "price_gbp": 42.95, "price_eur": 44.95},
+        {"tenure": 36, "price": 42.95, "price_inr": 2365.95, "price_gbp": 37.95, "price_eur": 42.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 114.99, "price_inr": 5930.00, "price_gbp": 114.99, "price_eur": 114.99},
+        {"tenure": 12, "price": 94.99, "price_inr": 5230.00, "price_gbp": 94.99, "price_eur": 94.99},
+        {"tenure": 24, "price": 89.99, "price_inr": 5030.00, "price_gbp": 84.99, "price_eur": 89.99},
+        {"tenure": 36, "price": 84.99, "price_inr": 4730.00, "price_gbp": 74.99, "price_eur": 84.99}
+      ],
+      "features": {
+        "control_panel": "cPanel/WHM",
+        "websites": true,
+        "cpanel_accounts": 100,
+        "storage_gb": 200,
+        "storage_type": "NVMe",
+        "cpu_cores": 8,
+        "ram_gb": 16,
+        "bandwidth_gb": 2000,
+        "ipv4_addresses": 2,
+        "private_nameservers": true,
+        "white_label": true,
+        "wholesale_domain_reseller": true,
+        "free_migration": true,
+        "billing_software": "WHMCS or ClientExec",
+        "billing_software_account_limit": 250,
+        "softaculous": true,
+        "unlimited_email_accounts": true,
+        "unlimited_domains": true,
+        "unlimited_databases": true,
+        "cloudlinux": true,
+        "raid10_storage": true,
+        "acronis_backups": true,
+        "kernelcare": true,
+        "monitoring_and_intrusion_detection": true,
+        "ssl": "Free Standard SSL",
+        "uptime_guarantee": "99.9%",
+        "support_24_7": true,
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Titanium Reseller Hosting",
+      "type": "reseller",
+      "prices": [
+        {"tenure": 1, "price": 67.95, "price_inr": 41165.95, "price_gbp": 67.95, "price_eur": 67.95},
+        {"tenure": 12, "price": 62.95, "price_inr": 3465.95, "price_gbp": 57.95, "price_eur": 62.95},
+        {"tenure": 24, "price": 59.95, "price_inr": 3315.95, "price_gbp": 54.95, "price_eur": 59.95},
+        {"tenure": 36, "price": 57.95, "price_inr": 3165.95, "price_gbp": 52.95, "price_eur": 57.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 134.99, "price_inr": 8230.00, "price_gbp": 134.99, "price_eur": 134.99},
+        {"tenure": 12, "price": 124.99, "price_inr": 6930.00, "price_gbp": 114.99, "price_eur": 124.99},
+        {"tenure": 24, "price": 119.99, "price_inr": 6630.00, "price_gbp": 109.99, "price_eur": 119.99},
+        {"tenure": 36, "price": 114.99, "price_inr": 6330.00, "price_gbp": 104.99, "price_eur": 114.99}
+      ],
+      "features": {
+        "control_panel": "cPanel/WHM",
+        "websites": true,
+        "cpanel_accounts": 150,
+        "storage_gb": 250,
+        "storage_type": "NVMe",
+        "cpu_cores": 12,
+        "ram_gb": 32,
+        "bandwidth_gb": 2500,
+        "ipv4_addresses": 2,
+        "private_nameservers": true,
+        "white_label": true,
+        "wholesale_domain_reseller": true,
+        "free_migration": true,
+        "billing_software": "WHMCS or ClientExec",
+        "billing_software_account_limit": 250,
+        "softaculous": true,
+        "unlimited_email_accounts": true,
+        "unlimited_domains": true,
+        "unlimited_databases": true,
+        "cloudlinux": true,
+        "raid10_storage": true,
+        "acronis_backups": true,
+        "kernelcare": true,
+        "monitoring_and_intrusion_detection": true,
+        "ssl": "Free Standard SSL",
+        "uptime_guarantee": "99.9%",
+        "support_24_7": true,
+        "money_back_guarantee_days": 30
+      }
+    }
+
+    
+        
+    ]
+
+}
+]
+
+
+ 
+
+  
+
+
+ 
+
+
+
+
+
+

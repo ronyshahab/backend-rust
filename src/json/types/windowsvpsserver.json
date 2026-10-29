@@ -1,0 +1,422 @@
+[
+      {
+    "provider_name": "MochaHost",
+    "plans": [
+     {
+        "plan_name": "Lungo Windows I",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 45.63,
+            "price_inr":4558.16,
+            "price_eur":43.80,
+            "price_gbp":38.78
+          },{
+            "tenure": 12,
+            "price": 45.67,
+            "price_inr":4558.16,
+            "price_eur":43.80,
+            "price_gbp":38.78
+          }, {
+            "tenure": 24,
+            "price": 76.25,
+            "price_inr":7617.74,
+            "price_eur":73.2,
+            "price_gbp":64.81
+          }, {
+            "tenure": 36,
+            "price": 76.25,
+            "price_inr":7617.74,
+            "price_eur":73.2,
+            "price_gbp":64.81
+          }
+        ],
+        "type":"windowsvpsserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 76.25,
+            "price_inr": 7617.74,
+            "price_eur":73.2,
+            "price_gbp":64.81
+          },{
+            "tenure": 12,
+            "price": 76.25,
+            "price_inr": 7617.74,
+            "price_eur":73.2,
+            "price_gbp":64.81
+          }, {
+            "tenure": 24,
+            "price": 76.25,
+            "price_inr": 7617.74,
+            "price_eur":73.2,
+            "price_gbp":64.81
+          }, {
+            "tenure": 36,
+            "price": 76.25,
+            "price_inr": 7617.74,
+            "price_eur":73.2,
+            "price_gbp":64.81
+          }
+        ],
+        "features": {
+          "storage": 80,
+          "bandwidth": true,
+          "cpu": 2,
+          "ram": 4,
+          "security": true,
+          "control_panel": true,
+          "os":"windows 2022",
+          "ssl": true,
+          "domains":10
+        }
+      },
+      {
+        "plan_name": "Lungo Windows 2",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 70.63,
+            "price_inr":7055.78,
+            "price_eur":67.80,
+            "price_gbp":60.03
+          },{
+            "tenure": 12,
+            "price": 70.67,
+            "price_inr":7055.78,
+            "price_eur":67.80,
+            "price_gbp":60.03
+          }, {
+            "tenure": 24,
+            "price": 126.25,
+            "price_inr":12613,
+            "price_eur":121.2,
+            "price_gbp":107.31
+          }, {
+            "tenure": 36,
+            "price": 126.25,
+            "price_inr":12613,
+            "price_eur":121.2,
+            "price_gbp":107.31
+          }
+        ],
+        "type":"windowsvpsserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 126.25,
+            "price_inr": 12613,
+            "price_eur":121.2,
+            "price_gbp":107.31
+          },{
+            "tenure": 12,
+            "price": 126.25,
+            "price_inr": 12613,
+            "price_eur":121.2,
+            "price_gbp":107.31
+          }, {
+            "tenure": 24,
+            "price": 126.25,
+            "price_inr": 12613,
+            "price_eur":121.2,
+            "price_gbp":107.31
+          }, {
+            "tenure": 36,
+            "price": 126.25,
+            "price_inr": 12613,
+            "price_eur":121.2,
+            "price_gbp":107.31
+          }
+        ],
+        "features": {
+          "storage": 160,
+          "bandwidth": true,
+          "cpu": 4,
+          "ram": 8,
+          "security": true,
+          "control_panel": true,
+          "os":"windows 2022",
+          "ssl": true,
+          "domains":10
+        }
+      },
+      {
+        "plan_name": "Lungo Windows III",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 114.38,
+            "price_inr":11426.62,
+            "price_eur":109.80,
+            "price_gbp":97.22
+          },{
+            "tenure": 12,
+            "price": 114.38,
+            "price_inr":11426.62,
+            "price_eur":109.80,
+            "price_gbp":97.22
+          }, {
+            "tenure": 24,
+            "price":213.75,
+            "price_inr":21354.66,
+            "price_eur":205.2,
+            "price_gbp":181.69
+          }, {
+            "tenure": 36,
+            "price":213.75,
+            "price_inr":21354.66,
+            "price_eur":205.2,
+            "price_gbp":181.69
+          }
+        ],
+        "type":"windowsvpsserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price":213.75,
+            "price_inr": 21354.66,
+            "price_eur":205.2,
+            "price_gbp":181.69
+          },{
+            "tenure": 12,
+            "price":213.75,
+            "price_inr": 21354.66,
+            "price_eur":205.2,
+            "price_gbp":181.69
+          }, {
+            "tenure": 24,
+            "price":213.75,
+            "price_inr": 21354.66,
+            "price_eur":205.2,
+            "price_gbp":181.69
+          }, {
+            "tenure": 36,
+            "price":213.75,
+            "price_inr": 21354.66,
+            "price_eur":205.2,
+            "price_gbp":181.69
+          }
+        ],
+        "features": {
+          "storage": 320,
+          "bandwidth": true,
+          "cpu": 8,
+          "ram": 16,
+          "security": true,
+          "control_panel": true,
+          "os":"windows 2022",
+          "ssl": true,
+          "domains":10
+        }
+      },
+      {
+        "plan_name": "Lungo Windows IV",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 183.13,
+            "price_inr":18295.08,
+            "price_eur":175.80,
+            "price_gbp":155.66
+          },{
+            "tenure": 12,
+            "price": 183.13,
+            "price_inr":18295.08,
+            "price_eur":175.80,
+            "price_gbp":155.66
+          }, {
+            "tenure": 24,
+            "price": 348.25,
+            "price_inr":35091.52,
+            "price_eur":337.2,
+            "price_gbp":298.36
+          }, {
+            "tenure": 36,
+            "price": 348.25,
+            "price_inr":35091.52,
+            "price_eur":337.2,
+            "price_gbp":298.36
+          }
+        ],
+        "type":"windowsvpsserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 348.25,
+            "price_inr": 35091.52,
+            "price_eur":337.2,
+            "price_gbp":298.36
+          },{
+            "tenure": 12,
+            "price": 348.25,
+            "price_inr": 35091.52,
+            "price_eur":337.2,
+            "price_gbp":298.36
+          }, {
+            "tenure": 24,
+            "price": 348.25,
+            "price_inr": 35091.52,
+            "price_eur":337.2,
+            "price_gbp":298.36
+          }, {
+            "tenure": 36,
+            "price": 348.25,
+            "price_inr": 35091.52,
+            "price_eur":337.2,
+            "price_gbp":298.36
+          }
+        ],
+        "features": {
+          "storage": 640,
+          "bandwidth": true,
+          "cpu": 16,
+          "ram": 32,
+          "security": true,
+          "control_panel": true,
+          "os":"windows 2022",
+          "ssl": true,
+          "domains":10
+        }
+      },
+      {
+        "plan_name": "Lungo Windows V",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 358.13,
+            "price_inr":35778.43,
+            "price_eur":343.80,
+            "price_gbp":304.41
+          },{
+            "tenure": 12,
+            "price": 358.13,
+            "price_inr":35778.43,
+            "price_eur":343.80,
+            "price_gbp":304.41
+          }, {
+            "tenure": 24,
+            "price": 701.25,
+            "price_inr":70058.28,
+            "price_eur":673.2,
+            "price_gbp":596.06
+          }, {
+            "tenure": 36,
+            "price": 701.25,
+            "price_inr":70058.28,
+            "price_eur":673.2,
+            "price_gbp":596.06
+          }
+        ],
+        "type":"windowsvpsserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 701.25,
+            "price_inr": 70058.28,
+            "price_eur":673.2,
+            "price_gbp":596.06
+          },{
+            "tenure": 12,
+            "price": 701.25,
+            "price_inr": 70058.28,
+            "price_eur":673.2,
+            "price_gbp":596.06
+          }, {
+            "tenure": 24,
+            "price": 701.25,
+            "price_inr": 70058.28,
+            "price_eur":673.2,
+            "price_gbp":596.06
+          }, {
+            "tenure": 36,
+            "price": 701.25,
+            "price_inr": 70058.28,
+            "price_eur":673.2,
+            "price_gbp":596.06
+          }
+        ],
+        "features": {
+          "storage": 960,
+          "bandwidth": true,
+          "cpu": 32,
+          "ram": 64,
+          "security": true,
+          "control_panel": true,
+          "os":"windows 2022",
+          "ssl": true,
+          "domains":10
+        }
+      },
+      {
+        "plan_name": "Lungo Windows VI",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 708.13,
+            "price_inr":70745.12,
+            "price_eur":679.80,
+            "price_gbp":601.91
+          },{
+            "tenure": 12,
+            "price": 708.13,
+            "price_inr":70745.12,
+            "price_eur":679.80,
+            "price_gbp":601.91
+          }, {
+            "tenure": 24,
+            "price": 1401.25,
+            "price_inr":139937.67,
+            "price_eur":1345.2,
+            "price_gbp":1191.06
+          }, {
+            "tenure": 36,
+            "price": 1401.25,
+            "price_inr":139937.67,
+            "price_eur":1345.2,
+            "price_gbp":1191.06
+          }
+        ],
+        "type":"windowsvpsserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 1401.25,
+            "price_inr": 139937.67,
+            "price_eur":1345.2,
+            "price_gbp":1191.06
+          },{
+            "tenure": 12,
+            "price": 1401.25,
+            "price_inr": 139937.67,
+            "price_eur":1345.2,
+            "price_gbp":1191.06
+          }, {
+            "tenure": 24,
+            "price": 1401.25,
+            "price_inr": 139937.67,
+            "price_eur":1345.2,
+            "price_gbp":1191.06
+          }, {
+            "tenure": 36,
+            "price": 1401.25,
+            "price_inr": 139937.67,
+            "price_eur":1345.2,
+            "price_gbp":1191.06
+          }
+        ],
+        "features": {
+          "storage": 960,
+          "bandwidth": true,
+          "cpu": 64,
+          "ram": 128,
+          "security": true,
+          "control_panel": true,
+          "os":"windows 2022",
+          "ssl": true,
+          "domains":10
+        }
+      }
+    ]
+}
+
+]

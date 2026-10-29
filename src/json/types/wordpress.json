@@ -1,0 +1,2808 @@
+[
+      {
+    "provider_name": "MochaHost",
+    "plans": [
+                    {
+        "plan_name": "Lite",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 1,
+            "price_inr":99.89,
+            "price_eur":0.96,
+            "price_gbp":0.85
+          },{
+            "tenure": 12,
+            "price": 12.44,
+            "price_inr":1242.99,
+            "price_eur":11.94,
+            "price_gbp":10.58
+          }, {
+            "tenure": 24,
+            "price": 11.24,
+            "price_inr":1123.18,
+            "price_eur":10.79,
+            "price_gbp":9.65
+          }, {
+            "tenure": 36,
+            "price": 10.04,
+            "price_inr":1003.37,
+            "price_eur":9.64,
+            "price_gbp":8.54          }
+        ],
+        "type": "wordpress",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 14.99,
+            "price_inr": 1497.57,
+            "price_eur":14.39,
+            "price_gbp":12.74
+          },{
+            "tenure": 12,
+            "price": 14.99,
+            "price_inr": 1497.57,
+            "price_eur":14.39,
+            "price_gbp":12.74
+          }, {
+            "tenure": 24,
+            "price": 14.99,
+            "price_inr": 1497.57,
+            "price_eur":14.39,
+            "price_gbp":12.74
+          }, {
+            "tenure": 36,
+            "price": 14.99,
+            "price_inr": 1497.57,
+            "price_eur":14.39,
+            "price_gbp":12.74
+          }
+        ],
+        "features": {
+          "websites": true,
+          "storage": 5,
+          "bandwidth": 25,
+          "traffic":true, 
+          "php":true,
+          "cpu": null,
+          "ram": null,
+          "security": true,
+          "control_panel": true,
+          "cdn":true,
+          "migration": true,
+          "ssl": true,
+          "backups": true,
+          "wordpress":1,
+          "wp_rockets":false
+        }
+      },
+      {
+        "plan_name": "Starter",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 1,
+            "price_inr":99.77,
+            "price_eur":0.96,
+            "price_gbp":0.85
+          },{
+            "tenure": 12,
+            "price": 24.89,
+            "price_inr":2486.80,
+            "price_eur":23.90,
+            "price_gbp":21.16
+          }, {
+            "tenure": 24,
+            "price": 22.89,
+            "price_inr":2247.11,
+            "price_eur":21.59,
+            "price_gbp":19.12
+          }, {
+            "tenure": 36,
+            "price": 20.09,
+            "price_inr":2007.42,
+            "price_eur":19.29,
+            "price_gbp":17.08
+          }
+        ],
+        "type": "wordpress",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 29.99,
+            "price_inr": 2996.15,
+            "price_eur":28.79,
+            "price_gbp":25.49
+          },{
+            "tenure": 12,
+            "price": 29.99,
+            "price_inr": 2996.15,
+            "price_eur":28.79,
+            "price_gbp":25.49
+          }, {
+            "tenure": 24,
+            "price": 29.99,
+            "price_inr": 2996.15,
+            "price_eur":28.79,
+            "price_gbp":25.49
+          }, {
+            "tenure": 36,
+            "price": 29.99,
+            "price_inr": 2996.15,
+            "price_eur":28.79,
+            "price_gbp":25.49
+          }
+        ],
+        "features": {
+          "websites": true,
+          "storage": 10,
+          "bandwidth": 50,
+          "traffic":true, 
+          "php":true,
+          "cpu": null,
+          "ram": null,
+          "security": true,
+          "control_panel": true,
+          "cdn":true,
+          "migration": true,
+          "ssl": true,
+          "backups": true,
+          "wordpress":1,
+          "wp_rockets":true
+        }
+      },
+        {
+        "plan_name": "Pro",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 1,
+            "price_inr":100.09,
+            "price_eur":0.96,
+            "price_gbp":0.85
+          },{
+            "tenure": 12,
+            "price": 49.79,
+            "price_inr":4974.43,
+            "price_eur":47.80,
+            "price_gbp":42.32
+          }, {
+            "tenure": 24,
+            "price": 44.99,
+            "price_inr":4494.97,
+            "price_eur":43.19,
+            "price_gbp":38.24
+          }, {
+            "tenure": 36,
+            "price": 40.19,
+            "price_inr":4015.51,
+            "price_eur":38.59,
+            "price_gbp":34.16
+          }
+        ],
+        "type":"wordpress",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 59.99,
+            "price_inr": 5993.29,
+            "price_eur":57.59,
+            "price_gbp":50.99
+          },{
+            "tenure": 12,
+            "price": 59.99,
+            "price_inr": 5993.29,
+            "price_eur":57.59,
+            "price_gbp":50.99
+          }, {
+            "tenure": 24,
+            "price": 59.99,
+            "price_inr": 5993.29,
+            "price_eur":57.59,
+            "price_gbp":50.99
+          }, {
+            "tenure": 36,
+            "price": 59.99,
+            "price_inr": 5993.29,
+            "price_eur":57.59,
+            "price_gbp":50.99
+          }
+        ],
+        "features": {
+          "websites": true,
+          "storage": 20,
+          "bandwidth": 100,
+          "traffic":true, 
+          "php":true,
+          "cpu": null,
+          "ram": null,
+          "security": true,
+          "control_panel": true,
+          "cdn":true,
+          "migration": true,
+          "ssl": true,
+          "backups": true,
+          "wordpress":3,
+          "wp_rockets":true
+        }
+      },                        {
+        "plan_name": "Business",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 1,
+            "price_inr":99.89,
+            "price_eur":0.96,
+            "price_gbp":0.85
+          },{
+            "tenure": 12,
+            "price": 82.99,
+            "price_inr":8291.27,
+            "price_eur":79.67,
+            "price_gbp":70.54
+          }, {
+            "tenure": 24,
+            "price": 74.99,
+            "price_inr":7492.11,
+            "price_eur":71.99,
+            "price_gbp":63.74
+          }, {
+            "tenure": 36,
+            "price": 66.99,
+            "price_inr":6692.96,
+            "price_eur":64.31,
+            "price_gbp":56.94
+          }
+        ],
+        "type":"wordpress",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 99.99,
+            "price_inr": 9989.49,
+            "price_eur":95.99,
+            "price_gbp":84.99
+          },{
+            "tenure": 12,
+            "price": 99.99,
+            "price_inr": 9989.49,
+            "price_eur":95.99,
+            "price_gbp":84.99
+          }, {
+            "tenure": 24,
+            "price": 99.99,
+            "price_inr": 9989.49,
+            "price_eur":95.99,
+            "price_gbp":84.99
+          }, {
+            "tenure": 36,
+            "price": 99.99,
+            "price_inr": 9989.49,
+            "price_eur":95.99,
+            "price_gbp":84.99
+          }
+        ],
+        "features": {
+          "websites": true,
+          "storage": 40,
+          "bandwidth": 300,
+          "traffic":true, 
+          "php":true,
+          "cpu": null,
+          "ram": null,
+          "security": true,
+          "control_panel": true,
+          "cdn":true,
+          "migration": true,
+          "ssl": true,
+          "backups": true,
+          "wordpress":10,
+          "wp_rockets":true
+        }
+      }
+    ]
+},
+{
+    "provider_name": "NameCheap",
+    "plans": [
+{
+        "plan_name": "EasyWp Starter",
+          "prices": [
+          {
+            "tenure": 1,
+            "price":0.00,
+            "price_inr": 0.00,
+            "price_eur":0.00,
+            "price_gbp":0.00
+          },{
+            "tenure": 12,
+            "price":3.24,
+            "price_inr": 307.69,
+            "price_eur":2.88,
+            "price_gbp":2.43
+          }, {
+            "tenure": 24,
+            "price":3.58,
+            "price_inr": 339.90,
+            "price_eur":3.18,
+            "price_gbp":2.68
+          }
+        ],
+        "type": "wordpress",
+        "renewal_price": 
+          [
+          {
+            "tenure": 1,
+            "price":9.88,
+            "price_inr": 938.25,
+            "price_eur":8.78,
+            "price_gbp":7.41
+          },{
+            "tenure": 12,
+            "price":5.74,
+            "price_inr": 545.10,
+            "price_eur":5.10,
+            "price_gbp":4.30
+          }, {
+            "tenure": 24,
+            "price":5.25,
+            "price_inr": 498.17,
+            "price_eur":4.66,
+            "price_gbp":3.93
+          }],
+        "features": {
+          "cpu":1,
+          "ram":0.5,
+          "storage": 10,
+          "bandwidth": true,
+          "wordpress" : true,
+          "ai_tools" : true,
+          "money_back":30,
+          "security":true,
+          "cdn":true,
+          "free_ssl":true,
+          "migration":true
+        }
+      },
+            {
+        "plan_name": "EasyWp Turbo",
+          "prices": [
+          {
+            "tenure": 1,
+            "price":13.88,
+            "price_inr": 1317.63,
+            "price_eur":12.37,
+            "price_gbp":10.41
+          },{
+            "tenure": 12,
+            "price":5.16,
+            "price_inr": 489.52,
+            "price_eur":4.59,
+            "price_gbp":3.87
+          }, {
+            "tenure": 24,
+            "price":4.8,
+            "price_inr": 455.27,
+            "price_eur":4.27,
+            "price_gbp":3.60
+          }
+        ],
+        "type": "wordpress",
+        "renewal_price": 
+          [
+          {
+            "tenure": 1,
+            "price":18.88,
+            "price_inr": 1792.28,
+            "price_eur":16.82,
+            "price_gbp":14.16
+          },{
+            "tenure": 12,
+            "price":9.57,
+            "price_inr": 908.80,
+            "price_eur":8.53,
+            "price_gbp":7.18
+          }, {
+            "tenure": 24,
+            "price":8.63,
+            "price_inr": 819.17,
+            "price_eur":7.69,
+            "price_gbp":6.47
+          }],
+        "features": {
+          "cpu":2,
+          "ram":0.7,
+          "storage": 50,
+          "bandwidth": true,
+          "wordpress" : true,
+          "ai_tools" : true,
+          "money_back":30,
+          "security":true,
+          "cdn":true,
+          "free_ssl":true,
+          "migration":true,
+          "free_domain":true,
+          "email":true
+        }
+      },
+            {
+        "plan_name": "EasyWp Supersonic",
+          "prices": [
+          {
+            "tenure": 1,
+            "price":20.88,
+            "price_inr": 1982.14,
+            "price_eur":18.60,
+            "price_gbp":15.66
+          },{
+            "tenure": 12,
+            "price":6.57,
+            "price_inr": 624.01,
+            "price_eur":5.86,
+            "price_gbp":4.93
+          }, {
+            "tenure": 24,
+            "price":5.85,
+            "price_inr": 555.74,
+            "price_eur":5.22,
+            "price_gbp":4.39
+          }
+        ],
+        "type": "wordpress",
+        "renewal_price": 
+          [
+          {
+            "tenure": 1,
+            "price":26.88,
+            "price_inr": 2551.72,
+            "price_eur":23.95,
+            "price_gbp":20.16
+          },{
+            "tenure": 12,
+            "price":11.57,
+            "price_inr": 1098.66,
+            "price_eur":10.31,
+            "price_gbp":8.68
+          }, {
+            "tenure": 24,
+            "price":10.23,
+            "price_inr": 971.06,
+            "price_eur":9.11,
+            "price_gbp":7.67
+          }],
+        "features": {
+          "cpu":4,
+          "ram":1.1,
+          "storage": 100,
+          "bandwidth": true,
+          "wordpress" : true,
+          "ai_tools" : true,
+          "money_back":30,
+          "security":true,
+          "cdn":true,
+          "free_ssl":true,
+          "migration":true,
+          "free_domain":true,
+          "email":true
+        }
+      }         
+    ]
+  },
+       {
+    "provider_name": "StableHost",
+    "plans": [
+
+    ]
+  },
+  {
+    "provider_name": "HostArmada",
+    "plans": [
+              {
+      "plan_name": "WP Launcher",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 12.95
+        },
+        {
+          "tenure": 12,
+          "price": 2.15
+        },
+        {
+          "tenure": 24,
+          "price": 2.41
+        },
+        {
+          "tenure": 36,
+          "price": 2.59
+        }
+      ],
+      "type": "wordpress",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 12.95
+        },
+        {
+          "tenure": 12,
+          "price": 11.95
+        },
+        {
+          "tenure": 24,
+          "price": 10.95
+        },
+        {
+          "tenure": 36,
+          "price": 9.95
+        }
+      ],
+      "features": {
+        "websites": 1,
+        "storage": 15,
+        "storage_unit": "GB",
+        "storage_type": "NVMe SSD",
+        "cpu": 2,
+        "ram": 2,
+        "ram_unit": "GB",
+        "bandwidth": null,
+        "bandwidth_policy": "Acceptable usage; no automatic overage billing",
+        "backups": 7,
+        "backup_frequency": "daily",
+        "free_ssl": true,
+        "free_website_migration": true,
+        "money_back_days": 45,
+        "control_panel": "cPanel",
+        "free_cpanel": true,
+        "wordpress_optimized": true,
+        "wordpress_management": true,
+        "wordpress_installation": true,
+        "wordpress_updates": true,
+        "wordpress_cache": true,
+        "dynamic_caching": true,
+        "free_cloudflare": true,
+        "malware_scan": true,
+        "malware_removal": true,
+        "web_application_firewall": true,
+        "ip_firewall": true,
+        "free_ssl_provider": "Sectigo",
+        "http_protocol": "HTTP/2",
+        "ftp_accounts": true,
+        "email_accounts": true,
+        "mysql_version": "8.0",
+        "mysql_databases": true,
+        "php_versions": [
+          "8.3",
+          "8.2",
+          "8.1",
+          "7.4",
+          "7.3",
+          "7.2",
+          "7.1",
+          "7.0",
+          "5.6"
+        ],
+        "one_click_installer": "Softaculous",
+        "support": {
+          "live_chat": true,
+          "ticket": true,
+          "call": true,
+          "availability": "24/7/365"
+        }
+      }
+    },
+    {
+      "plan_name": "WP Evolver",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 19.75
+        },
+        {
+          "tenure": 12,
+          "price": 3.36
+        },
+        {
+          "tenure": 24,
+          "price": 3.86
+        },
+        {
+          "tenure": 36,
+          "price": 4.28
+        }
+      ],
+      "type": "wordpress",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 19.75
+        },
+        {
+          "tenure": 12,
+          "price": 18.65
+        },
+        {
+          "tenure": 24,
+          "price": 17.55
+        },
+        {
+          "tenure": 36,
+          "price": 16.45
+        }
+      ],
+      "features": {
+        "websites": true,
+        "storage": 30,
+        "storage_unit": "GB",
+        "storage_type": "NVMe SSD",
+        "cpu": 4,
+        "ram": 4,
+        "ram_unit": "GB",
+        "bandwidth": null,
+        "bandwidth_policy": "Acceptable usage; no automatic overage billing",
+        "backups": 14,
+        "backup_frequency": "daily",
+        "free_ssl": true,
+        "free_website_migration": true,
+        "money_back_days": 45,
+        "control_panel": "cPanel",
+        "free_cpanel": true,
+        "wordpress_optimized": true,
+        "wordpress_management": true,
+        "wordpress_installation": true,
+        "wordpress_updates": true,
+        "wordpress_cache": true,
+        "dynamic_caching": true,
+        "free_cloudflare": true,
+        "malware_scan": true,
+        "malware_removal": true,
+        "web_application_firewall": true,
+        "ip_firewall": true,
+        "free_ssl_provider": "Sectigo",
+        "http_protocol": "HTTP/2",
+        "ftp_accounts": true,
+        "email_accounts": true,
+        "mysql_version": "8.0",
+        "mysql_databases": true,
+        "php_versions": [
+          "8.3",
+          "8.2",
+          "8.1",
+          "7.4",
+          "7.3",
+          "7.2",
+          "7.1",
+          "7.0",
+          "5.6"
+        ],
+        "one_click_installer": "Softaculous",
+        "support": {
+          "live_chat": true,
+          "ticket": true,
+          "call": true,
+          "availability": "24/7/365"
+        }
+      }
+    },
+    {
+      "plan_name": "WP Speed Reaper",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 23.05
+        },
+        {
+          "tenure": 12,
+          "price": 3.95
+        },
+        {
+          "tenure": 24,
+          "price": 4.59
+        },
+        {
+          "tenure": 36,
+          "price": 5.13
+        }
+      ],
+      "type": "wordpress",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 23.05
+        },
+        {
+          "tenure": 12,
+          "price": 21.95
+        },
+        {
+          "tenure": 24,
+          "price": 20.85
+        },
+        {
+          "tenure": 36,
+          "price": 19.75
+        }
+      ],
+      "features": {
+        "websites": true,
+        "storage": 40,
+        "storage_unit": "GB",
+        "storage_type": "NVMe SSD",
+        "cpu": 6,
+        "ram": 6,
+        "ram_unit": "GB",
+        "bandwidth": null,
+        "bandwidth_policy": "Acceptable usage; no automatic overage billing",
+        "backups": 21,
+        "backup_frequency": "daily",
+        "free_ssl": true,
+        "free_website_migration": true,
+        "money_back_days": 45,
+        "control_panel": "cPanel",
+        "free_cpanel": true,
+        "wordpress_optimized": true,
+        "wordpress_management": true,
+        "wordpress_installation": true,
+        "wordpress_updates": true,
+        "wordpress_cache": true,
+        "dynamic_caching": true,
+        "free_cloudflare": true,
+        "malware_scan": true,
+        "malware_removal": true,
+        "web_application_firewall": true,
+        "ip_firewall": true,
+        "free_ssl_provider": "Sectigo",
+        "http_protocol": "HTTP/3",
+        "ftp_accounts": true,
+        "email_accounts": true,
+        "mysql_version": "8.0",
+        "mysql_databases": true,
+        "php_versions": [
+          "8.3",
+          "8.2",
+          "8.1",
+          "7.4",
+          "7.3",
+          "7.2",
+          "7.1",
+          "7.0",
+          "5.6"
+        ],
+        "one_click_installer": "Softaculous",
+        "support": {
+          "live_chat": true,
+          "ticket": true,
+          "call": true,
+          "availability": "24/7/365"
+        }
+      }
+    }
+    
+        
+    ]
+
+}
+,
+{
+    "provider_name": "ChemiCloud",
+    "plans": [
+    {
+      "plan_name": "WordPress Starter",
+      "type": "wordpress",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 14.95
+        },
+        {
+          "tenure": 12,
+          "price": 3.49
+        },
+        {
+          "tenure": 36,
+          "price": 1.95
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 14.95
+        },
+        {
+          "tenure": 12,
+          "price": 14.95
+        },
+        {
+          "tenure": 36,
+          "price": 11.95
+        }
+      ],
+      "features": {
+        "websites": 1,
+        "storage": 20,
+        "storage_type": "NVMe",
+        "monthly_visits": 25000,
+        "bandwidth": true,
+        "inodes": 250000,
+        "backup_retention_days": 10,
+        "daily_backups": true,
+        "cpu": 1,
+        "ram": 2,
+        "email_accounts": true,
+        "free_domain": true,
+        "free_ssl": true,
+        "wordpress_install": true,
+        "control_panel": true,
+        "web_server": "LiteSpeed",
+        "free_migration": true,
+        "support": true,
+        "support_hours": "24/7/365",
+        "server_locations": true,
+        "cloudflare_cdn": true,
+        "uptime_guarantee": "99.99%",
+        "money_back_guarantee_days": 45,
+        "wordpress_staging": false,
+        "malware_removal": false
+      }
+    },
+    {
+      "plan_name": "WordPress Pro",
+      "type": "wordpress",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 19.95
+        },
+        {
+          "tenure": 12,
+          "price": 4.49
+        },
+        {
+          "tenure": 36,
+          "price": 2.95
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 19.95
+        },
+        {
+          "tenure": 12,
+          "price": 19.95
+        },
+        {
+          "tenure": 36,
+          "price": 17.95
+        }
+      ],
+      "features": {
+        "websites": true,
+        "storage": 35,
+        "storage_type": "NVMe",
+        "monthly_visits": 50000,
+        "bandwidth": true,
+        "inodes": 350000,
+        "backup_retention_days": 20,
+        "daily_backups": true,
+        "cpu": 2,
+        "ram": 4,
+        "email_accounts": true,
+        "free_domain": true,
+        "free_ssl": true,
+        "wordpress_install": true,
+        "control_panel": true,
+        "web_server": "LiteSpeed",
+        "free_migration": true,
+        "support": true,
+        "support_hours": "24/7/365",
+        "server_locations": true,
+        "cloudflare_cdn": true,
+        "uptime_guarantee": "99.99%",
+        "money_back_guarantee_days": 45,
+        "wordpress_staging": true,
+        "one_click_backup_restore": true,
+        "malware_removal": false
+      }
+    },
+    {
+      "plan_name": "WordPress Turbo",
+      "type": "wordpress",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 23.95
+        },
+        {
+          "tenure": 12,
+          "price": 5.49
+        },
+        {
+          "tenure": 36,
+          "price": 3.95
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 23.95
+        },
+        {
+          "tenure": 12,
+          "price": 23.94
+        },
+        {
+          "tenure": 36,
+          "price": 21.95
+        }
+      ],
+      "features": {
+        "websites": true,
+        "storage": 50,
+        "storage_type": "NVMe",
+        "monthly_visits": 100000,
+        "bandwidth": true,
+        "inodes": 500000,
+        "backup_retention_days": 30,
+        "daily_backups": true,
+        "cpu": 3,
+        "ram": 6,
+        "email_accounts": true,
+        "free_domain": true,
+        "free_ssl": true,
+        "wordpress_install": true,
+        "control_panel": true,
+        "web_server": "LiteSpeed",
+        "free_migration": true,
+        "support": true,
+        "support_hours": "24/7/365",
+        "server_locations": true,
+        "cloudflare_cdn": true,
+        "uptime_guarantee": "99.99%",
+        "money_back_guarantee_days": 45,
+        "wordpress_staging": true,
+        "one_click_backup_restore": true,
+        "malware_removal": true,
+        "http3": true,
+        "redis": true,
+        "opcache": true,
+        "apc": true
+      }
+    }      
+    
+        
+    ]
+
+},
+{
+    "provider_name": "FastComet",
+    "plans": [
+           {
+      "plan_name": "Starter",
+      "prices": [
+{"tenure": 1, "price": 6.99},
+{"tenure": 12, "price": 1.99},
+{"tenure": 24, "price": 4.49},
+{"tenure": 36, "price": 3.29}
+],
+"renewal_price": [
+{"tenure": 1, "price": 9.95},
+{"tenure": 12, "price": 9.95},
+{"tenure": 24, "price": 9.95},
+{"tenure": 36, "price": 9.95}],
+      "type": "wordpress",
+      "features": {
+        "websites": 1,
+        "storage": 10,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 20,
+        "monthly_visits": 10000,
+        "cpu": 1,
+        "ram": 1,
+        "wordpress_support": true,
+        "wordpress_toolkit": true,
+        "wordpress_litespeed_cache": true,
+        "litespeed_enterprise": true,
+        "staging_and_cloning": true,
+        "automatic_wordpress_updates": true,
+        "wordpress_integrity_check": true,
+        "malware_scanner": true,
+        "restore_manager": true,
+        "nodejs_support": true,
+        "daily_backups": 7,
+        "server_monitoring": "24/7/365",
+        "free_ssl": true,
+        "free_website_transfer": 1,
+        "control_panel": "cPanel",
+        "uptime_guarantee": "99.9%",
+        "technical_support_24_7": true,
+        "free_migration": true,
+        "money_back_days": 30
+      }
+    },
+    {
+      "plan_name": "Essential",
+      "prices": [
+{"tenure": 1, "price": 8.99},
+{"tenure": 12, "price": 2.99},
+{"tenure": 24, "price": 5.79},
+{"tenure": 36, "price": 4.49}
+],
+"renewal_price": [
+{"tenure": 1, "price": 12.95},
+{"tenure": 12, "price": 12.95},
+{"tenure": 24, "price": 12.95},
+{"tenure": 36, "price": 12.95}
+],
+      "type": "wordpress",
+      "features": {
+        "websites": 1,
+        "storage": 20,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 35,
+        "monthly_visits": 25000,
+        "cpu": 2,
+        "ram": 2,
+        "wordpress_support": true,
+        "wordpress_toolkit": true,
+        "wordpress_litespeed_cache": true,
+        "litespeed_enterprise": true,
+        "staging_and_cloning": true,
+        "automatic_wordpress_updates": true,
+        "wordpress_integrity_check": true,
+        "malware_scanner": true,
+        "restore_manager": true,
+        "nodejs_support": true,
+        "daily_backups": 7,
+        "server_monitoring": "24/7/365",
+        "free_ssl": true,
+        "free_website_transfer": 1,
+        "control_panel": "cPanel",
+        "uptime_guarantee": "99.9%",
+        "technical_support_24_7": true,
+        "free_migration": true,
+        "money_back_days": 30
+      }
+    },
+    {
+      "plan_name": "Plus",
+      "prices": [
+{"tenure": 1, "price": 12.59},
+{"tenure": 12, "price": 3.99},
+{"tenure": 24, "price": 7.99},
+{"tenure": 36, "price": 6.29}
+],
+"renewal_price": [
+{"tenure": 1, "price": 17.95},
+{"tenure": 12, "price": 17.95},
+{"tenure": 24, "price": 17.95},
+{"tenure": 36, "price": 17.95}
+],
+      "type": "wordpress",
+      "features": {
+        "websites": true,
+        "storage": 30,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 65,
+        "monthly_visits": 50000,
+        "cpu": 3,
+        "ram": 3,
+        "performance_boost_multiplier": 2,
+        "wordpress_support": true,
+        "wordpress_toolkit": true,
+        "wordpress_litespeed_cache": true,
+        "litespeed_enterprise": true,
+        "staging_and_cloning": true,
+        "automatic_wordpress_updates": true,
+        "wordpress_integrity_check": true,
+        "malware_scanner": true,
+        "restore_manager": true,
+        "nodejs_support": true,
+        "daily_backups": 7,
+        "server_monitoring": "24/7/365",
+        "free_ssl": true,
+        "free_website_transfer": 2,
+        "control_panel": "cPanel",
+        "uptime_guarantee": "99.9%",
+        "technical_support_24_7": true,
+        "free_migration": true,
+        "money_back_days": 30
+      }
+    },
+    {
+      "plan_name": "Extra",
+      "prices": [
+{"tenure": 1, "price": 17.49},
+{"tenure": 12, "price": 5.49},
+{"tenure": 24, "price": 11.29},
+{"tenure": 36, "price": 8.79}
+],
+"renewal_price": [
+{"tenure": 1, "price": 24.95},
+{"tenure": 12, "price": 24.95},
+{"tenure": 24, "price": 24.95},
+{"tenure": 36, "price": 24.95}
+],
+      "type": "wordpress",
+      "features": {
+        "websites": true,
+        "storage": 40,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 95,
+        "monthly_visits": 100000,
+        "cpu": 4,
+        "ram": 4,
+        "performance_boost_multiplier": 3,
+        "wordpress_support": true,
+        "wordpress_toolkit": true,
+        "wordpress_litespeed_cache": true,
+        "litespeed_enterprise": true,
+        "staging_and_cloning": true,
+        "automatic_wordpress_updates": true,
+        "wordpress_integrity_check": true,
+        "malware_scanner": true,
+        "restore_manager": true,
+        "nodejs_support": true,
+        "daily_backups": 30,
+        "server_monitoring": "24/7/365",
+        "free_ssl": true,
+        "free_website_transfer": 3,
+        "control_panel": "cPanel",
+        "uptime_guarantee": "99.9%",
+        "technical_support_24_7": true,
+        "free_migration": true,
+        "money_back_days": 30
+      }
+    }
+
+    
+        
+    ]
+
+},
+{
+    "provider_name": "HostPapa",
+    "plans": [
+               {
+      "plan_name": "MWP Core",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 14.95,
+          "price_inr": 1410.95,
+          "price_gbp": 11.95,
+          "price_eur": 13.95
+        },
+        {
+          "tenure": 12,
+          "price": 14.95,
+          "price_inr": 1410.95,
+          "price_gbp": 11.95,
+          "price_eur": 13.95
+        },
+        {
+          "tenure": 24,
+          "price": 14.95,
+          "price_inr": 1410.95,
+          "price_gbp": 11.95,
+          "price_eur": 13.95
+        },
+        {
+          "tenure": 36,
+          "price": 14.95,
+          "price_inr": 1410.95,
+          "price_gbp": 11.95,
+          "price_eur": 13.95
+        }
+      ],
+      "type": "wordpress",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 14.95,
+          "price_inr": 1410.95,
+          "price_gbp": 11.95,
+          "price_eur": 13.95
+        },
+        {
+          "tenure": 12,
+          "price": 14.95,
+          "price_inr": 1410.95,
+          "price_gbp": 11.95,
+          "price_eur": 13.95
+        },
+        {
+          "tenure": 24,
+          "price": 14.95,
+          "price_inr": 1410.95,
+          "price_gbp": 11.95,
+          "price_eur": 13.95
+        },
+        {
+          "tenure": 36,
+          "price": 14.95,
+          "price_inr": 1410.95,
+          "price_gbp": 11.95,
+          "price_eur": 13.95
+        }
+      ],
+      "features": {
+        "websites": 1,
+        "storage_gb": 30,
+        "storage_type": "NVMe SSD",
+        "bandwidth_gb": 100,
+        "monthly_visits": 50000,
+        "managed_wordpress": true,
+        "automatic_wordpress_updates": true,
+        "automatic_plugin_updates": true,
+        "automatic_theme_updates": true,
+        "ssl": "Standard SSL",
+        "daily_offsite_backups": true,
+        "one_click_backup_restore": true,
+        "real_time_malware_scanning": true,
+        "malware_patching": true,
+        "web_application_firewall": true,
+        "local_website_firewall": true,
+        "cloudflare_enterprise_cdn": true,
+        "cdn_locations": 250,
+        "free_website_migration": true,
+        "free_domain_transfer": true,
+        "uptime_guarantee": "99.9%",
+        "support_24_7": true,
+        "money_back_days": 30
+      }
+    },
+    {
+      "plan_name": "MWP Standard",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 34.95,
+          "price_inr": 3297.95,
+          "price_gbp": 26.95,
+          "price_eur": 30.95
+        },
+        {
+          "tenure": 12,
+          "price": 34.95,
+          "price_inr": 3297.95,
+          "price_gbp": 26.95,
+          "price_eur": 30.95
+        },
+        {
+          "tenure": 24,
+          "price": 34.95,
+          "price_inr": 3297.95,
+          "price_gbp": 26.95,
+          "price_eur": 30.95
+        },
+        {
+          "tenure": 36,
+          "price": 34.95,
+          "price_inr": 3297.95,
+          "price_gbp": 26.95,
+          "price_eur": 30.95
+        }
+      ],
+      "type": "wordpress",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 34.95,
+          "price_inr": 3297.95,
+          "price_gbp": 26.95,
+          "price_eur": 30.95
+        },
+        {
+          "tenure": 12,
+          "price": 34.95,
+          "price_inr": 3297.95,
+          "price_gbp": 26.95,
+          "price_eur": 30.95
+        },
+        {
+          "tenure": 24,
+          "price": 34.95,
+          "price_inr": 3297.95,
+          "price_gbp": 26.95,
+          "price_eur": 30.95
+        },
+        {
+          "tenure": 36,
+          "price": 34.95,
+          "price_inr": 3297.95,
+          "price_gbp": 26.95,
+          "price_eur": 30.95
+        }
+      ],
+      "features": {
+        "websites": 3,
+        "storage_gb": 80,
+        "storage_type": "NVMe SSD",
+        "bandwidth_gb": 400,
+        "monthly_visits": 200000,
+        "managed_wordpress": true,
+        "automatic_wordpress_updates": true,
+        "automatic_plugin_updates": true,
+        "automatic_theme_updates": true,
+        "ssl": "Standard SSL",
+        "daily_offsite_backups": true,
+        "one_click_backup_restore": true,
+        "real_time_malware_scanning": true,
+        "malware_patching": true,
+        "web_application_firewall": true,
+        "local_website_firewall": true,
+        "cloudflare_enterprise_cdn": true,
+        "cdn_locations": 250,
+        "free_website_migration": true,
+        "free_domain_transfer": true,
+        "uptime_guarantee": "99.9%",
+        "support_24_7": true,
+        "money_back_days": 30
+      }
+    },
+    {
+      "plan_name": "MWP Boost",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 59.95,
+          "price_inr": 5656.95,
+          "price_gbp": 45.95,
+          "price_eur": 52.95
+        },
+        {
+          "tenure": 12,
+          "price": 59.95,
+          "price_inr": 5656.95,
+          "price_gbp": 45.95,
+          "price_eur": 52.95
+        },
+        {
+          "tenure": 24,
+          "price": 59.95,
+          "price_inr": 5656.95,
+          "price_gbp": 45.95,
+          "price_eur": 52.95
+        },
+        {
+          "tenure": 36,
+          "price": 59.95,
+          "price_inr": 5656.95,
+          "price_gbp": 45.95,
+          "price_eur": 52.95
+        }
+      ],
+      "type": "wordpress",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 59.95,
+          "price_inr": 5656.95,
+          "price_gbp": 45.95,
+          "price_eur": 52.95
+        },
+        {
+          "tenure": 12,
+          "price": 59.95,
+          "price_inr": 5656.95,
+          "price_gbp": 45.95,
+          "price_eur": 52.95
+        },
+        {
+          "tenure": 24,
+          "price": 59.95,
+          "price_inr": 5656.95,
+          "price_gbp": 45.95,
+          "price_eur": 52.95
+        },
+        {
+          "tenure": 36,
+          "price": 59.95,
+          "price_inr": 5656.95,
+          "price_gbp": 45.95,
+          "price_eur": 52.95
+        }
+      ],
+      "features": {
+        "websites": 10,
+        "storage_gb": 200,
+        "storage_type": "NVMe SSD",
+        "bandwidth_gb": 800,
+        "monthly_visits": 800000,
+        "managed_wordpress": true,
+        "automatic_wordpress_updates": true,
+        "automatic_plugin_updates": true,
+        "automatic_theme_updates": true,
+        "ssl": "Standard SSL",
+        "daily_offsite_backups": true,
+        "one_click_backup_restore": true,
+        "real_time_malware_scanning": true,
+        "malware_patching": true,
+        "web_application_firewall": true,
+        "local_website_firewall": true,
+        "cloudflare_enterprise_cdn": true,
+        "cdn_locations": 250,
+        "free_website_migration": true,
+        "free_domain_transfer": true,
+        "uptime_guarantee": "99.9%",
+        "support_24_7": true,
+        "money_back_days": 30
+      }
+    },
+    {
+      "plan_name": "MWP Turbo",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 99.95,
+          "price_inr": 9431.95,
+          "price_gbp": 75.95,
+          "price_eur": 87.95
+        },
+        {
+          "tenure": 12,
+          "price": 99.95,
+          "price_inr": 9431.95,
+          "price_gbp": 75.95,
+          "price_eur": 87.95
+        },
+        {
+          "tenure": 24,
+          "price": 99.95,
+          "price_inr": 9431.95,
+          "price_gbp": 75.95,
+          "price_eur": 87.95
+        },
+        {
+          "tenure": 36,
+          "price": 99.95,
+          "price_inr": 9431.95,
+          "price_gbp": 75.95,
+          "price_eur": 87.95
+        }
+      ],
+      "type": "wordpress",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 99.95,
+          "price_inr": 9431.95,
+          "price_gbp": 75.95,
+          "price_eur": 87.95
+        },
+        {
+          "tenure": 12,
+          "price": 99.95,
+          "price_inr": 9431.95,
+          "price_gbp": 75.95,
+          "price_eur": 87.95
+        },
+        {
+          "tenure": 24,
+          "price": 99.95,
+          "price_inr": 9431.95,
+          "price_gbp": 75.95,
+          "price_eur": 87.95
+        },
+        {
+          "tenure": 36,
+          "price": 99.95,
+          "price_inr": 9431.95,
+          "price_gbp": 75.95,
+          "price_eur": 87.95
+        }
+      ],
+      "features": {
+        "websites": 20,
+        "storage_gb": 400,
+        "storage_type": "NVMe SSD",
+        "bandwidth_gb": 1500,
+        "monthly_visits": 2000000,
+        "managed_wordpress": true,
+        "automatic_wordpress_updates": true,
+        "automatic_plugin_updates": true,
+        "automatic_theme_updates": true,
+        "ssl": "Standard SSL",
+        "daily_offsite_backups": true,
+        "one_click_backup_restore": true,
+        "real_time_malware_scanning": true,
+        "malware_patching": true,
+        "web_application_firewall": true,
+        "local_website_firewall": true,
+        "cloudflare_enterprise_cdn": true,
+        "cdn_locations": 250,
+        "free_website_migration": true,
+        "free_domain_transfer": true,
+        "uptime_guarantee": "99.9%",
+        "support_24_7": true,
+        "money_back_days": 30
+      }
+    },
+        {
+      "plan_name": "WP Essentials",
+      "type": "wordpress",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 12.99,
+          "price_inr": 649.95,
+          "price_gbp": 9.99,
+          "price_eur": 12.99
+        },
+        {
+          "tenure": 12,
+          "price": 4.95,
+          "price_inr": 249.95,
+          "price_gbp": 3.95,
+          "price_eur": 4.95
+        },
+        {
+          "tenure": 24,
+          "price": 3.95,
+          "price_inr": 199.95,
+          "price_gbp": 2.95,
+          "price_eur": 3.95
+        },
+        {
+          "tenure": 36,
+          "price": 2.95,
+          "price_inr": 149.95,
+          "price_gbp": 1.95,
+          "price_eur": 2.95
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 12.99,
+          "price_inr": 649.99,
+          "price_gbp": 9.99,
+          "price_eur": 12.99
+        },
+        {
+          "tenure": 12,
+          "price": 10.99,
+          "price_inr": 549.99,
+          "price_gbp": 7.99,
+          "price_eur": 10.99
+        },
+        {
+          "tenure": 24,
+          "price": 9.99,
+          "price_inr": 499.99,
+          "price_gbp": 6.99,
+          "price_eur": 9.99
+        },
+        {
+          "tenure": 36,
+          "price": 8.99,
+          "price_inr": 449.99,
+          "price_gbp": 4.99,
+          "price_eur": 8.99
+        }
+      ],
+      "features": {
+        "websites": 1,
+        "storage_gb": 25,
+        "server_resources": "1x",
+        "cpu_cores": 1,
+        "memory_mb": 1024,
+        "wordpress_preinstalled": true,
+        "wp_toolkit": true,
+        "website_staging": false,
+        "free_domain_first_year": true,
+        "ssl": "Standard SSL",
+        "security": "Imunify360 basic security",
+        "automated_backups_gb": 1,
+        "backup_free_period_months": 12,
+        "website_migration": true,
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "WP Growth",
+      "type": "wordpress",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 17.99,
+          "price_inr": 861.95,
+          "price_gbp": 10.99,
+          "price_eur": 17.99
+        },
+        {
+          "tenure": 12,
+          "price": 7.95,
+          "price_inr": 360.95,
+          "price_gbp": 4.45,
+          "price_eur": 7.95
+        },
+        {
+          "tenure": 24,
+          "price": 6.95,
+          "price_inr": 300.95,
+          "price_gbp": 3.45,
+          "price_eur": 6.95
+        },
+        {
+          "tenure": 36,
+          "price": 5.95,
+          "price_inr": 260.95,
+          "price_gbp": 2.45,
+          "price_eur": 5.95
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 17.99,
+          "price_inr": 861.99,
+          "price_gbp": 10.99,
+          "price_eur": 17.99
+        },
+        {
+          "tenure": 12,
+          "price": 15.99,
+          "price_inr": 799.99,
+          "price_gbp": 9.99,
+          "price_eur": 15.99
+        },
+        {
+          "tenure": 24,
+          "price": 14.99,
+          "price_inr": 749.99,
+          "price_gbp": 8.99,
+          "price_eur": 14.99
+        },
+        {
+          "tenure": 36,
+          "price": 13.99,
+          "price_inr": 699.99,
+          "price_gbp": 7.99,
+          "price_eur": 13.99
+        }
+      ],
+      "features": {
+        "websites": 5,
+        "storage_gb": 100,
+        "server_resources": "2x",
+        "cpu_cores": 2,
+        "memory_mb": 1024,
+        "wordpress_preinstalled": true,
+        "wp_toolkit": true,
+        "website_staging": true,
+        "free_domain_first_year": true,
+        "ssl": "Premium Single SSL",
+        "security": "Protection Power and Imunify360 advanced security",
+        "automated_backups_gb": 5,
+        "backup_free_period_months": 12,
+        "website_migration": true,
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "WP Premium",
+      "type": "wordpress",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 24.99,
+          "price_inr": 1249.95,
+          "price_gbp": 14.99,
+          "price_eur": 24.99
+        },
+        {
+          "tenure": 12,
+          "price": 8.95,
+          "price_inr": 449.95,
+          "price_gbp": 4.95,
+          "price_eur": 8.95
+        },
+        {
+          "tenure": 24,
+          "price": 7.95,
+          "price_inr": 399.95,
+          "price_gbp": 3.95,
+          "price_eur": 7.95
+        },
+        {
+          "tenure": 36,
+          "price": 6.95,
+          "price_inr": 349.95,
+          "price_gbp": 2.95,
+          "price_eur": 6.95
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 24.99,
+          "price_inr": 1249.99,
+          "price_gbp": 14.99,
+          "price_eur": 24.99
+        },
+        {
+          "tenure": 12,
+          "price": 21.99,
+          "price_inr": 1099.99,
+          "price_gbp": 13.99,
+          "price_eur": 21.99
+        },
+        {
+          "tenure": 24,
+          "price": 20.99,
+          "price_inr": 1049.99,
+          "price_gbp": 12.99,
+          "price_eur": 20.99
+        },
+        {
+          "tenure": 36,
+          "price": 19.99,
+          "price_inr": 999.99,
+          "price_gbp": 11.99,
+          "price_eur": 19.99
+        }
+      ],
+      "features": {
+        "websites": true,
+        "storage_gb": 200,
+        "server_resources": "4x",
+        "cpu_cores": 4,
+        "memory_mb": 1024,
+        "wordpress_preinstalled": true,
+        "wp_toolkit": true,
+        "website_staging": true,
+        "free_domain_first_year": true,
+        "ssl": "Premium Wildcard SSL",
+        "security": "Protection Power and Imunify360 advanced security",
+        "automated_backups_gb": 10,
+        "backup_free_period_months": 12,
+        "website_migration": true,
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "WP Elite",
+      "type": "wordpress",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 30.99,
+          "price_inr": 1572.95,
+          "price_gbp": 19.99,
+          "price_eur": 30.99
+        },
+        {
+          "tenure": 12,
+          "price":11.95,
+          "price_inr": 690.95,
+          "price_gbp": 6.95,
+          "price_eur": 11.95
+        },
+        {
+          "tenure": 24,
+          "price": 10.95,
+          "price_inr": 640.95,
+          "price_gbp": 5.95,
+          "price_eur": 10.95
+        },
+        {
+          "tenure": 36,
+          "price": 9.95,
+          "price_inr": 590.95,
+          "price_gbp": 4.95,
+          "price_eur": 9.95
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 30.99,
+          "price_inr": 1572.99,
+          "price_gbp": 19.99,
+          "price_eur": 30.99
+        },
+        {
+          "tenure": 12,
+          "price": 29.99,
+          "price_inr": 1499.99,
+          "price_gbp": 18.99,
+          "price_eur": 29.99
+        },
+        {
+          "tenure": 24,
+          "price": 28.99,
+          "price_inr": 1449.99,
+          "price_gbp": 17.99,
+          "price_eur": 28.99
+        },
+        {
+          "tenure": 36,
+          "price": 27.99,
+          "price_inr": 1399.99,
+          "price_gbp": 16.99,
+          "price_eur": 27.99
+        }
+      ],
+      "features": {
+        "websites": true,
+        "storage_gb": true,
+        "server_resources": "8x",
+        "cpu_cores": 8,
+        "memory_mb": 2048,
+        "wordpress_preinstalled": true,
+        "wp_toolkit": true,
+        "website_staging": true,
+        "free_domain_first_year": true,
+        "ssl": "Premium Wildcard SSL",
+        "security": "Protection Power and Imunify360 advanced security",
+        "automated_backups_gb": 10,
+        "backup_free_period_months": 12,
+        "website_migration": true,
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+  "plan_name": "WP Managed",
+  "type": "wordpress",
+  "prices": [
+    {
+      "tenure": 1,
+      "price": 14.95,
+      "price_eur":13.95,
+      "price_gbp":11.95,
+      "price_inr":1410.95
+    },
+    {
+      "tenure": 12,
+      "price": 14.95,
+      "price_eur":13.95,
+      "price_gbp":11.95,
+      "price_inr":1410.95
+    },
+    {
+      "tenure": 24,
+      "price": 14.95,
+      "price_eur":13.95,
+      "price_gbp":11.95,
+      "price_inr":1410.95
+    },
+    {
+      "tenure": 36,
+      "price": 14.95,
+      "price_eur":13.95,
+      "price_gbp":11.95,
+      "price_inr":1410.95
+    }
+  ],
+  "renewal_price": [
+    {
+      "tenure": 1,
+      "price": 14.95,
+      "price_eur":13.95,
+      "price_gbp":11.95,
+      "price_inr":1410.95
+    },
+    {
+      "tenure": 12,
+      "price": 14.95,
+      "price_eur":13.95,
+      "price_gbp":11.95,
+      "price_inr":1410.95
+    },
+    {
+      "tenure": 24,
+      "price": 14.95,
+      "price_eur":13.95,
+      "price_gbp":11.95,
+      "price_inr":1410.95
+    },
+    {
+      "tenure": 36,
+      "price": 14.95,
+      "price_eur":13.95,
+      "price_gbp":11.95,
+      "price_inr":1410.95
+    }
+  ],
+  "features": {
+    "websites": 1,
+    "storage_gb": 30,
+    "server_resources": true,
+    "wordpress_preinstalled": true,
+    "ai_wordpress_website_builder": true,
+    "free_domain_registration_or_transfer": true,
+    "enterprise_global_cdn": true,
+    "ssl": "Standard SSL",
+    "daily_offsite_backups": true,
+    "real_time_malware_scanning_and_patching": true,
+    "automated_wordpress_plugin_and_theme_updates": true,
+    "web_application_firewall": true,
+    "website_migration": true,
+    "money_back_guarantee_days": 30
+  }
+}
+    
+        
+    ]
+
+},
+{
+    "provider_name": "DreamHost",
+    "plans": [
+              {
+      "plan_name": "Launch",
+      "type": "wordpress",
+      "prices": [
+        {
+          "tenure": 3,
+          "price": 4.99,
+          "price_eur": 4.99,
+          "price_gbp": 4.99
+        },
+        {
+          "tenure": 12,
+          "price": 2.89,
+          "price_eur": 2.89,
+          "price_gbp": 2.89
+        },
+        {
+          "tenure": 24,
+          "price": 2.49,
+          "price_eur": 2.49,
+          "price_gbp": 2.49
+        },
+        {
+          "tenure": 48,
+          "price": 1.99,
+          "price_eur": 1.99,
+          "price_gbp": 1.99
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 3,
+          "price": 11.99,
+          "price_eur": 11.99,
+          "price_gbp": 11.99
+        },
+        {
+          "tenure": 12,
+          "price": 10.99,
+          "price_eur": 10.99,
+          "price_gbp": 10.99
+        },
+        {
+          "tenure": 24,
+          "price": 8.99,
+          "price_eur": 8.99,
+          "price_gbp": 8.99
+        },
+        {
+          "tenure": 48,
+          "price": 7.99,
+          "price_eur": 7.99,
+          "price_gbp": 7.99
+        }
+      ],
+      "features": {
+        "websites": 25,
+        "monthly_visits": 40000,
+        "storage_gb": 25,
+        "storage_type": "NVMe SSD",
+        "bandwidth": true,
+        "bandwidth_type": "unmetered",
+        "daily_automated_backups": true,
+        "on_demand_performance_scans": true,
+        "free_ssl": true,
+        "ssl_certificates": "unlimited",
+        "email_mailboxes": 20,
+        "email_free_trial_months": 3,
+        "free_domain": true,
+        "free_domain_duration_years": 1,
+        "free_domain_eligible_billing": [
+          12,
+          24,
+          48
+        ],
+        "wordpress_support": true,
+        "wordpress_migration_plugin": true,
+        "website_builder": "Liftoff AI Website Builder",
+        "money_back_guarantee_days": 30,
+        "support_24_7": true
+      }
+    },
+    {
+      "plan_name": "Growth",
+      "type": "wordpress",
+      "prices": [
+        {
+          "tenure": 3,
+          "price": 5.99,
+          "price_eur": 5.99,
+          "price_gbp": 5.99
+        },
+        {
+          "tenure": 12,
+          "price": 3.99,
+          "price_eur": 3.99,
+          "price_gbp": 3.99
+        },
+        {
+          "tenure": 24,
+          "price": 3.59,
+          "price_eur": 3.59,
+          "price_gbp": 3.59
+        },
+        {
+          "tenure": 48,
+          "price": 3.49,
+          "price_eur": 3.49,
+          "price_gbp": 3.49
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 3,
+          "price": 13.99,
+          "price_eur": 13.99,
+          "price_gbp": 13.99
+        },
+        {
+          "tenure": 12,
+          "price": 12.99,
+          "price_eur": 12.99,
+          "price_gbp": 12.99
+        },
+        {
+          "tenure": 24,
+          "price": 9.99,
+          "price_eur": 9.99,
+          "price_gbp": 9.99
+        },
+        {
+          "tenure": 48,
+          "price": 8.99,
+          "price_eur": 8.99,
+          "price_gbp": 8.99
+        }
+      ],
+      "features": {
+        "websites": 50,
+        "monthly_visits": 200000,
+        "storage_gb": 50,
+        "storage_type": "NVMe SSD",
+        "bandwidth": true,
+        "bandwidth_type": "unmetered",
+        "daily_automated_backups": true,
+        "on_demand_performance_scans": true,
+        "free_ssl": true,
+        "ssl_certificates": "unlimited",
+        "email_mailboxes": 40,
+        "email_free_trial_months": 3,
+        "free_domain": true,
+        "free_domain_duration_years": 1,
+        "free_domain_eligible_billing": [
+          12,
+          24,
+          48
+        ],
+        "wordpress_support": true,
+        "wordpress_migration_plugin": true,
+        "website_builder": "Liftoff AI Website Builder",
+        "money_back_guarantee_days": 30,
+        "support_24_7": true
+      }
+    },
+    {
+      "plan_name": "Scale",
+      "type": "wordpress",
+      "prices": [
+        {
+          "tenure": 3,
+          "price": 12.99,
+          "price_eur": 12.99,
+          "price_gbp": 12.99
+        },
+        {
+          "tenure": 12,
+          "price": 9.99,
+          "price_eur": 9.99,
+          "price_gbp": 9.99
+        },
+        {
+          "tenure": 24,
+          "price": 8.99,
+          "price_eur": 8.99,
+          "price_gbp": 8.99
+        },
+        {
+          "tenure": 48,
+          "price": 7.99,
+          "price_eur": 7.99,
+          "price_gbp": 7.99
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 3,
+          "price": 27.99,
+          "price_eur": 27.99,
+          "price_gbp": 27.99
+        },
+        {
+          "tenure": 12,
+          "price": 25.99,
+          "price_eur": 25.99,
+          "price_gbp": 25.99
+        },
+        {
+          "tenure": 24,
+          "price": 22.99,
+          "price_eur": 22.99,
+          "price_gbp": 22.99
+        },
+        {
+          "tenure": 48,
+          "price": 19.99,
+          "price_eur": 19.99,
+          "price_gbp": 19.99
+        }
+      ],
+      "features": {
+        "websites": 100,
+        "monthly_visits": 400000,
+        "storage_gb": 100,
+        "storage_type": "NVMe SSD",
+        "bandwidth": true,
+        "bandwidth_type": "unmetered",
+        "daily_automated_backups": true,
+        "on_demand_performance_scans": true,
+        "free_ssl": true,
+        "ssl_certificates": "unlimited",
+        "email_mailboxes": 60,
+        "email_free_trial_months": 3,
+        "free_domain": true,
+        "free_domain_duration_years": 1,
+        "free_domain_eligible_billing": [
+          12,
+          24,
+          48
+        ],
+        "wordpress_support": true,
+        "wordpress_migration_plugin": true,
+        "website_builder": "Liftoff AI Website Builder",
+        "money_back_guarantee_days": 30,
+        "support_24_7": true
+      }
+    },
+        {
+      "plan_name": "Launch",
+      "type": "wordpress",
+      "prices": [
+        {
+          "tenure": 3,
+          "price": 4.99,
+          "price_eur": 4.99,
+          "price_gbp": 4.99
+        },
+        {
+          "tenure": 12,
+          "price": 2.89,
+          "price_eur": 2.89,
+          "price_gbp": 2.89
+        },
+        {
+          "tenure": 24,
+          "price": 2.49,
+          "price_eur": 2.49,
+          "price_gbp": 2.49
+        },
+        {
+          "tenure": 48,
+          "price": 1.99,
+          "price_eur": 1.99,
+          "price_gbp": 1.99
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 3,
+          "price": 11.99,
+          "price_eur": 11.99,
+          "price_gbp": 11.99
+        },
+        {
+          "tenure": 12,
+          "price": 10.99,
+          "price_eur": 10.99,
+          "price_gbp": 10.99
+        },
+        {
+          "tenure": 24,
+          "price": 8.99,
+          "price_eur": 8.99,
+          "price_gbp": 8.99
+        },
+        {
+          "tenure": 48,
+          "price": 7.99,
+          "price_eur": 7.99,
+          "price_gbp": 7.99
+        }
+      ],
+      "features": {
+        "websites": 25,
+        "monthly_visits": 40000,
+        "storage_gb": 25,
+        "storage_type": "NVMe SSD",
+        "bandwidth": true,
+        "bandwidth_type": "unmetered",
+        "daily_automated_backups": true,
+        "on_demand_performance_scans": true,
+        "free_ssl": true,
+        "ssl_certificates": "unlimited",
+        "email_mailboxes": 20,
+        "email_free_trial_months": 3,
+        "free_domain": true,
+        "free_domain_duration_years": 1,
+        "free_domain_eligible_billing": [
+          12,
+          24,
+          48
+        ],
+        "wordpress_support": true,
+        "wordpress_migration_plugin": true,
+        "website_builder": "Liftoff AI Website Builder",
+        "money_back_guarantee_days": 30,
+        "support_24_7": true
+      }
+    },
+    {
+      "plan_name": "Growth",
+      "type": "wordpress",
+      "prices": [
+        {
+          "tenure": 3,
+          "price": 5.99,
+          "price_eur": 5.99,
+          "price_gbp": 5.99
+        },
+        {
+          "tenure": 12,
+          "price": 3.99,
+          "price_eur": 3.99,
+          "price_gbp": 3.99
+        },
+        {
+          "tenure": 24,
+          "price": 3.59,
+          "price_eur": 3.59,
+          "price_gbp": 3.59
+        },
+        {
+          "tenure": 48,
+          "price": 3.49,
+          "price_eur": 3.49,
+          "price_gbp": 3.49
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 3,
+          "price": 13.99,
+          "price_eur": 13.99,
+          "price_gbp": 13.99
+        },
+        {
+          "tenure": 12,
+          "price": 12.99,
+          "price_eur": 12.99,
+          "price_gbp": 12.99
+        },
+        {
+          "tenure": 24,
+          "price": 9.99,
+          "price_eur": 9.99,
+          "price_gbp": 9.99
+        },
+        {
+          "tenure": 48,
+          "price": 8.99,
+          "price_eur": 8.99,
+          "price_gbp": 8.99
+        }
+      ],
+      "features": {
+        "websites": 50,
+        "monthly_visits": 200000,
+        "storage_gb": 50,
+        "storage_type": "NVMe SSD",
+        "bandwidth": true,
+        "bandwidth_type": "unmetered",
+        "daily_automated_backups": true,
+        "on_demand_performance_scans": true,
+        "free_ssl": true,
+        "ssl_certificates": "unlimited",
+        "email_mailboxes": 40,
+        "email_free_trial_months": 3,
+        "free_domain": true,
+        "free_domain_duration_years": 1,
+        "free_domain_eligible_billing": [
+          12,
+          24,
+          48
+        ],
+        "wordpress_support": true,
+        "wordpress_migration_plugin": true,
+        "website_builder": "Liftoff AI Website Builder",
+        "money_back_guarantee_days": 30,
+        "support_24_7": true
+      }
+    },
+    {
+      "plan_name": "Scale",
+      "type": "wordpress",
+      "prices": [
+        {
+          "tenure": 3,
+          "price": 12.99,
+          "price_eur": 12.99,
+          "price_gbp": 12.99
+        },
+        {
+          "tenure": 12,
+          "price": 9.99,
+          "price_eur": 9.99,
+          "price_gbp": 9.99
+        },
+        {
+          "tenure": 24,
+          "price": 8.99,
+          "price_eur": 8.99,
+          "price_gbp": 8.99
+        },
+        {
+          "tenure": 48,
+          "price": 7.99,
+          "price_eur": 7.99,
+          "price_gbp": 7.99
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 3,
+          "price": 27.99,
+          "price_eur": 27.99,
+          "price_gbp": 27.99
+        },
+        {
+          "tenure": 12,
+          "price": 25.99,
+          "price_eur": 25.99,
+          "price_gbp": 25.99
+        },
+        {
+          "tenure": 24,
+          "price": 22.99,
+          "price_eur": 22.99,
+          "price_gbp": 22.99
+        },
+        {
+          "tenure": 48,
+          "price": 19.99,
+          "price_eur": 19.99,
+          "price_gbp": 19.99
+        }
+      ],
+      "features": {
+        "websites": 100,
+        "monthly_visits": 400000,
+        "storage_gb": 100,
+        "storage_type": "NVMe SSD",
+        "bandwidth": true,
+        "bandwidth_type": "unmetered",
+        "daily_automated_backups": true,
+        "on_demand_performance_scans": true,
+        "free_ssl": true,
+        "ssl_certificates": "unlimited",
+        "email_mailboxes": 60,
+        "email_free_trial_months": 3,
+        "free_domain": true,
+        "free_domain_duration_years": 1,
+        "free_domain_eligible_billing": [
+          12,
+          24,
+          48
+        ],
+        "wordpress_support": true,
+        "wordpress_migration_plugin": true,
+        "website_builder": "Liftoff AI Website Builder",
+        "money_back_guarantee_days": 30,
+        "support_24_7": true
+      }
+    }
+    
+        
+    ]
+
+},
+{
+    "provider_name": "TMDHosting",
+    "plans": [
+         {
+      "plan_name": "Starter",
+      "type": "wordpress",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 16.99,
+          "price_inr": 1697.81,
+          "price_eur": 16.03,
+          "price_gbp": 13.41
+        },
+        {
+          "tenure": 12,
+          "price": 4.99,
+          "price_inr": 498.66,
+          "price_eur": 4.71,
+          "price_gbp": 3.94
+        },
+        {
+          "tenure": 24,
+          "price": 4.49,
+          "price_inr": 448.75,
+          "price_eur": 4.24,
+          "price_gbp": 3.54
+        },
+        {
+          "tenure": 36,
+          "price": 3.99,
+          "price_inr": 398.66,
+          "price_eur": 3.76,
+          "price_gbp": 3.15
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 16.99,
+          "price_inr": 1697.81,
+          "price_eur": 16.03,
+          "price_gbp": 13.41
+        },
+        {
+          "tenure": 12,
+          "price": 16.99,
+          "price_inr": 1697.81,
+          "price_eur": 16.03,
+          "price_gbp": 13.41
+        },
+        {
+          "tenure": 24,
+          "price": 16.99,
+          "price_inr": 1697.81,
+          "price_eur": 16.03,
+          "price_gbp": 13.41
+        },
+        {
+          "tenure": 36,
+          "price": 16.99,
+          "price_inr": 1697.81,
+          "price_eur": 16.03,
+          "price_gbp": 13.41
+        }
+      ],
+      "features": {
+        "websites": 1,
+        "storage_gb": 50,
+        "storage_type": "SSD",
+        "performance_level": "Standard",
+        "control_panel": "cPanel",
+        "wordpress_toolkit": true,
+        "wordpress_staging": true,
+        "wordpress_cloning": true,
+        "wordpress_plugin_management": true,
+        "wordpress_theme_management": true,
+        "wordpress_automatic_updates": true,
+        "wordpress_integrity_checks": true,
+        "wordpress_debugging_tools": true,
+        "wordpress_admin_login": true,
+        "ssl": true,
+        "free_domain": true,
+        "free_domain_transfer": true,
+        "free_website_transfer": true,
+        "fully_managed": true,
+        "backups": false,
+        "email_accounts": true,
+        "unlimited_email_accounts": true,
+        "unlimited_subdomains": true,
+        "unlimited_parked_domains": true,
+        "mariadb": true,
+        "mariadb_version": "10.6",
+        "databases": 5,
+        "litespeed": true,
+        "premium_caching": true,
+        "cloudlinux": true,
+        "softaculous": true,
+        "cloudflare_cdn": true,
+        "ssh": true,
+        "sftp": true,
+        "unlimited_ftp_accounts": true,
+        "phpmyadmin": true,
+        "http2": true,
+        "spam_filter": "SpamExperts",
+        "multiple_server_locations": true,
+        "hardware_redundancy": true,
+        "power_redundancy": true,
+        "server_monitoring": true,
+        "ddos_protection": true,
+        "proactive_updates_and_patches": true,
+        "malware_scanning": true,
+        "web_firewall": true,
+        "uptime_guarantee_percent": 99.9,
+        "support": "24/7/365 premium support",
+        "support_response_minutes": 15,
+        "free_script_installations": true,
+        "free_module_installations": true,
+        "free_template_installations": true,
+        "money_back_guarantee_days": 30,
+        "contract": false
+      }
+    },
+    {
+      "plan_name": "Business",
+      "type": "wordpress",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 26.99,
+          "price_inr": 2697.20,
+          "price_eur": 25.47,
+          "price_gbp": 21.30
+        },
+        {
+          "tenure": 12,
+          "price": 8.99,
+          "price_inr": 898.44,
+          "price_eur": 8.48,
+          "price_gbp": 7.09
+        },
+        {
+          "tenure": 24,
+          "price": 7.99,
+          "price_inr": 798.37,
+          "price_eur": 7.54,
+          "price_gbp": 6.30
+        },
+        {
+          "tenure": 36,
+          "price": 6.99,
+          "price_inr": 698.58,
+          "price_eur": 6.60,
+          "price_gbp": 5.52
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 26.99,
+          "price_inr": 2697.20,
+          "price_eur": 25.47,
+          "price_gbp": 21.30
+        },
+        {
+          "tenure": 12,
+          "price": 26.99,
+          "price_inr": 2697.20,
+          "price_eur": 25.47,
+          "price_gbp": 21.30
+        },
+        {
+          "tenure": 24,
+          "price": 26.99,
+          "price_inr": 2697.20,
+          "price_eur": 25.47,
+          "price_gbp": 21.30
+        },
+        {
+          "tenure": 36,
+          "price": 26.99,
+          "price_inr": 2697.20,
+          "price_eur": 25.47,
+          "price_gbp": 21.30
+        }
+      ],
+      "features": {
+        "websites": true,
+        "storage_gb": 100,
+        "storage_type": "SSD",
+        "performance_level": "2x",
+        "control_panel": "cPanel",
+        "wordpress_toolkit": true,
+        "wordpress_staging": true,
+        "wordpress_cloning": true,
+        "wordpress_plugin_management": true,
+        "wordpress_theme_management": true,
+        "wordpress_automatic_updates": true,
+        "wordpress_integrity_checks": true,
+        "wordpress_debugging_tools": true,
+        "wordpress_admin_login": true,
+        "ssl": true,
+        "free_domain": true,
+        "free_domain_transfer": true,
+        "free_website_transfer": true,
+        "fully_managed": true,
+        "backups": true,
+        "backup_copies": 30,
+        "email_accounts": true,
+        "unlimited_email_accounts": true,
+        "unlimited_subdomains": true,
+        "unlimited_parked_domains": true,
+        "mariadb": true,
+        "mariadb_version": "10.6",
+        "databases": true,
+        "litespeed": true,
+        "premium_caching": true,
+        "cloudlinux": true,
+        "softaculous": true,
+        "cloudflare_cdn": true,
+        "ssh": true,
+        "sftp": true,
+        "unlimited_ftp_accounts": true,
+        "phpmyadmin": true,
+        "http2": true,
+        "spam_filter": "SpamExperts",
+        "multiple_server_locations": true,
+        "hardware_redundancy": true,
+        "power_redundancy": true,
+        "server_monitoring": true,
+        "ddos_protection": true,
+        "proactive_updates_and_patches": true,
+        "malware_scanning": true,
+        "web_firewall": true,
+        "uptime_guarantee_percent": 99.9,
+        "support": "24/7/365 premium support",
+        "support_response_minutes": 15,
+        "free_script_installations": true,
+        "free_module_installations": true,
+        "free_template_installations": true,
+        "money_back_guarantee_days": 30,
+        "contract": false
+      }
+    },
+    {
+      "plan_name": "Enterprise",
+      "type": "wordpress",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 39.99,
+          "price_inr": 3996.34,
+          "price_eur": 37.74,
+          "price_gbp": 31.56
+        },
+        {
+          "tenure": 12,
+          "price": 14.99,
+          "price_inr": 1497.83,
+          "price_eur": 14.14,
+          "price_gbp": 11.83
+        },
+        {
+          "tenure": 24,
+          "price": 12.99,
+          "price_inr": 1298.01,
+          "price_eur": 12.26,
+          "price_gbp": 10.25
+        },
+        {
+          "tenure": 36,
+          "price": 10.99,
+          "price_inr": 1098.19,
+          "price_eur": 10.36,
+          "price_gbp": 8.67
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 39.99,
+          "price_inr": 3996.34,
+          "price_eur": 37.74,
+          "price_gbp": 31.56
+        },
+        {
+          "tenure": 12,
+          "price": 39.99,
+          "price_inr": 3996.34,
+          "price_eur": 37.74,
+          "price_gbp": 31.56
+        },
+        {
+          "tenure": 24,
+          "price": 39.99,
+          "price_inr": 3996.34,
+          "price_eur": 37.74,
+          "price_gbp": 31.56
+        },
+        {
+          "tenure": 36,
+          "price": 39.99,
+          "price_inr": 3996.34,
+          "price_eur": 37.74,
+          "price_gbp": 31.56
+        }
+      ],
+      "features": {
+        "websites": true,
+        "storage_gb": true,
+        "storage_type": "SSD",
+        "performance_level": "4x",
+        "control_panel": "cPanel",
+        "wordpress_toolkit": true,
+        "wordpress_staging": true,
+        "wordpress_cloning": true,
+        "wordpress_plugin_management": true,
+        "wordpress_theme_management": true,
+        "wordpress_automatic_updates": true,
+        "wordpress_integrity_checks": true,
+        "wordpress_debugging_tools": true,
+        "wordpress_admin_login": true,
+        "ssl": true,
+        "free_domain": true,
+        "free_domain_transfer": true,
+        "free_website_transfer": true,
+        "fully_managed": true,
+        "backups": true,
+        "backup_copies": 30,
+        "email_accounts": true,
+        "unlimited_email_accounts": true,
+        "unlimited_subdomains": true,
+        "unlimited_parked_domains": true,
+        "mariadb": true,
+        "mariadb_version": "10.6",
+        "databases": true,
+        "litespeed": true,
+        "premium_caching": true,
+        "cloudlinux": true,
+        "softaculous": true,
+        "cloudflare_cdn": true,
+        "ssh": true,
+        "sftp": true,
+        "unlimited_ftp_accounts": true,
+        "phpmyadmin": true,
+        "http2": true,
+        "spam_filter": "SpamExperts",
+        "multiple_server_locations": true,
+        "hardware_redundancy": true,
+        "power_redundancy": true,
+        "server_monitoring": true,
+        "ddos_protection": true,
+        "proactive_updates_and_patches": true,
+        "malware_scanning": true,
+        "web_firewall": true,
+        "uptime_guarantee_percent": 99.9,
+        "support": "24/7/365 premium support",
+        "support_response_minutes": 15,
+        "free_script_installations": true,
+        "free_module_installations": true,
+        "free_template_installations": true,
+        "money_back_guarantee_days": 30,
+        "contract": false
+      }
+    }
+     
+    
+        
+    ]
+
+}
+
+]
+
+   
+   
+    
+
+   

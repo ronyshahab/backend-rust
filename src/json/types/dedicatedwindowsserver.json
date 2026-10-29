@@ -1,0 +1,575 @@
+[
+      {
+    "provider_name": "MochaHost",
+    "plans": [
+                    {
+        "plan_name": "Frappe Windows I",
+        "prices": [
+          {
+            "tenure": 1,
+            "price":43.13,
+            "price_inr":4230.30,
+            "price_eur":41.40,
+            "price_gbp":36.66
+          },{
+            "tenure": 12,
+            "price":43.13,
+            "price_inr":4230.30,
+            "price_eur":41.40,
+            "price_gbp":36.66
+          }, {
+            "tenure": 24,
+            "price": 71.25,
+            "price_inr":7071.70,
+            "price_eur":68.40,
+            "price_gbp":60.56
+          }, {
+            "tenure": 36,
+            "price": 71.25,
+            "price_inr":7071.70,
+            "price_eur":68.40,
+            "price_gbp":60.56
+          }
+        ],
+        "type":"dedicatedwindowsserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 71.25,
+            "price_inr": 7071.70,
+            "price_eur":68.40,
+            "price_gbp":60.56
+          },{
+            "tenure": 12,
+            "price": 71.25,
+            "price_inr": 7071.70,
+            "price_eur":68.40,
+            "price_gbp":60.56
+          }, {
+            "tenure": 24,
+            "price": 71.25,
+            "price_inr": 7071.70,
+            "price_eur":68.40,
+            "price_gbp":60.56
+          }, {
+            "tenure": 36,
+            "price": 71.25,
+            "price_inr": 7071.70,
+            "price_eur":68.40,
+            "price_gbp":60.56
+          }
+        ],
+        "features": {
+          "os":"windows2022",
+          "domain":10,
+          "storage": 80,
+          "cpu": 2,
+          "ram": 4
+        }
+      },
+            {
+        "plan_name": "Frappe Windows II",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 68.13,
+            "price_inr":6761.63,
+            "price_eur":65.40,
+            "price_gbp":57.91
+          },{
+            "tenure": 12,
+            "price": 68.13,
+            "price_inr":6761.63,
+            "price_eur":65.40,
+            "price_gbp":57.91
+          }, {
+            "tenure": 24,
+            "price": 121.25,
+            "price_inr":12034.46,
+            "price_eur":116.40,
+            "price_gbp":103.06
+          }, {
+            "tenure": 36,
+            "price": 121.25,
+            "price_inr":12034.46,
+            "price_eur":116.40,
+            "price_gbp":103.06
+          }
+        ],
+        "type":"dedicatedwindowsserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 121.25,
+            "price_inr": 12034.46,
+            "price_eur":116.40,
+            "price_gbp":103.06
+          },{
+            "tenure": 12,
+            "price": 121.25,
+            "price_inr": 12034.46,
+            "price_eur":116.40,
+            "price_gbp":103.06
+          }, {
+            "tenure": 24,
+            "price": 121.25,
+            "price_inr": 12034.46,
+            "price_eur":116.40,
+            "price_gbp":103.06
+          }, {
+            "tenure": 36,
+            "price": 121.25,
+            "price_inr": 12034.46,
+            "price_eur":116.40,
+            "price_gbp":103.06
+          }
+        ],
+        "features": {
+          "os":"windows2022",
+          "domain":10,
+          "storage": 160,
+          "cpu": 4,
+          "ram": 8
+        }
+      },
+            {
+        "plan_name": "Frappe Windows III",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 111.88,
+            "price_inr":11103.96,
+            "price_eur":107.40,
+            "price_gbp":95.10
+          },{
+            "tenure": 12,
+            "price": 111.88,
+            "price_inr":11103.96,
+            "price_eur":107.40,
+            "price_gbp":95.10
+          }, {
+            "tenure": 24,
+            "price": 208.75,
+            "price_inr":20719.11,
+            "price_eur":200.40,
+            "price_gbp":177.44
+          }, {
+            "tenure": 36,
+            "price": 208.75,
+            "price_inr":20719.11,
+            "price_eur":200.40,
+            "price_gbp":177.44
+          }
+        ],
+        "type":"dedicatedwindowsserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 208.75,
+            "price_inr": 20719.11,
+            "price_eur":200.40,
+            "price_gbp":177.44
+          },{
+            "tenure": 12,
+            "price": 208.75,
+            "price_inr": 20719.11,
+            "price_eur":200.40,
+            "price_gbp":177.44
+          }, {
+            "tenure": 24,
+            "price": 208.75,
+            "price_inr": 20719.11,
+            "price_eur":200.40,
+            "price_gbp":177.44
+          }, {
+            "tenure": 36,
+            "price": 208.75,
+            "price_inr": 20719.11,
+            "price_eur":200.40,
+            "price_gbp":177.44
+          }
+        ],
+        "features": {
+          "os":"windows2022",
+          "domain":10,
+          "storage": 320,
+          "cpu": 8,
+          "ram": 16
+        }
+      },
+            {
+        "plan_name": "Frappe Windows IV",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 180.63,
+            "price_inr":17927.62,
+            "price_eur":173.40,
+            "price_gbp":153.53
+          },{
+            "tenure": 12,
+            "price": 180.63,
+            "price_inr":17927.62,
+            "price_eur":173.40,
+            "price_gbp":153.53
+          }, {
+            "tenure": 24,
+            "price": 346.25,
+            "price_inr":34366.44,
+            "price_eur":332.40,
+            "price_gbp":294.31
+          }, {
+            "tenure": 36,
+            "price": 346.25,
+            "price_inr":34366.44,
+            "price_eur":332.40,
+            "price_gbp":294.31
+          }
+        ],
+        "type":"dedicatedwindowsserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 346.25,
+            "price_inr": 34366.44,
+            "price_eur":332.40,
+            "price_gbp":294.31
+          },{
+            "tenure": 12,
+            "price": 346.25,
+            "price_inr": 34366.44,
+            "price_eur":332.40,
+            "price_gbp":294.31
+          }, {
+            "tenure": 24,
+            "price": 346.25,
+            "price_inr": 34366.44,
+            "price_eur":332.40,
+            "price_gbp":294.31
+          }, {
+            "tenure": 36,
+            "price": 346.25,
+            "price_inr": 34366.44,
+            "price_eur":332.40,
+            "price_gbp":294.31
+          }
+        ],
+        "features": {
+          "os":"windows2022",
+          "domain":10,
+          "storage": 640,
+          "cpu": 16,
+          "ram": 32
+        }
+      }
+    ]
+},
+
+{
+    "provider_name": "TMDHosting",
+    "plans": [
+          {
+      "plan_name": "Windows Starter",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 124.99,
+          "price_inr": 12490.67,
+          "price_eur": 117.95,
+          "price_gbp": 98.63
+        },
+        {
+          "tenure": 12,
+          "price": 112.49,
+          "price_inr": 11241.61,
+          "price_eur": 106.16,
+          "price_gbp": 88.77
+        },
+        {
+          "tenure": 24,
+          "price": 106.24,
+          "price_inr": 10617.07,
+          "price_eur": 100.26,
+          "price_gbp": 83.84
+        },
+        {
+          "tenure": 36,
+          "price": 99.99,
+          "price_inr": 9992.54 ,
+          "price_eur": 94.36,
+          "price_gbp": 78.91
+        }
+      ],
+      "renewal_price": [
+         {
+          "tenure": 1,
+          "price": 124.99,
+          "price_inr": 12490.67,
+          "price_eur": 117.95,
+          "price_gbp": 98.63
+        },
+        {
+          "tenure": 12,
+          "price": 124.99,
+          "price_inr": 12490.67,
+          "price_eur": 117.95,
+          "price_gbp": 98.63
+        },
+        {
+          "tenure": 24,
+          "price": 124.99,
+          "price_inr": 12490.67,
+          "price_eur": 117.95,
+          "price_gbp": 98.63
+        },
+        {
+          "tenure": 36,
+          "price": 124.99,
+          "price_inr": 12490.67,
+          "price_eur": 117.95,
+          "price_gbp": 98.63
+        }
+      ],
+      "features": {
+        "cpu_cores": 2,
+        "ram_gb": 4,
+        "storage_gb": 128,
+        "storage_type": "NVMe SSD",
+        "bandwidth_gb": 3000,
+        "operating_system": "Windows",
+        "virtualization": "VPS"
+      }
+    },
+    {
+      "plan_name": "Windows The Original",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 187.49,
+          "price_inr": 18736.51,
+          "price_eur": 176.93,
+          "price_gbp": 147.95
+        },
+        {
+          "tenure": 12,
+          "price": 168.74,
+          "price_inr": 16862.64,
+          "price_eur": 159.24,
+          "price_gbp": 133.16
+        },
+        {
+          "tenure": 24,
+          "price": 159.37,
+          "price_inr": 15926.64,
+          "price_eur": 150.39,
+          "price_gbp": 125.76
+        },
+        {
+          "tenure": 36,
+          "price": 149.99,
+          "price_inr": 14898.64,
+          "price_eur": 141.55,
+          "price_gbp": 118.36
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 187.49,
+          "price_inr": 18736.51,
+          "price_eur": 176.93,
+          "price_gbp": 147.95
+        },
+        {
+          "tenure": 12,
+          "price": 187.49,
+          "price_inr": 18736.51,
+          "price_eur": 176.93,
+          "price_gbp": 147.95
+        },
+        {
+          "tenure": 24,
+          "price": 187.49,
+          "price_inr": 18736.51,
+          "price_eur": 176.93,
+          "price_gbp": 147.95
+        },
+        {
+          "tenure": 36,
+          "price": 187.49,
+          "price_inr": 18736.51,
+          "price_eur": 176.93,
+          "price_gbp": 147.95
+        }
+      ],
+      "features": {
+        "cpu_cores": 3,
+        "ram_gb": 8,
+        "storage_gb": 256,
+        "storage_type": "NVMe SSD",
+        "bandwidth_gb": 4000,
+        "operating_system": "Windows",
+        "virtualization": "VPS"
+      }
+    },
+    {
+      "plan_name": "Windows Smart",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 274.99,
+          "price_inr": 27480.68,
+          "price_eur": 259.50,
+          "price_gbp": 217.00
+        },
+        {
+          "tenure": 12,
+          "price": 247.99,
+          "price_inr": 24732.61,
+          "price_eur": 233.55,
+          "price_gbp": 195.30
+        },
+        {
+          "tenure": 24,
+          "price": 233.74,
+          "price_inr": 23358.58 ,
+          "price_eur": 220.55,
+          "price_gbp": 184.45
+        },
+        {
+          "tenure": 36,
+          "price": 219.99,
+          "price_inr": 21984.54,
+          "price_eur": 207.55,
+          "price_gbp": 173.60
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 274.99,
+          "price_inr": 27480.68,
+          "price_eur": 259.50,
+          "price_gbp": 217.00
+        },
+        {
+          "tenure": 12,
+          "price": 274.99,
+          "price_inr": 27480.68,
+          "price_eur": 259.50,
+          "price_gbp": 217.00
+        },
+        {
+          "tenure": 24,
+          "price": 274.99,
+          "price_inr": 27480.68,
+          "price_eur": 259.50,
+          "price_gbp": 217.00
+        },
+        {
+          "tenure": 36,
+          "price": 274.99,
+          "price_inr": 27480.68,
+          "price_eur": 259.50,
+          "price_gbp": 217.00
+        }
+      ],
+      "features": {
+        "cpu_cores": 4,
+        "ram_gb": 16,
+        "storage_gb": 384,
+        "storage_type": "NVMe SSD",
+        "bandwidth_gb": 5000,
+        "operating_system": "Windows",
+        "virtualization": "VPS"
+      }
+    },
+    {
+      "plan_name": "Windows Super Powerful",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 374.99,
+          "price_inr": 37474.02,
+          "price_eur": 353.87,
+          "price_gbp": 295.91
+        },
+        {
+          "tenure": 12,
+          "price": 337.49,
+          "price_inr": 33726.62,
+          "price_eur": 318.49,
+          "price_gbp": 266.32
+        },
+        {
+          "tenure": 24,
+          "price": 318.74,
+          "price_inr": 31852.91,
+          "price_eur": 300.79,
+          "price_gbp": 251.53
+        },
+        {
+          "tenure": 36,
+          "price": 299.99,
+          "price_inr": 29979.21,
+          "price_eur": 283.10,
+          "price_gbp": 236.73
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 374.99,
+          "price_inr": 37474.02,
+          "price_eur": 353.87,
+          "price_gbp": 295.91
+        },
+        {
+          "tenure": 12,
+          "price": 374.99,
+          "price_inr": 37474.02,
+          "price_eur": 353.87,
+          "price_gbp": 295.91
+        },
+        {
+          "tenure": 24,
+          "price": 374.99,
+          "price_inr": 37474.02,
+          "price_eur": 353.87,
+          "price_gbp": 295.91
+        },
+        {
+          "tenure": 36,
+          "price": 374.99,
+          "price_inr": 37474.02,
+          "price_eur": 353.87,
+          "price_gbp": 295.91
+        }
+      ],
+      "features": {
+        "cpu_cores": 6,
+        "ram_gb": 24,
+        "storage_gb": 448,
+        "storage_type": "NVMe SSD",
+        "bandwidth_gb": 6000,
+        "operating_system": "Windows",
+        "virtualization": "VPS"
+      }
+    }
+    
+        
+    ]
+
+}
+]
+
+
+
+
+
+
+

@@ -1,0 +1,148 @@
+[
+      {
+    "provider_name": "MochaHost",
+    "support": {
+  "livechatbot": true,
+  "aichatbot": false,
+  "ticket": true,
+  "whatsapp": false,
+  "call": true
+},
+"rating":4.3
+  },
+  {
+    "provider_name": "NameCheap",
+    "support": {
+  "chatbot": false,
+  "aichatbot": false,
+  "ticket": true,
+  "whatsapp": false,
+  "call": false,
+  "live_chat": true,
+  "email": true,
+  "availability": "24/7"
+},
+"rating":4.0
+  },
+    {
+    "provider_name": "StableHost",
+  "support": {
+    "chatbot": true,
+    "aichatbot": null,
+    "ticket": true,
+    "whatsapp": null,
+    "call": true,
+    "livechat": true,
+    "email": true,
+    "contact_form": true,
+    "knowledge_base": true,
+    "video_tutorials": null
+  
+},
+"rating":4.4
+  },
+  {
+    "provider_name": "HostArmada",
+    "support":{
+
+    "chatbot": false,
+    "aichatbot": false,
+    "ticket": true,
+    "whatsapp": false,
+    "call": true,
+    "email": true
+  },
+  "rating":4.4
+  },
+    {
+    "provider_name": "Hostinger",
+ "support": {
+    "chatbot": true,
+    "aichatbot": true,
+    "ticket": true,
+    "whatsapp": true,
+    "call": false,
+    "livechat": true,
+    "email": true,
+    "contact_form": true,
+    "knowledge_base": true,
+    "video_tutorials": true
+  
+},
+"rating": 4.2
+  },
+  {
+    "provider_name": "ChemiCloud",
+  "support": {
+    "chatbot": true,
+    "aichatbot": null,
+    "ticket": true,
+    "whatsapp": false,
+    "call": false,
+    "livechat": true,
+    "email": true,
+    "contact_form": true,
+    "knowledge_base": true,
+    "video_tutorials": true
+  }
+  , "rating":4.4
+    
+  },
+    {
+    "provider_name": "FastComet",
+  "support": {
+    "chatbot": true,
+    "aichatbot": true,
+    "ticket": true,
+    "whatsapp": null,
+    "call": true,
+    "livechat": true,
+    "email": true,
+    "contact_form": true,
+    "knowledge_base": true,
+    "video_tutorials": true,
+    "support_24_7": true,
+    "technical_support": true,
+    "billing_support": true,
+    "sales_support": true
+  }
+},
+  {
+    "provider_name": "HostPapa",
+  "support": {
+    "chatbot": true,
+    "aichatbot": null,
+    "ticket": true,
+    "whatsapp": null,
+    "call": true,
+    "email": true
+  },
+  "rating":4.3
+
+  },
+    {
+    "provider_name": "DreamHost",
+   "support": {
+    "chatbot": true,
+    "aichatbot": false,
+    "ticket": true,
+    "whatsapp": false,
+    "call": true
+  },
+  "rating":4.2
+
+  },
+    {
+    "provider_name": "TMDHosting",
+ "support":{
+      "chatbot": false,
+    "aichatbot": false,
+    "ticket": true,
+    "whatsapp": false,
+    "call": true,
+    "live_chat": true,
+    "email": true
+    },
+    "rating":4.4
+  }
+]

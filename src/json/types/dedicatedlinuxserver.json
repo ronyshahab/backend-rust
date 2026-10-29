@@ -1,0 +1,2913 @@
+[
+      {
+    "provider_name": "MochaHost",
+    "plans": [
+           {
+        "plan_name": "Frappe Linux I",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 21.88,
+            "price_inr":2171.17,
+            "price_eur":21.00,
+            "price_gbp":18.60
+          },{
+            "tenure": 12,
+            "price": 21.88,
+            "price_inr":2171.17,
+            "price_eur":21.00,
+            "price_gbp":18.60
+          }, {
+            "tenure": 24,
+            "price": 43.75,
+            "price_inr":4342.33,
+            "price_eur":42,
+            "price_gbp":37.19
+          }, {
+            "tenure": 36,
+            "price": 43.75,
+            "price_inr":4342.33,
+            "price_eur":42,
+            "price_gbp":37.19
+          }
+        ],
+        "type":"dedicatedlinuxserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 43.75,
+            "price_inr": 4342.33,
+            "price_eur":42,
+            "price_gbp":37.19
+          },{
+            "tenure": 12,
+            "price": 43.75,
+            "price_inr": 4342.33,
+            "price_eur":42,
+            "price_gbp":37.19
+          }, {
+            "tenure": 24,
+            "price": 43.75,
+            "price_inr": 4342.33,
+            "price_eur":42,
+            "price_gbp":37.19
+          }, {
+            "tenure": 36,
+            "price": 43.75,
+            "price_inr": 4342.33,
+            "price_eur":42,
+            "price_gbp":37.19
+          }
+        ],
+        "features": {
+          "storage": 80,
+          "cpu": 2,
+          "ram": 4
+        }
+      },
+            {
+        "plan_name": "Frappe Linux II",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 40.63,
+            "price_inr":4032.16,
+            "price_eur":39.00,
+            "price_gbp":34.53
+          },{
+            "tenure": 12,
+            "price": 40.63,
+            "price_inr":4032.16,
+            "price_eur":39.00,
+            "price_gbp":34.53
+          }, {
+            "tenure": 24,
+            "price": 81.25,
+            "price_inr":8064.33,
+            "price_eur":78.00,
+            "price_gbp":69.06
+          }, {
+            "tenure": 36,
+            "price": 81.25,
+            "price_inr":8064.33,
+            "price_eur":78.00,
+            "price_gbp":69.06
+          }
+        ],
+        "type":"dedicatedlinuxserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 81.25,
+            "price_inr": 8064.33,
+            "price_eur":78.00,
+            "price_gbp":69.06
+          },{
+            "tenure": 12,
+            "price": 81.25,
+            "price_inr": 8064.33,
+            "price_eur":78.00,
+            "price_gbp":69.06
+          }, {
+            "tenure": 24,
+            "price": 81.25,
+            "price_inr": 8064.33,
+            "price_eur":78.00,
+            "price_gbp":69.06
+          }, {
+            "tenure": 36,
+            "price": 81.25,
+            "price_inr": 8064.33,
+            "price_eur":78.00,
+            "price_gbp":69.06
+          }
+        ],
+        "features": {
+          "storage": 160,
+          "cpu": 4,
+          "ram": 8
+        }
+      },
+            {
+        "plan_name": "Frappe Linux III",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 71.88,
+            "price_inr":7133.83,
+            "price_eur":69.00,
+            "price_gbp":61.09
+          },{
+            "tenure": 12,
+            "price": 71.88,
+            "price_inr":7133.83,
+            "price_eur":69.00,
+            "price_gbp":61.09
+          }, {
+            "tenure": 24,
+            "price": 143.75,
+            "price_inr":14267.65,
+            "price_eur":138.00,
+            "price_gbp":122.19
+          }, {
+            "tenure": 36,
+            "price": 143.75,
+            "price_inr":14267.65,
+            "price_eur":138.00,
+            "price_gbp":122.19
+          }
+        ],
+        "type":"dedicatedlinuxserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 143.75,
+            "price_inr": 14267.65,
+            "price_eur":138.00,
+            "price_gbp":122.19
+          },{
+            "tenure": 12,
+            "price": 143.75,
+            "price_inr": 14267.65,
+            "price_eur":138.00,
+            "price_gbp":122.19
+          }, {
+            "tenure": 24,
+            "price": 143.75,
+            "price_inr": 14267.65,
+            "price_eur":138.00,
+            "price_gbp":122.19
+          }, {
+            "tenure": 36,
+            "price": 143.75,
+            "price_inr": 14267.65,
+            "price_eur":138.00,
+            "price_gbp":122.19
+          }
+        ],
+        "features": {
+          "storage": 320,
+          "cpu": 8,
+          "ram": 16
+        }
+      },
+            {
+        "plan_name": "Frappe Linux IV",
+        "prices": [
+          {
+            "tenure": 1,
+            "price": 115.63,
+            "price_inr":11476.16,
+            "price_eur":111.00,
+            "price_gbp":98.28
+          },{
+            "tenure": 12,
+            "price": 115.63,
+            "price_inr":11476.16,
+            "price_eur":111.00,
+            "price_gbp":98.28
+          }, {
+            "tenure": 24,
+            "price": 231.25,
+            "price_inr":22952.31,
+            "price_eur":222.00,
+            "price_gbp":196.56
+          }, {
+            "tenure": 36,
+            "price": 231.25,
+            "price_inr":22952.31,
+            "price_eur":222.00,
+            "price_gbp":196.56
+          }
+        ],
+        "type":"dedicatedlinuxserver",
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price": 231.25,
+            "price_inr": 22952.31,
+            "price_eur":222.00,
+            "price_gbp":196.56
+          },{
+            "tenure": 12,
+            "price": 231.25,
+            "price_inr": 22952.31,
+            "price_eur":222.00,
+            "price_gbp":196.56
+          }, {
+            "tenure": 24,
+            "price": 231.25,
+            "price_inr": 22952.31,
+            "price_eur":222.00,
+            "price_gbp":196.56
+          }, {
+            "tenure": 36,
+            "price": 231.25,
+            "price_inr": 22952.31,
+            "price_eur":222.00,
+            "price_gbp":196.56
+          }
+        ],
+        "features": {
+          "storage": 640,
+          "cpu": 16,
+          "ram": 32
+        }
+      }
+    ]
+},
+{
+    "provider_name": "NameCheap",
+    "plans": [
+{
+      "plan_name": "Xeon E3-1230 v5",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 42.88
+          
+        },
+        {
+          "tenure": 3,
+          "price": 40.29
+          
+        },
+        {
+          "tenure": 12,
+          "price": 37.66
+          
+        }
+      ],
+      "type": "dedicatedhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 68.88
+          
+        },
+        {
+          "tenure": 3,
+          "price": 68.88
+          
+        },
+        {
+          "tenure": 12,
+          "price": 63.6567
+          
+        }
+      ],
+      "features": {
+        "cpu": "Intel Xeon E3-1230 v5",
+        "cpu_core": 4,
+        "cpu_threads": 8,
+        "cpu_frequency_ghz": 3.4,
+        "ram": 8,
+        "ram_type": "DDR4",
+        "storage": 480,
+        "storage_type": "SSD",
+        "bandwidth": 100000,
+        "bandwidth_unit": "TB/month",
+        "network_speed": 1000,
+        "network_speed_unit": "Mbps",
+        "ipv4": 1,
+        "location": "Phoenix, Arizona, USA",
+        "uptime": 99.99,
+        "uptime_unit": "%",
+        "dedicated_resources": true,
+        "root_access": true,
+        "free_migration": true,
+        "same_day_setup": true,
+        "setup_fee": 0,
+        "security": true,
+        "firewall": true,
+        "monitoring": true,
+        "backup": false,
+        "control_panels": [
+          "cPanel",
+          "Webuzo"
+        ],
+        "operating_systems": [
+          "AlmaLinux",
+          "Ubuntu",
+          "Debian",
+          "CloudLinux",
+          "Proxmox VE"
+        ],
+        "management_options": [
+          "User-Responsible",
+          "Basic",
+          "Complete"
+        ]
+      }
+    },
+        {
+      "plan_name": "Xeon E-2234",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 59.88 
+        },
+        {
+          "tenure": 3,
+          "price": 50.10
+        },
+
+        {
+          "tenure": 12,
+          "price": 41.53
+        }
+      ],
+      "type": "dedicatedhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 69.88
+        },
+        {
+          "tenure": 3,
+          "price": 69.88
+        },
+        {
+          "tenure": 12,
+          "price": 69.88
+        }
+      ],
+      "features": {
+        "cpu": "Intel Xeon E-2234",
+        "cpu_core": 4,
+        "cpu_threads": 8,
+        "cpu_frequency_ghz": 3.4,
+        "ram": 16,
+        "ram_type": "DDR4 ECC",
+        "storage": 480,
+        "storage_type": "SSD SATA",
+        "bandwidth": 100000,
+        "bandwidth_unit": "TB/month",
+        "network_speed": 1000,
+        "network_speed_unit": "Mbps",
+        "ipv4": 1,
+        "location": "Phoenix, Arizona, USA",
+        "uptime": 99.99,
+        "uptime_unit": "%",
+        "dedicated_resources": true,
+        "root_access": true,
+        "free_migration": true,
+        "same_day_setup": true,
+        "setup_fee": 0,
+        "security": true,
+        "firewall": true,
+        "monitoring": true,
+        "backup": false,
+        "control_panels": [
+          "cPanel",
+          "Webuzo"
+        ],
+        "operating_systems": [
+          "AlmaLinux",
+          "Ubuntu",
+          "Debian",
+          "CloudLinux"
+        ],
+        "management_options": [
+          "User-Responsible",
+          "Basic",
+          "Complete"
+        ]
+      }
+    },
+        {
+      "plan_name": "Xeon E-2236",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 83.88
+        },
+        {
+          "tenure": 3,
+          "price": 71.17
+        },
+        {
+          "tenure": 12,
+          "price": 58.79
+        }
+      ],
+      "type": "dedicatedhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 98.88
+        },
+        {
+          "tenure": 3,
+          "price": 98.88
+        },
+        {
+          "tenure": 12,
+          "price": 98.88
+        }
+      ],
+      "features": {
+        "cpu": "Intel Xeon E-2236",
+        "cpu_core": 6,
+        "cpu_threads": 12,
+        "cpu_frequency_ghz": 3.3,
+        "cpu_max_frequency_ghz": 4.5,
+        "ram": 64,
+        "ram_type": "DDR4 ECC",
+        "storage": 1920,
+        "storage_type": "SSD SATA",
+        "storage_drives": 2,
+        "raid": "Software RAID",
+        "bandwidth": 100000,
+        "bandwidth_unit": "TB/month",
+        "network_speed": 1000,
+        "network_speed_unit": "Mbps",
+        "ipv4": 2,
+        "location": "Phoenix, Arizona, USA",
+        "uptime": 99.99,
+        "uptime_unit": "%",
+        "dedicated_resources": true,
+        "root_access": true,
+        "free_migration": true,
+        "same_day_setup": true,
+        "security": true,
+        "firewall": true,
+        "monitoring": true,
+        "control_panels": [
+          "cPanel",
+          "Webuzo"
+        ],
+        "operating_systems": [
+          "AlmaLinux",
+          "Ubuntu",
+          "Debian",
+          "CloudLinux",
+          "Proxmox VE"
+        ],
+        "management_options": [
+          "User-Responsible",
+          "Basic",
+          "Complete"
+        ]
+      }
+    },
+        {
+      "plan_name": "Xeon E-2236 32GB DDR4 2 x 480GB SSD SATA",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 79.88
+        },
+        {
+          "tenure": 3,
+          "price": 74.29
+        },
+        {
+          "tenure": 12,
+          "price": 37.33
+        }
+      ],
+      "type": "dedicatedhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 87.88
+        },
+        {
+          "tenure": 3,
+          "price": 87.88
+        },
+        {
+          "tenure": 12,
+          "price": 87.88
+        }
+      ],
+      "features": {
+        "cpu": "Intel Xeon E-2236",
+        "cpu_core": 6,
+        "cpu_threads": 12,
+        "cpu_frequency_ghz": 3.4,
+        "cpu_max_frequency_ghz": 4.8,
+        "ram": 32,
+        "ram_type": "DDR4 ECC",
+        "storage": 960,
+        "storage_type": "SSD SATA",
+        "storage_drives": 2,
+        "raid": "Software RAID",
+        "bandwidth": 100000,
+        "bandwidth_unit": "TB/month",
+        "network_speed": 1000,
+        "network_speed_unit": "Mbps",
+        "ipv4": 2,
+        "location": "Phoenix, Arizona, USA",
+        "uptime": 99.99,
+        "uptime_unit": "%",
+        "dedicated_resources": true,
+        "root_access": true,
+        "free_migration": true,
+        "same_day_setup": true,
+        "setup_fee": 0,
+        "security": true,
+        "firewall": true,
+        "monitoring": true,
+        "backup": false,
+        "control_panels": [
+          "cPanel",
+          "Webuzo"
+        ],
+        "operating_systems": [
+          "AlmaLinux",
+          "Ubuntu",
+          "Debian",
+          "CloudLinux",
+          "Proxmox VE"
+        ],
+        "management_options": [
+          "User-Responsible",
+          "Basic",
+          "Complete"
+        ],
+        "management_pricing": {
+          "user_responsible": 0,
+          "basic_monthly": 20,
+          "complete_monthly": 50,
+          "currency": "USD"
+        }
+      }
+    },
+        {
+      "plan_name": "Dual Xeon Silver 4208 64GB DDR4 2 x 1TB SSD NVMe",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 153.88
+        },
+        {
+          "tenure": 3,
+          "price": 144.6267
+        },
+        {
+          "tenure": 12,
+          "price": 135.4067
+        }
+      ],
+      "type": "dedicatedhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 227.88
+        },
+        {
+          "tenure": 3,
+          "price": 227.88
+        },
+        {
+          "tenure": 12,
+          "price": 227.88
+        }
+      ],
+      "features": {
+        "cpu": "Dual Intel Xeon Silver 4208",
+        "cpu_sockets": 2,
+        "cpu_core": 16,
+        "cpu_threads": 32,
+        "cpu_frequency_ghz": 2.1,
+        "cpu_max_frequency_ghz": 3.2,
+        "ram": 64,
+        "ram_type": "DDR4 ECC Server Grade",
+        "storage": 2000,
+        "storage_type": "NVMe SSD",
+        "storage_drives": 2,
+        "raid": "Software RAID",
+        "bandwidth": "unmetered",
+        "network_speed": 1000,
+        "network_speed_unit": "Mbps",
+        "ipv4": 2,
+        "location": "Phoenix, Arizona, USA",
+        "uptime": 99.99,
+        "uptime_unit": "%",
+        "dedicated_resources": true,
+        "root_access": true,
+        "security": true,
+        "firewall": true,
+        "monitoring": true,
+        "two_factor_authentication": true,
+        "audit_logging": true,
+        "same_day_setup": true,
+        "free_migration": true,
+        "setup_fee": 0,
+        "management_options": [
+          "User-Responsible",
+          "Basic",
+          "Complete"
+        ],
+        "management_pricing": {
+          "user_responsible": 0,
+          "basic_monthly": 20,
+          "complete_monthly": 50,
+          "currency": "USD"
+        },
+        "control_panels": [
+          "Webuzo Personal",
+          "Webuzo Professional",
+          "Webuzo Business",
+          "cPanel Solo",
+          "cPanel Tier 1"
+        ],
+        "operating_systems": [
+          "AlmaLinux",
+          "Ubuntu",
+          "Debian",
+          "CloudLinux",
+          "Proxmox VE"
+        ],
+        "backup": true,
+        "backup_storage": 200,
+        "backup_note": "Available with Complete Server Management"
+      }
+    },
+        {
+      "plan_name": "Dual Xeon Silver 4208 64GB DDR4 2 x 2TB SSD NVMe",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 163.88
+        },
+        {
+          "tenure": 3,
+          "price": 153.96
+        },
+        {
+          "tenure": 12,
+          "price": 144.1567
+        }
+      ],
+      "type": "dedicatedhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 240.88
+        },
+        {
+          "tenure": 3,
+          "price": 240.88
+        },
+        {
+          "tenure": 12,
+          "price": 240.88
+        }
+      ],
+      "features": {
+        "cpu": "Dual Intel Xeon Silver 4208",
+        "cpu_sockets": 2,
+        "cpu_core": 16,
+        "cpu_threads": 32,
+        "cpu_frequency_ghz": 2.1,
+        "cpu_max_frequency_ghz": 3.2,
+        "ram": 64,
+        "ram_type": "DDR4 ECC Server Grade",
+        "storage": 4000,
+        "storage_type": "NVMe SSD",
+        "storage_drives": 2,
+        "raid": "Software RAID",
+        "bandwidth": "unmetered",
+        "network_speed": 1000,
+        "network_speed_unit": "Mbps",
+        "ipv4": 2,
+        "location": "Phoenix, Arizona, USA",
+        "uptime": 99.99,
+        "uptime_unit": "%",
+        "dedicated_resources": true,
+        "root_access": true,
+        "free_migration": true,
+        "same_day_setup": true,
+        "setup_fee": 0,
+        "security": true,
+        "firewall": true,
+        "monitoring": true,
+        "two_factor_authentication": true,
+        "audit_logging": true,
+        "backup": true,
+        "backup_storage": 200,
+        "backup_note": "Available with Complete Server Management",
+        "management_options": [
+          "User-Responsible",
+          "Basic",
+          "Complete"
+        ],
+        "management_pricing": {
+          "user_responsible": 0,
+          "basic_monthly": 20,
+          "complete_monthly": 50,
+          "currency": "USD"
+        },
+        "control_panels": [
+          "Webuzo Personal",
+          "Webuzo Professional",
+          "Webuzo Business",
+          "cPanel Solo",
+          "cPanel Tier 1"
+        ],
+        "operating_systems": [
+          "AlmaLinux",
+          "Ubuntu",
+          "Debian",
+          "CloudLinux",
+          "Proxmox VE"
+        ]
+      }
+    },
+        {
+      "plan_name": "Dual Xeon Gold 5218 128GB DDR4 4 x 1TB SSD NVMe",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 241.88
+        },
+        {
+          "tenure": 3,
+          "price": 221.03
+        },
+        {
+          "tenure": 12,
+          "price": 160.6442
+        }
+      ],
+      "type": "dedicatedhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 284.88
+        },
+        {
+          "tenure": 3,
+          "price": 284.88
+        },
+        {
+          "tenure": 12,
+          "price": 284.88
+        }
+      ],
+      "features": {
+        "cpu": "Dual Intel Xeon Gold 5218",
+        "cpu_sockets": 2,
+        "cpu_core": 32,
+        "cpu_threads": 64,
+        "cpu_frequency_ghz": 2.3,
+        "cpu_max_frequency_ghz": 3.9,
+        "ram": 128,
+        "ram_type": "DDR4 ECC Server Grade",
+        "storage": 4000,
+        "storage_type": "NVMe SSD",
+        "storage_drives": 4,
+        "storage_per_drive_gb": 1000,
+        "raid": "Software RAID",
+        "bandwidth": "unmetered",
+        "network_speed": 1000,
+        "network_speed_unit": "Mbps",
+        "ipv4": 2,
+        "location": "Phoenix, Arizona, USA",
+        "uptime": 99.99,
+        "uptime_unit": "%",
+        "dedicated_resources": true,
+        "root_access": true,
+        "free_migration": true,
+        "same_day_setup": true,
+        "setup_fee": 0,
+        "security": true,
+        "firewall": true,
+        "monitoring": true,
+        "two_factor_authentication": true,
+        "audit_logging": true,
+        "management_options": [
+          "User-Responsible",
+          "Basic",
+          "Complete"
+        ],
+        "management_pricing": {
+          "user_responsible": 0,
+          "basic_monthly": 20,
+          "complete_monthly": 50,
+          "currency": "USD"
+        },
+        "control_panels": [
+          "Webuzo Personal",
+          "Webuzo Professional",
+          "Webuzo Business",
+          "cPanel Solo",
+          "cPanel Tier 1"
+        ],
+        "control_panel_paid": true,
+        "operating_systems": [
+          "AlmaLinux",
+          "Ubuntu",
+          "Debian",
+          "CloudLinux",
+          "Proxmox VE"
+        ],
+        "backup": false      }
+    },
+        {
+      "plan_name": "Dual AMD EPYC 7313 128GB DDR4 4 x 1.92TB SSD NVMe",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 255.88
+        },
+        {
+          "tenure": 3,
+          "price": 234.10
+        },
+        {
+          "tenure": 12,
+          "price": 170.2442
+        }
+      ],
+      "type": "dedicatedhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 301.88
+        },
+        {
+          "tenure": 3,
+          "price": 301.88
+        },
+        {
+          "tenure": 12,
+          "price": 301.88
+        }
+      ],
+      "features": {
+        "cpu": "Dual AMD EPYC 7313",
+        "cpu_sockets": 2,
+        "cpu_core": 32,
+        "cpu_threads": 64,
+        "cpu_frequency_ghz": 3.0,
+        "cpu_max_frequency_ghz": 3.7,
+        "ram": 128,
+        "ram_type": "DDR4 ECC Server Grade",
+        "storage": 7680,
+        "storage_type": "NVMe SSD",
+        "storage_drives": 4,
+        "storage_per_drive_gb": 1920,
+        "raid": "Software RAID",
+        "bandwidth": "unmetered",
+        "network_speed": 1000,
+        "network_speed_unit": "Mbps",
+        "ipv4": 2,
+        "location": "Phoenix, Arizona, USA",
+        "uptime": 99.99,
+        "uptime_unit": "%",
+        "dedicated_resources": true,
+        "root_access": true,
+        "security": true,
+        "firewall": true,
+        "monitoring": true,
+        "two_factor_authentication": true,
+        "audit_logging": true,
+        "management_options": [
+          "User-Responsible",
+          "Basic",
+          "Complete"
+        ],
+        "management_pricing": {
+          "user_responsible": 0,
+          "basic_monthly": 20,
+          "complete_monthly": 50,
+          "currency": "USD"
+        },
+        "control_panels": [
+          "Webuzo Personal",
+          "Webuzo Professional",
+          "Webuzo Business",
+          "cPanel Solo",
+          "cPanel Tier 1"
+        ],
+        "operating_systems": [
+          "AlmaLinux",
+          "Ubuntu",
+          "Debian",
+          "CloudLinux",
+          "Proxmox VE"
+        ],
+        "backup": true,
+        "backup_storage": 200,
+        "backup_note": "Included with Complete Server Management",
+        "setup_fee": 0,
+        "support": {
+          "live_chat": true,
+          "ticket": true
+        }
+      }
+    }
+         
+    ]
+  },
+   {
+    "provider_name": "StableHost",
+    "plans": [
+           {
+      "plan_name": "Professional",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 145
+        },
+        {
+          "tenure": 3,
+          "price": 145
+        },
+        {
+          "tenure": 6,
+          "price": 145
+        },
+        {
+          "tenure": 12,
+          "price": 145
+        }
+      ],
+      "type": "dedicatedhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 145
+        },
+        {
+          "tenure": 3,
+          "price": 145
+        },
+        {
+          "tenure": 6,
+          "price": 145
+        },
+        {
+          "tenure": 12,
+          "price": 145
+        }
+      ],
+      "features": {
+        "cpu": "Intel Pentium G3450",
+        "cpu_speed_ghz": 3.4,
+        "cpu_core": 2,
+        "ram": 4,
+        "storage": 600,
+        "storage_unit": "GB raw capacity across 2 x 300 GB drives",
+        "storage_type": "SAS",
+        "drive_count": 2,
+        "drive_size_gb": 300,
+        "bandwidth": 2000,
+        "bandwidth_unit": "GB/month",
+        "raid_options": [
+          "RAID 0",
+          "RAID 1"
+        ],
+        "operating_system_options": [
+          "Linux",
+          "Unix"
+        ],
+        "free_migration": true,
+        "free_migration_requirement": "Migration from cPanel to cPanel"
+      }
+    },
+    {
+      "plan_name": "Premium",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 165
+        },
+        {
+          "tenure": 3,
+          "price": 165
+        },
+        {
+          "tenure": 6,
+          "price": 165
+        },
+        {
+          "tenure": 12,
+          "price": 165
+        }
+      ],
+      "type": "dedicatedhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 165
+        },
+        {
+          "tenure": 3,
+          "price": 165
+        },
+        {
+          "tenure": 6,
+          "price": 165
+        },
+        {
+          "tenure": 12,
+          "price": 165
+        }
+      ],
+      "features": {
+        "cpu": "Intel Xeon E3-1240L v3",
+        "cpu_speed_ghz": 2.0,
+        "cpu_core": 4,
+        "ram": 8,
+        "storage": 600,
+        "storage_unit": "GB raw capacity across 2 x 300 GB drives",
+        "storage_type": "SAS",
+        "drive_count": 2,
+        "drive_size_gb": 300,
+        "bandwidth": 3000,
+        "bandwidth_unit": "GB/month",
+        "raid_options": [
+          "RAID 0",
+          "RAID 1"
+        ],
+        "operating_system_options": [
+          "Linux",
+          "Unix"
+        ],
+        "free_migration": true,
+        "free_migration_requirement": "Migration from cPanel to cPanel"
+      }
+    },
+    {
+      "plan_name": "Ultimate",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 245
+        },
+        {
+          "tenure": 3,
+          "price": 245
+        },
+        {
+          "tenure": 6,
+          "price": 245
+        },
+        {
+          "tenure": 12,
+          "price": 245
+        }
+      ],
+      "type": "dedicatedhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 245
+        },
+        {
+          "tenure": 3,
+          "price": 245
+        },
+        {
+          "tenure": 6,
+          "price": 245
+        },
+        {
+          "tenure": 12,
+          "price": 245
+        }
+      ],
+      "features": {
+        "cpu": "Intel Xeon E5-2603 v3",
+        "cpu_speed_ghz": 1.6,
+        "cpu_core": 6,
+        "ram": 16,
+        "storage": 600,
+        "storage_unit": "GB raw capacity across 2 x 300 GB drives",
+        "storage_type": "SAS",
+        "drive_count": 2,
+        "drive_size_gb": 300,
+        "bandwidth": 4000,
+        "bandwidth_unit": "GB/month",
+        "raid_options": [
+          "RAID 0",
+          "RAID 1"
+        ],
+        "operating_system_options": [
+          "Linux",
+          "Unix"
+        ],
+        "free_migration": true,
+        "free_migration_requirement": "Migration from cPanel to cPanel"
+      }
+    }
+
+    ]
+  },
+  {
+    "provider_name": "HostPapa",
+    "plans": [
+          {
+      "plan_name": "Spark",
+      "type": "dedicated",
+      "prices": [
+        {"tenure": 1, "price": 59.95, "price_inr": 4999.95, "price_gbp": 44.95, "price_eur": 59.95},
+        {"tenure": 12, "price": 59.95, "price_inr": 4999.95, "price_gbp": 44.95, "price_eur": 59.95},
+        {"tenure": 24, "price": 59.95, "price_inr": 4999.95, "price_gbp": 44.95, "price_eur": 59.95},
+        {"tenure": 36, "price": 59.95, "price_inr": 4999.95, "price_gbp": 44.95, "price_eur": 59.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 59.95, "price_inr": 4999.95, "price_gbp": 44.95, "price_eur": 59.95},
+        {"tenure": 12, "price": 59.95, "price_inr": 4999.95, "price_gbp": 44.95, "price_eur": 59.95},
+        {"tenure": 24, "price": 59.95, "price_inr": 4999.95, "price_gbp": 44.95, "price_eur": 59.95},
+        {"tenure": 36, "price": 59.95, "price_inr": 4999.95, "price_gbp": 44.95, "price_eur": 59.95}
+      ],
+      "features": {
+        "cpu_model": "Intel Xeon E3-1240v3",
+        "cpu_cores": 4,
+        "cpu_threads": 8,
+        "cpu_frequency_ghz": 3.4,
+        "thread_frequency_ghz": 3.8,
+        "ram_gb": 32,
+        "ram_type": "DDR3",
+        "storage_gb": 1000,
+        "storage_type": "SSD",
+        "bandwidth_gb": 40000,
+        "network_speed_mbps": 1000,
+        "ipv4_addresses": 1,
+        "root_access": true,
+        "managed_support": false,
+        "software_maintenance": false,
+        "ddos_protection": true,
+        "uptime_guarantee": "99.9%",
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Pulse",
+      "type": "dedicated",
+      "prices": [
+        {"tenure": 1, "price": 99.95, "price_inr": 8499.95, "price_gbp": 74.95, "price_eur": 99.95},
+        {"tenure": 12, "price": 99.95, "price_inr": 8499.95, "price_gbp": 74.95, "price_eur": 99.95},
+        {"tenure": 24, "price": 99.95, "price_inr": 8499.95, "price_gbp": 74.95, "price_eur": 99.95},
+        {"tenure": 36, "price": 99.95, "price_inr": 8499.95, "price_gbp": 74.95, "price_eur": 99.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 99.95, "price_inr": 8499.95, "price_gbp": 74.95, "price_eur": 99.95},
+        {"tenure": 12, "price": 99.95, "price_inr": 8499.95, "price_gbp": 74.95, "price_eur": 99.95},
+        {"tenure": 24, "price": 99.95, "price_inr": 8499.95, "price_gbp": 74.95, "price_eur": 99.95},
+        {"tenure": 36, "price": 99.95, "price_inr": 8499.95, "price_gbp": 74.95, "price_eur": 99.95}
+      ],
+      "features": {
+        "cpu_model": "Intel Xeon E3-1270v6",
+        "cpu_cores": 4,
+        "cpu_threads": 8,
+        "cpu_frequency_ghz": 3.8,
+        "thread_frequency_ghz": 4.2,
+        "ram_gb": 64,
+        "ram_type": "DDR4",
+        "storage_gb": 1000,
+        "storage_type": "SSD",
+        "bandwidth_gb": 40000,
+        "network_speed_mbps": 1000,
+        "ipv4_addresses": 1,
+        "root_access": true,
+        "managed_support": false,
+        "software_maintenance": false,
+        "ddos_protection": true,
+        "uptime_guarantee": "99.9%",
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Drive",
+      "type": "dedicated",
+      "prices": [
+        {"tenure": 1, "price": 189.95, "price_inr": 16599.95, "price_gbp": 139.95, "price_eur": 184.95},
+        {"tenure": 12, "price": 189.95, "price_inr": 16599.95, "price_gbp": 139.95, "price_eur": 184.95},
+        {"tenure": 24, "price": 189.95, "price_inr": 16599.95, "price_gbp": 139.95, "price_eur": 184.95},
+        {"tenure": 36, "price": 189.95, "price_inr": 16599.95, "price_gbp": 139.95, "price_eur": 184.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 189.95, "price_inr": 16599.95, "price_gbp": 139.95, "price_eur": 184.95},
+        {"tenure": 12, "price": 189.95, "price_inr": 16599.95, "price_gbp": 139.95, "price_eur": 184.95},
+        {"tenure": 24, "price": 189.95, "price_inr": 16599.95, "price_gbp": 139.95, "price_eur": 184.95},
+        {"tenure": 36, "price": 189.95, "price_inr": 16599.95, "price_gbp": 139.95, "price_eur": 184.95}
+      ],
+      "features": {
+        "cpu_model": "AMD Ryzen 5950X",
+        "cpu_cores": 16,
+        "cpu_threads": 32,
+        "cpu_frequency_ghz": 3.4,
+        "thread_frequency_ghz": 4.9,
+        "ram_gb": 128,
+        "ram_type": "DDR4",
+        "storage_gb": 1000,
+        "storage_type": "NVMe",
+        "bandwidth_gb": 40000,
+        "network_speed_mbps": 1000,
+        "ipv4_addresses": 1,
+        "root_access": true,
+        "managed_support": false,
+        "software_maintenance": false,
+        "ddos_protection": true,
+        "uptime_guarantee": "99.9%",
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Ignite",
+      "type": "dedicated",
+      "prices": [
+        {"tenure": 1, "price": 269.95, "price_inr": 22999.95, "price_gbp": 209.95, "price_eur": 269.95},
+        {"tenure": 12, "price": 269.95, "price_inr": 22999.95, "price_gbp": 209.95, "price_eur": 269.95},
+        {"tenure": 24, "price": 269.95, "price_inr": 22999.95, "price_gbp": 209.95, "price_eur": 269.95},
+        {"tenure": 36, "price": 269.95, "price_inr": 22999.95, "price_gbp": 209.95, "price_eur": 269.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 269.95, "price_inr": 22999.95, "price_gbp": 209.95, "price_eur": 269.95},
+        {"tenure": 12, "price": 269.95, "price_inr": 22999.95, "price_gbp": 209.95, "price_eur": 269.95},
+        {"tenure": 24, "price": 269.95, "price_inr": 22999.95, "price_gbp": 209.95, "price_eur": 269.95},
+        {"tenure": 36, "price": 269.95, "price_inr": 22999.95, "price_gbp": 209.95, "price_eur": 269.95}
+      ],
+      "features": {
+        "cpu_model": "Dual Intel Xeon Gold 6152",
+        "cpu_cores": 44,
+        "cpu_threads": 88,
+        "cpu_frequency_ghz": 2.1,
+        "thread_frequency_ghz": 3.7,
+        "ram_gb": 256,
+        "ram_type": "DDR4",
+        "storage_gb": 3840,
+        "storage_type": "NVMe",
+        "storage_drives": 2,
+        "bandwidth_gb": 40000,
+        "network_speed_mbps": 10000,
+        "ipv4_addresses": 1,
+        "root_access": true,
+        "managed_support": false,
+        "software_maintenance": false,
+        "ddos_protection": true,
+        "uptime_guarantee": "99.9%",
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Surge",
+      "type": "dedicated",
+      "prices": [
+        {"tenure": 1, "price": 524.95, "price_inr": 49377.95, "price_gbp": 392.95, "price_eur": 454.95},
+        {"tenure": 12, "price": 524.95, "price_inr": 49377.95, "price_gbp": 392.95, "price_eur": 454.95},
+        {"tenure": 24, "price": 524.95, "price_inr": 49377.95, "price_gbp": 392.95, "price_eur": 454.95},
+        {"tenure": 36, "price": 524.95, "price_inr": 49377.95, "price_gbp": 392.95, "price_eur": 454.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 524.95, "price_inr": 49377.95, "price_gbp": 392.95, "price_eur": 454.95},
+        {"tenure": 12, "price": 524.95, "price_inr": 49377.95, "price_gbp": 392.95, "price_eur": 454.95},
+        {"tenure": 24, "price": 524.95, "price_inr": 49377.95, "price_gbp": 392.95, "price_eur": 454.95},
+        {"tenure": 36, "price": 524.95, "price_inr": 49377.95, "price_gbp": 392.95, "price_eur": 454.95}
+      ],
+      "features": {
+        "cpu_model": "AMD Ryzen 7950X",
+        "cpu_cores": 16,
+        "cpu_threads": 32,
+        "cpu_frequency_ghz": 4.5,
+        "thread_frequency_ghz": 5.7,
+        "ram_gb": 128,
+        "ram_type": "DDR5",
+        "storage_gb": 1920,
+        "storage_type": "NVMe",
+        "bandwidth_gb": 40000,
+        "network_speed_mbps": 1000,
+        "ipv4_addresses": 1,
+        "root_access": true,
+        "managed_support": false,
+        "software_maintenance": false,
+        "ddos_protection": true,
+        "uptime_guarantee": "99.9%",
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Managed Spark",
+      "type": "dedicated",
+      "prices": [
+        {"tenure": 1, "price": 109.95, "price_inr": 9299.95, "price_gbp": 84.95, "price_eur": 109.95},
+        {"tenure": 12, "price": 109.95, "price_inr": 9299.95, "price_gbp": 84.95, "price_eur": 109.95},
+        {"tenure": 24, "price": 109.95, "price_inr": 9299.95, "price_gbp": 84.95, "price_eur": 109.95},
+        {"tenure": 36, "price": 109.95, "price_inr": 9299.95, "price_gbp": 84.95, "price_eur": 109.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 109.95, "price_inr": 9299.95, "price_gbp": 84.95, "price_eur": 109.95},
+        {"tenure": 12, "price": 109.95, "price_inr": 9299.95, "price_gbp": 84.95, "price_eur": 109.95},
+        {"tenure": 24, "price": 109.95, "price_inr": 9299.95, "price_gbp": 84.95, "price_eur": 109.95},
+        {"tenure": 36, "price": 109.95, "price_inr": 9299.95, "price_gbp": 84.95, "price_eur": 109.95}
+      ],
+      "features": {
+        "cpu_model": "Intel Xeon E3-1240v3",
+        "cpu_cores": 4,
+        "cpu_threads": 8,
+        "cpu_frequency_ghz": 3.4,
+        "thread_frequency_ghz": 3.8,
+        "ram_gb": 32,
+        "ram_type": "DDR3",
+        "storage_gb": 1000,
+        "storage_type": "SSD",
+        "bandwidth_gb": 40000,
+        "network_speed_mbps": 1000,
+        "ipv4_addresses": 1,
+        "root_access": true,
+        "managed_support": true,
+        "software_maintenance": true,
+        "control_panel": "cPanel",
+        "ssl": "GlobalSign Wildcard SSL",
+        "backup_storage_gb": 1000,
+        "softaculous": true,
+        "free_migration": true,
+        "ddos_protection": true,
+        "uptime_guarantee": "99.9%",
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Managed Pulse",
+      "type": "dedicated",
+      "prices": [
+        {"tenure": 1, "price": 149.95, "price_inr": 12799.95, "price_gbp": 114.95, "price_eur": 149.95},
+        {"tenure": 12, "price": 149.95, "price_inr": 12799.95, "price_gbp": 114.95, "price_eur": 149.95},
+        {"tenure": 24, "price": 149.95, "price_inr": 12799.95, "price_gbp": 114.95, "price_eur": 149.95},
+        {"tenure": 36, "price": 149.95, "price_inr": 12799.95, "price_gbp": 114.95, "price_eur": 149.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 149.95, "price_inr": 12799.95, "price_gbp": 114.95, "price_eur": 149.95},
+        {"tenure": 12, "price": 149.95, "price_inr": 12799.95, "price_gbp": 114.95, "price_eur": 149.95},
+        {"tenure": 24, "price": 149.95, "price_inr": 12799.95, "price_gbp": 114.95, "price_eur": 149.95},
+        {"tenure": 36, "price": 149.95, "price_inr": 12799.95, "price_gbp": 114.95, "price_eur": 149.95}
+      ],
+      "features": {
+        "cpu_model": "Intel Xeon E3-1270v6",
+        "cpu_cores": 4,
+        "cpu_threads": 8,
+        "cpu_frequency_ghz": 3.8,
+        "thread_frequency_ghz": 4.2,
+        "ram_gb": 64,
+        "ram_type": "DDR4",
+        "storage_gb": 1000,
+        "storage_type": "SSD",
+        "bandwidth_gb": 40000,
+        "network_speed_mbps": 1000,
+        "ipv4_addresses": 1,
+        "root_access": true,
+        "managed_support": true,
+        "software_maintenance": true,
+        "control_panel": "cPanel",
+        "ssl": "GlobalSign Wildcard SSL",
+        "backup_storage_gb": 1000,
+        "softaculous": true,
+        "free_migration": true,
+        "ddos_protection": true,
+        "uptime_guarantee": "99.9%",
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Managed Drive",
+      "type": "dedicated",
+      "prices": [
+        {"tenure": 1, "price": 239.95, "price_inr": 20999.95, "price_gbp": 179.95, "price_eur": 229.95},
+        {"tenure": 12, "price": 239.95, "price_inr": 20999.95, "price_gbp": 179.95, "price_eur": 229.95},
+        {"tenure": 24, "price": 239.95, "price_inr": 20999.95, "price_gbp": 179.95, "price_eur": 229.95},
+        {"tenure": 36, "price": 239.95, "price_inr": 20999.95, "price_gbp": 179.95, "price_eur": 229.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 239.95, "price_inr": 20999.95, "price_gbp": 179.95, "price_eur": 229.95},
+        {"tenure": 12, "price": 239.95, "price_inr": 20999.95, "price_gbp": 179.95, "price_eur": 229.95},
+        {"tenure": 24, "price": 239.95, "price_inr": 20999.95, "price_gbp": 179.95, "price_eur": 229.95},
+        {"tenure": 36, "price": 239.95, "price_inr": 20999.95, "price_gbp": 179.95, "price_eur": 229.95}
+      ],
+      "features": {
+        "cpu_model": "AMD Ryzen 5950X",
+        "cpu_cores": 16,
+        "cpu_threads": 32,
+        "cpu_frequency_ghz": 3.4,
+        "thread_frequency_ghz": 4.9,
+        "ram_gb": 128,
+        "ram_type": "DDR4",
+        "storage_gb": 1000,
+        "storage_type": "NVMe",
+        "bandwidth_gb": 40000,
+        "network_speed_mbps": 1000,
+        "ipv4_addresses": 1,
+        "root_access": true,
+        "managed_support": true,
+        "software_maintenance": true,
+        "control_panel": "cPanel",
+        "ssl": "GlobalSign Wildcard SSL",
+        "backup_storage_gb": 1000,
+        "softaculous": true,
+        "free_migration": true,
+        "ddos_protection": true,
+        "uptime_guarantee": "99.9%",
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Managed Ignite",
+      "type": "dedicated",
+      "prices": [
+        {"tenure": 1, "price": 319.95, "price_inr": 27299.95, "price_gbp": 249.95, "price_eur": 319.95},
+        {"tenure": 12, "price": 319.95, "price_inr": 27299.95, "price_gbp": 249.95, "price_eur": 319.95},
+        {"tenure": 24, "price": 319.95, "price_inr": 27299.95, "price_gbp": 249.95, "price_eur": 319.95},
+        {"tenure": 36, "price": 319.95, "price_inr": 27299.95, "price_gbp": 249.95, "price_eur": 319.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 319.95, "price_inr": 27299.95, "price_gbp": 249.95, "price_eur": 319.95},
+        {"tenure": 12, "price": 319.95, "price_inr": 27299.95, "price_gbp": 249.95, "price_eur": 319.95},
+        {"tenure": 24, "price": 319.95, "price_inr": 27299.95, "price_gbp": 249.95, "price_eur": 319.95},
+        {"tenure": 36, "price": 319.95, "price_inr": 27299.95, "price_gbp": 249.95, "price_eur": 319.95}
+      ],
+      "features": {
+        "cpu_model": "Dual Intel Xeon Gold 6152",
+        "cpu_cores": 44,
+        "cpu_threads": 88,
+        "cpu_frequency_ghz": 2.1,
+        "thread_frequency_ghz": 3.7,
+        "ram_gb": 256,
+        "ram_type": "DDR4",
+        "storage_gb": 3840,
+        "storage_type": "NVMe",
+        "storage_drives": 2,
+        "bandwidth_gb": 40000,
+        "network_speed_mbps": 10000,
+        "ipv4_addresses": 1,
+        "root_access": true,
+        "managed_support": true,
+        "software_maintenance": true,
+        "control_panel": "cPanel",
+        "ssl": "GlobalSign Wildcard SSL",
+        "backup_storage_gb": 1000,
+        "softaculous": true,
+        "free_migration": true,
+        "ddos_protection": true,
+        "uptime_guarantee": "99.9%",
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Managed Surge",
+      "type": "dedicated",
+      "prices": [
+        {"tenure": 1, "price": 574.95, "price_inr": 53677.95, "price_gbp": 432.95, "price_eur": 504.95},
+        {"tenure": 12, "price": 574.95, "price_inr": 53677.95, "price_gbp": 432.95, "price_eur": 504.95},
+        {"tenure": 24, "price": 574.95, "price_inr": 53677.95, "price_gbp": 432.95, "price_eur": 504.95},
+        {"tenure": 36, "price": 574.95, "price_inr": 53677.95, "price_gbp": 432.95, "price_eur": 504.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 574.95, "price_inr": 53677.95, "price_gbp": 432.95, "price_eur": 504.95},
+        {"tenure": 12, "price": 574.95, "price_inr": 53677.95, "price_gbp": 432.95, "price_eur": 504.95},
+        {"tenure": 24, "price": 574.95, "price_inr": 53677.95, "price_gbp": 432.95, "price_eur": 504.95},
+        {"tenure": 36, "price": 574.95, "price_inr": 53677.95, "price_gbp": 432.95, "price_eur": 504.95}
+      ],
+      "features": {
+        "cpu_model": "AMD Ryzen 7950X",
+        "cpu_cores": 16,
+        "cpu_threads": 32,
+        "cpu_frequency_ghz": 4.5,
+        "thread_frequency_ghz": 5.7,
+        "ram_gb": 128,
+        "ram_type": "DDR5",
+        "storage_gb": 1920,
+        "storage_type": "NVMe",
+        "bandwidth_gb": 40000,
+        "network_speed_mbps": 1000,
+        "ipv4_addresses": 1,
+        "root_access": true,
+        "managed_support": true,
+        "software_maintenance": true,
+        "control_panel": "cPanel",
+        "ssl": "GlobalSign Wildcard SSL",
+        "backup_storage_gb": 1000,
+        "softaculous": true,
+        "free_migration": true,
+        "ddos_protection": true,
+        "uptime_guarantee": "99.9%",
+        "money_back_guarantee_days": 30
+      }
+    }
+
+    
+        
+    ]
+
+},
+{
+    "provider_name": "DreamHost",
+    "plans": [
+           {
+      "plan_name": "Standard 16 - 480 GB SSD",
+      "type": "dedicated",
+      "prices": [
+        {
+          "tenure": 3,
+          "price": 149,
+          "price_eur": 149,
+          "price_gbp": 149
+        },
+        {
+          "tenure": 12,
+          "price": 119,
+          "price_eur": 119,
+          "price_gbp": 119
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 3,
+          "price": 199,
+          "price_eur": 199,
+          "price_gbp": 199
+        },
+        {
+          "tenure": 12,
+          "price": 165,
+          "price_eur": 165,
+          "price_gbp": 165
+        }
+      ],
+      "features": {
+        "cpu_cores": 6,
+        "cpu_threads": 12,
+        "ram_gb": 16,
+        "storage_gb": 480,
+        "storage_type": "SSD",
+        "raid": "RAID 1",
+        "dedicated_cpu": true,
+        "dedicated_ram": true,
+        "root_access": true,
+        "ssh_access": true,
+        "managed": true,
+        "os": "Ubuntu Linux",
+        "database": "MySQL",
+        "local_mysql_server": true,
+        "mysql_root_access": true,
+        "bandwidth": true,
+        "bandwidth_type": "uncapped",
+        "ipv4": true,
+        "ipv6": true,
+        "ddos_protection": true,
+        "server_monitoring": true,
+        "support_24_7": true,
+        "network_uptime_guarantee_percentage": 100,
+        "control_panel": true,
+        "reboot_control": true,
+        "unlimited_domains": true,
+        "unlimited_subaccounts": true,
+        "php": true,
+        "perl": true,
+        "python": true,
+        "ruby": true,
+        "nodejs": true,
+        "opcache": true,
+        "ruby_version_manager": true,
+        "php_extended_support": true
+      }
+    },
+    {
+      "plan_name": "Standard 16 - 960 GB SSD",
+      "type": "dedicated",
+      "prices": [
+        {
+          "tenure": 3,
+          "price": 175.99,
+          "price_eur": 175.99,
+          "price_gbp": 175.99
+        },
+        {
+          "tenure": 12,
+          "price": 139.99,
+          "price_eur": 139.99,
+          "price_gbp": 139.99
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 3,
+          "price": 235,
+          "price_eur": 235,
+          "price_gbp": 235
+        },
+        {
+          "tenure": 12,
+          "price": 195,
+          "price_eur": 195,
+          "price_gbp": 195
+        }
+      ],
+      "features": {
+        "cpu_cores": 6,
+        "cpu_threads": 12,
+        "ram_gb": 16,
+        "storage_gb": 960,
+        "storage_type": "SSD",
+        "raid": "RAID 1",
+        "dedicated_cpu": true,
+        "dedicated_ram": true,
+        "root_access": true,
+        "ssh_access": true,
+        "managed": true,
+        "os": "Ubuntu Linux",
+        "database": "MySQL",
+        "local_mysql_server": true,
+        "mysql_root_access": true,
+        "bandwidth": true,
+        "bandwidth_type": "uncapped",
+        "ipv4": true,
+        "ipv6": true,
+        "ddos_protection": true,
+        "server_monitoring": true,
+        "support_24_7": true,
+        "network_uptime_guarantee_percentage": 100,
+        "control_panel": true,
+        "reboot_control": true,
+        "unlimited_domains": true,
+        "unlimited_subaccounts": true,
+        "php": true,
+        "perl": true,
+        "python": true,
+        "ruby": true,
+        "nodejs": true,
+        "opcache": true,
+        "ruby_version_manager": true,
+        "php_extended_support": true
+      }
+    },
+        {
+      "plan_name": "Standard 16 - 1920 GB SSD",
+      "type": "dedicated",
+      "prices": [
+        {
+          "tenure": 3,
+          "price": 224.99,
+          "price_eur": 224.99,
+          "price_gbp": 224.99
+        },
+        {
+          "tenure": 12,
+          "price": 179.99,
+          "price_eur": 179.99,
+          "price_gbp": 179.99
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 3,
+          "price": 299,
+          "price_eur": 299,
+          "price_gbp": 299
+        },
+        {
+          "tenure": 12,
+          "price": 249,
+          "price_eur": 249,
+          "price_gbp": 249
+        }
+      ],
+      "features": {
+        "cpu_cores": 6,
+        "cpu_threads": 12,
+        "ram_gb": 16,
+        "storage_gb": 1920,
+        "storage_type": "SSD",
+        "raid": "RAID 1",
+        "dedicated_cpu": true,
+        "dedicated_ram": true,
+        "root_access": true,
+        "ssh_access": true,
+        "managed": true,
+        "os": "Ubuntu Linux",
+        "database": "MySQL",
+        "local_mysql_server": true,
+        "mysql_root_access": true,
+        "bandwidth": true,
+        "bandwidth_type": "uncapped",
+        "ipv4": true,
+        "ipv6": true,
+        "ddos_protection": true,
+        "server_monitoring": true,
+        "support_24_7": true,
+        "network_uptime_guarantee_percentage": 100,
+        "control_panel": true,
+        "reboot_control": true,
+        "unlimited_domains": true,
+        "unlimited_subaccounts": true,
+        "php": true,
+        "perl": true,
+        "python": true,
+        "ruby": true,
+        "nodejs": true,
+        "opcache": true,
+        "ruby_version_manager": true,
+        "php_extended_support": true
+      }
+    },
+    {
+      "plan_name": "Enhanced 16 - 480 GB SSD",
+      "type": "dedicated",
+      "prices": [
+        {
+          "tenure": 3,
+          "price": 275,
+          "price_eur": 275,
+          "price_gbp": 275
+        },
+        {
+          "tenure": 12,
+          "price": 229,
+          "price_eur": 229,
+          "price_gbp": 229
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 3,
+          "price": 275,
+          "price_eur": 275,
+          "price_gbp": 275
+        },
+        {
+          "tenure": 12,
+          "price": 229,
+          "price_eur": 229,
+          "price_gbp": 229
+        }
+      ],
+      "features": {
+        "cpu_cores": 12,
+        "cpu_threads": 24,
+        "ram_gb": 16,
+        "storage_gb": 480,
+        "storage_type": "SSD",
+        "raid": "RAID 1",
+        "dedicated_cpu": true,
+        "dedicated_ram": true,
+        "root_access": true,
+        "ssh_access": true,
+        "managed": true,
+        "os": "Ubuntu Linux",
+        "database": "MySQL",
+        "local_mysql_server": true,
+        "mysql_root_access": true,
+        "bandwidth": true,
+        "bandwidth_type": "uncapped",
+        "ipv4": true,
+        "ipv6": true,
+        "ddos_protection": true,
+        "server_monitoring": true,
+        "support_24_7": true,
+        "network_uptime_guarantee_percentage": 100,
+        "control_panel": true,
+        "reboot_control": true,
+        "unlimited_domains": true,
+        "unlimited_subaccounts": true,
+        "php": true,
+        "perl": true,
+        "python": true,
+        "ruby": true,
+        "nodejs": true,
+        "opcache": true,
+        "ruby_version_manager": true,
+        "php_extended_support": true
+      }
+    },
+    {
+      "plan_name": "Enhanced 16 - 960 GB SSD",
+      "type": "dedicated",
+      "prices": [
+        {
+          "tenure": 3,
+          "price": 335,
+          "price_eur": 335,
+          "price_gbp": 335
+        },
+        {
+          "tenure": 12,
+          "price": 279,
+          "price_eur": 279,
+          "price_gbp": 279
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 3,
+          "price": 335,
+          "price_eur": 335,
+          "price_gbp": 335
+        },
+        {
+          "tenure": 12,
+          "price": 279,
+          "price_eur": 279,
+          "price_gbp": 279
+        }
+      ],
+      "features": {
+        "cpu_cores": 12,
+        "cpu_threads": 24,
+        "ram_gb": 16,
+        "storage_gb": 960,
+        "storage_type": "SSD",
+        "raid": "RAID 1",
+        "dedicated_cpu": true,
+        "dedicated_ram": true,
+        "root_access": true,
+        "ssh_access": true,
+        "managed": true,
+        "os": "Ubuntu Linux",
+        "database": "MySQL",
+        "local_mysql_server": true,
+        "mysql_root_access": true,
+        "bandwidth": true,
+        "bandwidth_type": "uncapped",
+        "ipv4": true,
+        "ipv6": true,
+        "ddos_protection": true,
+        "server_monitoring": true,
+        "support_24_7": true,
+        "network_uptime_guarantee_percentage": 100,
+        "control_panel": true,
+        "reboot_control": true,
+        "unlimited_domains": true,
+        "unlimited_subaccounts": true,
+        "php": true,
+        "perl": true,
+        "python": true,
+        "ruby": true,
+        "nodejs": true,
+        "opcache": true,
+        "ruby_version_manager": true,
+        "php_extended_support": true
+      }
+    },
+    {
+      "plan_name": "Enhanced 16 - 1920 GB SSD",
+      "type": "dedicated",
+      "prices": [
+        {
+          "tenure": 3,
+          "price": 449,
+          "price_eur": 449,
+          "price_gbp": 449
+        },
+        {
+          "tenure": 12,
+          "price": 375,
+          "price_eur": 375,
+          "price_gbp": 375
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 3,
+          "price": 449,
+          "price_eur": 449,
+          "price_gbp": 449
+        },
+        {
+          "tenure": 12,
+          "price": 375,
+          "price_eur": 375,
+          "price_gbp": 375
+        }
+      ],
+      "features": {
+        "cpu_cores": 12,
+        "cpu_threads": 24,
+        "ram_gb": 16,
+        "storage_gb": 1920,
+        "storage_type": "SSD",
+        "raid": "RAID 1",
+        "dedicated_cpu": true,
+        "dedicated_ram": true,
+        "root_access": true,
+        "ssh_access": true,
+        "managed": true,
+        "os": "Ubuntu Linux",
+        "database": "MySQL",
+        "local_mysql_server": true,
+        "mysql_root_access": true,
+        "bandwidth": true,
+        "bandwidth_type": "uncapped",
+        "ipv4": true,
+        "ipv6": true,
+        "ddos_protection": true,
+        "server_monitoring": true,
+        "support_24_7": true,
+        "network_uptime_guarantee_percentage": 100,
+        "control_panel": true,
+        "reboot_control": true,
+        "unlimited_domains": true,
+        "unlimited_subaccounts": true,
+        "php": true,
+        "perl": true,
+        "python": true,
+        "ruby": true,
+        "nodejs": true,
+        "opcache": true,
+        "ruby_version_manager": true,
+        "php_extended_support": true
+      }
+    },
+    {
+      "plan_name": "Enhanced 32 - 480 GB SSD",
+      "type": "dedicated",
+      "prices": [
+        {
+          "tenure": 3,
+          "price": 299,
+          "price_eur": 299,
+          "price_gbp": 299
+        },
+        {
+          "tenure": 12,
+          "price": 249,
+          "price_eur": 249,
+          "price_gbp": 249
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 3,
+          "price": 299,
+          "price_eur": 299,
+          "price_gbp": 299
+        },
+        {
+          "tenure": 12,
+          "price": 249,
+          "price_eur": 249,
+          "price_gbp": 249
+        }
+      ],
+      "features": {
+        "cpu_cores": 12,
+        "cpu_threads": 24,
+        "ram_gb": 32,
+        "storage_gb": 480,
+        "storage_type": "SSD",
+        "raid": "RAID 1",
+        "dedicated_cpu": true,
+        "dedicated_ram": true,
+        "root_access": true,
+        "ssh_access": true,
+        "managed": true,
+        "os": "Ubuntu Linux",
+        "database": "MySQL",
+        "local_mysql_server": true,
+        "mysql_root_access": true,
+        "bandwidth": true,
+        "bandwidth_type": "uncapped",
+        "ipv4": true,
+        "ipv6": true,
+        "ddos_protection": true,
+        "server_monitoring": true,
+        "support_24_7": true,
+        "network_uptime_guarantee_percentage": 100,
+        "control_panel": true,
+        "reboot_control": true,
+        "unlimited_domains": true,
+        "unlimited_subaccounts": true,
+        "php": true,
+        "perl": true,
+        "python": true,
+        "ruby": true,
+        "nodejs": true,
+        "opcache": true,
+        "ruby_version_manager": true,
+        "php_extended_support": true
+      }
+    },
+    {
+      "plan_name": "Enhanced 64 - 480 GB SSD",
+      "type": "dedicated",
+      "prices": [
+        {
+          "tenure": 3,
+          "price": 349,
+          "price_eur": 349,
+          "price_gbp": 349
+        },
+        {
+          "tenure": 12,
+          "price": 289,
+          "price_eur": 289,
+          "price_gbp": 289
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 3,
+          "price": 349,
+          "price_eur": 349,
+          "price_gbp": 349
+        },
+        {
+          "tenure": 12,
+          "price": 289,
+          "price_eur": 289,
+          "price_gbp": 289
+        }
+      ],
+      "features": {
+        "cpu_cores": 12,
+        "cpu_threads": 24,
+        "ram_gb": 64,
+        "storage_gb": 480,
+        "storage_type": "SSD",
+        "raid": "RAID 1",
+        "dedicated_cpu": true,
+        "dedicated_ram": true,
+        "root_access": true,
+        "ssh_access": true,
+        "managed": true,
+        "os": "Ubuntu Linux",
+        "database": "MySQL",
+        "local_mysql_server": true,
+        "mysql_root_access": true,
+        "bandwidth": true,
+        "bandwidth_type": "uncapped",
+        "ipv4": true,
+        "ipv6": true,
+        "ddos_protection": true,
+        "server_monitoring": true,
+        "support_24_7": true,
+        "network_uptime_guarantee_percentage": 100,
+        "control_panel": true,
+        "reboot_control": true,
+        "unlimited_domains": true,
+        "unlimited_subaccounts": true,
+        "php": true,
+        "perl": true,
+        "python": true,
+        "ruby": true,
+        "nodejs": true,
+        "opcache": true,
+        "ruby_version_manager": true,
+        "php_extended_support": true
+      }
+    },
+    {
+      "plan_name": "Enhanced 32 - 960 GB SSD",
+      "type": "dedicated",
+      "prices": [
+        {
+          "tenure": 3,
+          "price": 369,
+          "price_eur": 369,
+          "price_gbp": 369
+        },
+        {
+          "tenure": 12,
+          "price": 309,
+          "price_eur": 309,
+          "price_gbp": 309
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 3,
+          "price": 369,
+          "price_eur": 369,
+          "price_gbp": 369
+        },
+        {
+          "tenure": 12,
+          "price": 309,
+          "price_eur": 309,
+          "price_gbp": 309
+        }
+      ],
+      "features": {
+        "cpu_cores": 12,
+        "cpu_threads": 24,
+        "ram_gb": 32,
+        "storage_gb": 960,
+        "storage_type": "SSD",
+        "raid": "RAID 1",
+        "dedicated_cpu": true,
+        "dedicated_ram": true,
+        "root_access": true,
+        "ssh_access": true,
+        "managed": true,
+        "os": "Ubuntu Linux",
+        "database": "MySQL",
+        "local_mysql_server": true,
+        "mysql_root_access": true,
+        "bandwidth": true,
+        "bandwidth_type": "uncapped",
+        "ipv4": true,
+        "ipv6": true,
+        "ddos_protection": true,
+        "server_monitoring": true,
+        "support_24_7": true,
+        "network_uptime_guarantee_percentage": 100,
+        "control_panel": true,
+        "reboot_control": true,
+        "unlimited_domains": true,
+        "unlimited_subaccounts": true,
+        "php": true,
+        "perl": true,
+        "python": true,
+        "ruby": true,
+        "nodejs": true,
+        "opcache": true,
+        "ruby_version_manager": true,
+        "php_extended_support": true
+      }
+    },
+    {
+      "plan_name": "Enhanced 64 - 960 GB SSD",
+      "type": "dedicated",
+      "prices": [
+        {
+          "tenure": 3,
+          "price": 419,
+          "price_eur": 419,
+          "price_gbp": 419
+        },
+        {
+          "tenure": 12,
+          "price": 349,
+          "price_eur": 349,
+          "price_gbp": 349
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 3,
+          "price": 419,
+          "price_eur": 419,
+          "price_gbp": 419
+        },
+        {
+          "tenure": 12,
+          "price": 349,
+          "price_eur": 349,
+          "price_gbp": 349
+        }
+      ],
+      "features": {
+        "cpu_cores": 12,
+        "cpu_threads": 24,
+        "ram_gb": 64,
+        "storage_gb": 960,
+        "storage_type": "SSD",
+        "raid": "RAID 1",
+        "dedicated_cpu": true,
+        "dedicated_ram": true,
+        "root_access": true,
+        "ssh_access": true,
+        "managed": true,
+        "os": "Ubuntu Linux",
+        "database": "MySQL",
+        "local_mysql_server": true,
+        "mysql_root_access": true,
+        "bandwidth": true,
+        "bandwidth_type": "uncapped",
+        "ipv4": true,
+        "ipv6": true,
+        "ddos_protection": true,
+        "server_monitoring": true,
+        "support_24_7": true,
+        "network_uptime_guarantee_percentage": 100,
+        "control_panel": true,
+        "reboot_control": true,
+        "unlimited_domains": true,
+        "unlimited_subaccounts": true,
+        "php": true,
+        "perl": true,
+        "python": true,
+        "ruby": true,
+        "nodejs": true,
+        "opcache": true,
+        "ruby_version_manager": true,
+        "php_extended_support": true
+      }
+    },
+    {
+      "plan_name": "Enhanced 32 - 1920 GB SSD",
+      "type": "dedicated",
+      "prices": [
+        {
+          "tenure": 3,
+          "price": 499,
+          "price_eur": 499,
+          "price_gbp": 499
+        },
+        {
+          "tenure": 12,
+          "price": 415,
+          "price_eur": 415,
+          "price_gbp": 415
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 3,
+          "price": 499,
+          "price_eur": 499,
+          "price_gbp": 499
+        },
+        {
+          "tenure": 12,
+          "price": null,
+          "price_eur": null,
+          "price_gbp": null
+        }
+      ],
+      "features": {
+        "cpu_cores": 12,
+        "cpu_threads": 24,
+        "ram_gb": 32,
+        "storage_gb": 1920,
+        "storage_type": "SSD",
+        "raid": "RAID 1",
+        "dedicated_cpu": true,
+        "dedicated_ram": true,
+        "root_access": true,
+        "ssh_access": true,
+        "managed": true,
+        "os": "Ubuntu Linux",
+        "database": "MySQL",
+        "local_mysql_server": true,
+        "mysql_root_access": true,
+        "bandwidth": true,
+        "bandwidth_type": "uncapped",
+        "ipv4": true,
+        "ipv6": true,
+        "ddos_protection": true,
+        "server_monitoring": true,
+        "support_24_7": true,
+        "network_uptime_guarantee_percentage": 100,
+        "control_panel": true,
+        "reboot_control": true,
+        "unlimited_domains": true,
+        "unlimited_subaccounts": true,
+        "php": true,
+        "perl": true,
+        "python": true,
+        "ruby": true,
+        "nodejs": true,
+        "opcache": true,
+        "ruby_version_manager": true,
+        "php_extended_support": true
+      }
+    },
+    {
+      "plan_name": "Enhanced 64 - 1920 GB SSD",
+      "type": "dedicated",
+      "prices": [
+        {
+          "tenure": 3,
+          "price": 549,
+          "price_eur": 549,
+          "price_gbp": 549
+        },
+        {
+          "tenure": 12,
+          "price": 455,
+          "price_eur": 455,
+          "price_gbp": 455
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 3,
+          "price": 549,
+          "price_eur": 549,
+          "price_gbp": 549
+        },
+        {
+          "tenure": 12,
+          "price": 455,
+          "price_eur": 455,
+          "price_gbp": 455
+        }
+      ],
+      "features": {
+        "cpu_cores": 12,
+        "cpu_threads": 24,
+        "ram_gb": 64,
+        "storage_gb": 1920,
+        "storage_type": "SSD",
+        "raid": "RAID 1",
+        "dedicated_cpu": true,
+        "dedicated_ram": true,
+        "root_access": true,
+        "ssh_access": true,
+        "managed": true,
+        "os": "Ubuntu Linux",
+        "database": "MySQL",
+        "local_mysql_server": true,
+        "mysql_root_access": true,
+        "bandwidth": true,
+        "bandwidth_type": "uncapped",
+        "ipv4": true,
+        "ipv6": true,
+        "ddos_protection": true,
+        "server_monitoring": true,
+        "support_24_7": true,
+        "network_uptime_guarantee_percentage": 100,
+        "control_panel": true,
+        "reboot_control": true,
+        "unlimited_domains": true,
+        "unlimited_subaccounts": true,
+        "php": true,
+        "perl": true,
+        "python": true,
+        "ruby": true,
+        "nodejs": true,
+        "opcache": true,
+        "ruby_version_manager": true,
+        "php_extended_support": true
+      }
+    },
+    {
+      "plan_name": "Enhanced 128 - 1920 GB SSD",
+      "type": "dedicated",
+      "prices": [
+        {
+          "tenure": 3,
+          "price": 749,
+          "price_eur": 749,
+          "price_gbp": 749
+        },
+        {
+          "tenure": 12,
+          "price": 625,
+          "price_eur": 625,
+          "price_gbp": 625
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 3,
+          "price": 749,
+          "price_eur": 749,
+          "price_gbp": 749
+        },
+        {
+          "tenure": 12,
+          "price": 625,
+          "price_eur": 625,
+          "price_gbp": 625
+        }
+      ],
+      "features": {
+        "cpu_cores": 12,
+        "cpu_threads": 24,
+        "ram_gb": 128,
+        "storage_gb": 1920,
+        "storage_type": "SSD",
+        "raid": "RAID 1",
+        "dedicated_cpu": true,
+        "dedicated_ram": true,
+        "root_access": true,
+        "ssh_access": true,
+        "managed": true,
+        "os": "Ubuntu Linux",
+        "database": "MySQL",
+        "local_mysql_server": true,
+        "mysql_root_access": true,
+        "bandwidth": true,
+        "bandwidth_type": "uncapped",
+        "ipv4": true,
+        "ipv6": true,
+        "ddos_protection": true,
+        "server_monitoring": true,
+        "support_24_7": true,
+        "network_uptime_guarantee_percentage": 100,
+        "control_panel": true,
+        "reboot_control": true,
+        "unlimited_domains": true,
+        "unlimited_subaccounts": true,
+        "php": true,
+        "perl": true,
+        "python": true,
+        "ruby": true,
+        "nodejs": true,
+        "opcache": true,
+        "ruby_version_manager": true,
+        "php_extended_support": true
+      }
+    }
+
+    
+        
+    ]
+
+},
+{
+    "provider_name": "TMDHosting",
+    "plans": [
+          {
+      "plan_name": "Starter",
+      "type": "dedicated",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 199.99,
+          "price_inr": 19985.68,
+          "price_eur": 188.73,
+          "price_gbp": 157.82
+        },
+        {
+          "tenure": 12,
+          "price": 179.99,
+          "price_inr": 17987.11 ,
+          "price_eur": 169.95,
+          "price_gbp": 142.04
+        },
+        {
+          "tenure": 24,
+          "price": 169.99,
+          "price_inr": 16987.82 ,
+          "price_eur": 160.73,
+          "price_gbp": 134.14
+        },
+        {
+          "tenure": 36,
+          "price": 159.99,
+          "price_inr": 15988.54,
+          "price_eur": 150.98,
+          "price_gbp": 126.25
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 199.99,
+          "price_inr": 19985.68,
+          "price_eur": 188.73,
+          "price_gbp": 157.82
+        },
+        {
+          "tenure": 12,
+          "price": 199.99,
+          "price_inr": 19985.68,
+          "price_eur": 188.73,
+          "price_gbp": 157.82
+        },
+        {
+          "tenure": 24,
+          "price": 199.99,
+          "price_inr": 19985.68,
+          "price_eur": 188.73,
+          "price_gbp": 157.82
+        },
+        {
+          "tenure": 36,
+          "price": 199.99,
+          "price_inr": 19985.68,
+          "price_eur": 188.73,
+          "price_gbp": 157.82
+        }
+      ],
+      "features": {
+        "cpu_cores": 8,
+        "ram_gb": 8,
+        "ram_type": "DDR4",
+        "storage_gb": 250,
+        "storage_type": "SSD",
+        "raid": "RAID 10",
+        "bandwidth_gb": true,
+        "dedicated_ip": true,
+        "managed": true,
+        "control_panel": "cPanel/WHM",
+        "control_panel_license": "cPanel Admin",
+        "operating_system": "Linux",
+        "free_domain": true,
+        "free_domain_transfer": true,
+        "free_website_transfer": true,
+        "email_accounts": true,
+        "subdomains": true,
+        "parked_domains": true,
+        "mariadb_databases": true,
+        "ssl_certificates": true,
+        "uptime_guarantee_percent": 99.9,
+        "premium_caching": true,
+        "cloudflare_cdn": true,
+        "softaculous": true,
+        "contract_required": false,
+        "hardware_redundancy": true,
+        "power_redundancy": true,
+        "server_monitoring": true,
+        "ddos_protection": true,
+        "web_application_firewall": true,
+        "php": true,
+        "php_versions": ["5", "7", "8"],
+        "ssh": true,
+        "sftp": true,
+        "mariadb_version": "10.6",
+        "phpmyadmin": true,
+        "ftp_accounts": true,
+        "http2": true,
+        "network_speed_gbps": 10,
+        "support": {
+          "ticket": true,
+          "chat": true,
+          "slack": true,
+          "availability": "24/7/365",
+          "response_time_minutes": 15
+        },
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "The Original",
+      "type": "dedicated",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 249.99,
+          "price_inr": 24982.34,
+          "price_eur": 235.91,
+          "price_gbp": 197.27
+        },
+        {
+          "tenure": 12,
+          "price": 224.99,
+          "price_inr": 22484.11 ,
+          "price_eur": 212.32,
+          "price_gbp": 177.54
+        },
+        {
+          "tenure": 24,
+          "price": 212.49,
+          "price_inr": 21234.99 ,
+          "price_eur": 200.53,
+          "price_gbp": 167.68
+        },
+        {
+          "tenure": 36,
+          "price": 199.99,
+          "price_inr": 19985.88,
+          "price_eur": 188.39,
+          "price_gbp": 157.82
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 249.99,
+          "price_inr": 24982.34,
+          "price_eur": 235.91,
+          "price_gbp": 197.27
+        },
+        {
+          "tenure": 12,
+          "price": 249.99,
+          "price_inr": 24982.34,
+          "price_eur": 235.91,
+          "price_gbp": 197.27
+        },
+        {
+          "tenure": 24,
+          "price": 249.99,
+          "price_inr": 24982.34,
+          "price_eur": 235.91,
+          "price_gbp": 197.27
+        },
+        {
+          "tenure": 36,
+          "price": 249.99,
+          "price_inr": 24982.34,
+          "price_eur": 235.91,
+          "price_gbp": 197.27
+        }
+      ],
+      "features": {
+        "cpu_cores": 8,
+        "ram_gb": 16,
+        "ram_type": "DDR4",
+        "storage_gb": 350,
+        "storage_type": "SSD",
+        "raid": "RAID 10",
+        "bandwidth_gb": true,
+        "dedicated_ip": true,
+        "managed": true,
+        "control_panel": "cPanel/WHM",
+        "control_panel_license": "cPanel Admin",
+        "operating_system": "Linux",
+        "free_domain": true,
+        "free_domain_transfer": true,
+        "free_website_transfer": true,
+        "email_accounts": true,
+        "subdomains": true,
+        "parked_domains": true,
+        "mariadb_databases": true,
+        "ssl_certificates": true,
+        "uptime_guarantee_percent": 99.9,
+        "premium_caching": true,
+        "cloudflare_cdn": true,
+        "softaculous": true,
+        "contract_required": false,
+        "hardware_redundancy": true,
+        "power_redundancy": true,
+        "server_monitoring": true,
+        "ddos_protection": true,
+        "web_application_firewall": true,
+        "php": true,
+        "php_versions": ["5", "7", "8"],
+        "ssh": true,
+        "sftp": true,
+        "mariadb_version": "10.6",
+        "phpmyadmin": true,
+        "ftp_accounts": true,
+        "http2": true,
+        "network_speed_gbps": 10,
+        "support": {
+          "ticket": true,
+          "chat": true,
+          "slack": true,
+          "availability": "24/7/365",
+          "response_time_minutes": 15
+        },
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Smart",
+      "type": "dedicated",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 312.49,
+          "price_inr": 26842.89,
+          "price_eur": 288.12,
+          "price_gbp": 249.37
+        },
+        {
+          "tenure": 12,
+          "price": 281.24,
+          "price_inr": 24158.52,
+          "price_eur": 259.3,
+          "price_gbp": 224.43
+        },
+        {
+          "tenure": 24,
+          "price": 265.62,
+          "price_inr": 22816.76,
+          "price_eur": 244.9,
+          "price_gbp": 211.96
+        },
+        {
+          "tenure": 36,
+          "price": 249.99,
+          "price_inr": 21474.14,
+          "price_eur": 230.49,
+          "price_gbp": 199.49
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 312.49,
+          "price_inr": 26842.89,
+          "price_eur": 288.12,
+          "price_gbp": 249.37
+        },
+        {
+          "tenure": 12,
+          "price": 312.49,
+          "price_inr": 26842.89,
+          "price_eur": 288.12,
+          "price_gbp": 249.37
+        },
+        {
+          "tenure": 24,
+          "price": 312.49,
+          "price_inr": 26842.89,
+          "price_eur": 288.12,
+          "price_gbp": 249.37
+        },
+        {
+          "tenure": 36,
+          "price": 312.49,
+          "price_inr": 26842.89,
+          "price_eur": 288.12,
+          "price_gbp": 249.37
+        }
+      ],
+      "features": {
+        "cpu_cores": 16,
+        "ram_gb": 24,
+        "ram_type": "DDR4",
+        "storage_gb": 350,
+        "storage_type": "SSD",
+        "raid": "RAID 10",
+        "bandwidth_gb": true,
+        "dedicated_ip": true,
+        "managed": true,
+        "control_panel": "cPanel/WHM",
+        "control_panel_license": "cPanel Admin",
+        "operating_system": "Linux",
+        "free_domain": true,
+        "free_domain_transfer": true,
+        "free_website_transfer": true,
+        "email_accounts": true,
+        "subdomains": true,
+        "parked_domains": true,
+        "mariadb_databases": true,
+        "ssl_certificates": true,
+        "uptime_guarantee_percent": 99.9,
+        "premium_caching": true,
+        "cloudflare_cdn": true,
+        "softaculous": true,
+        "contract_required": false,
+        "hardware_redundancy": true,
+        "power_redundancy": true,
+        "server_monitoring": true,
+        "ddos_protection": true,
+        "web_application_firewall": true,
+        "php": true,
+        "php_versions": ["5", "7", "8"],
+        "ssh": true,
+        "sftp": true,
+        "mariadb_version": "10.6",
+        "phpmyadmin": true,
+        "ftp_accounts": true,
+        "http2": true,
+        "network_speed_gbps": 10,
+        "support": {
+          "ticket": true,
+          "chat": true,
+          "slack": true,
+          "availability": "24/7/365",
+          "response_time_minutes": 15
+        },
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Super Powerful",
+      "type": "dedicated",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 374.99,
+          "price_inr": 37474.02,
+          "price_eur": 353.87,
+          "price_gbp": 295.91
+        },
+        {
+          "tenure": 12,
+          "price": 337.49,
+          "price_inr": 33726.62 ,
+          "price_eur": 318.49,
+          "price_gbp": 266.32
+        },
+        {
+          "tenure": 24,
+          "price": 318.74,
+          "price_inr": 31852.91 ,
+          "price_eur": 300.79 ,
+          "price_gbp": 251.53
+        },
+        {
+          "tenure": 36,
+          "price": 299.99,
+          "price_inr": 29979.21 ,
+          "price_eur": 283.10,
+          "price_gbp": 236.73
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 374.99,
+          "price_inr": 37474.02,
+          "price_eur": 353.87,
+          "price_gbp": 295.91
+        },
+        {
+          "tenure": 12,
+          "price": 374.99,
+          "price_inr": 37474.02,
+          "price_eur": 353.87,
+          "price_gbp": 295.91
+        },
+        {
+          "tenure": 24,
+          "price": 374.99,
+          "price_inr": 37474.02,
+          "price_eur": 353.87,
+          "price_gbp": 295.91
+        },
+        {
+          "tenure": 36,
+          "price": 374.99,
+          "price_inr": 37474.02,
+          "price_eur": 353.87,
+          "price_gbp": 295.91
+        }
+      ],
+      "features": {
+        "cpu_cores": 16,
+        "ram_gb": 32,
+        "ram_type": "DDR4",
+        "storage_gb": 500,
+        "storage_type": "SSD",
+        "raid": "RAID 10",
+        "bandwidth_gb": true,
+        "dedicated_ip": true,
+        "managed": true,
+        "control_panel": "cPanel/WHM",
+        "control_panel_license": "cPanel Admin",
+        "operating_system": "Linux",
+        "free_domain": true,
+        "free_domain_transfer": true,
+        "free_website_transfer": true,
+        "email_accounts": true,
+        "subdomains": true,
+        "parked_domains": true,
+        "mariadb_databases": true,
+        "ssl_certificates": true,
+        "uptime_guarantee_percent": 99.9,
+        "premium_caching": true,
+        "cloudflare_cdn": true,
+        "softaculous": true,
+        "contract_required": false,
+        "hardware_redundancy": true,
+        "power_redundancy": true,
+        "server_monitoring": true,
+        "ddos_protection": true,
+        "web_application_firewall": true,
+        "php": true,
+        "php_versions": ["5", "7", "8"],
+        "ssh": true,
+        "sftp": true,
+        "mariadb_version": "10.6",
+        "phpmyadmin": true,
+        "ftp_accounts": true,
+        "http2": true,
+        "network_speed_gbps": 10,
+        "support": {
+          "ticket": true,
+          "chat": true,
+          "slack": true,
+          "availability": "24/7/365",
+          "response_time_minutes": 15
+        },
+        "money_back_guarantee_days": 30
+      }
+    }
+    
+        
+    ]
+
+}
+
+]
+
+
+
+
+          
+
+
+
