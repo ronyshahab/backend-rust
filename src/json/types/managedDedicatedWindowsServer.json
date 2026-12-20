@@ -1,0 +1,174 @@
+[
+    {
+  "provider": "Liquid Web",
+  "plans": [
+    {
+      "plan_name": "Intel Xeon E-2134",
+      "type": "dedicated_server",
+      "prices": [
+        {"tenure": 1, "price": 215.25},
+        {"tenure": 12, "price": 193.73},
+        {"tenure": 24, "price": 182.96}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 215.25},
+        {"tenure": 12, "price": 215.25},
+        {"tenure": 24, "price": 215.25}
+      ],
+      "features": {
+        "managed": true,
+        "linux": true,
+        "cpu_model": "Intel Xeon E-2134",
+        "cpu_cores": 4,
+        "cpu_base_frequency_ghz": 3.5,
+        "ram": 12,
+        "storage": 383,
+        "storage_type": "SSD",
+        "raid_1": true,
+        "bandwidth": 10000,
+        "network_speed_gbps": 10,
+        "single_tenant": true,
+        "hypervisor_based": true,
+        "dedicated_cpu": true,
+        "dedicated_ram": true,
+        "websites": true,
+        "interworx": true,
+        "cpanel_available": true,
+        "plesk_available": true,
+        "root_access": true,
+        "dedicated_ip": true,
+        "ddos_protection": true,
+        "server_hardening": true,
+        "remote_management": true,
+        "server_monitoring": true,
+        "support_24_7": true
+      }
+    },
+    {
+      "plan_name": "Intel Xeon E-2246G",
+      "type": "dedicated_server",
+      "prices": [
+        {"tenure": 1, "price": 284.0},
+        {"tenure": 12, "price": 255.60},
+        {"tenure": 24, "price": 241.40}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 284.0},
+        {"tenure": 12, "price": 284.0},
+        {"tenure": 24, "price": 284.0}
+      ],
+      "features": {
+        "managed": true,
+        "linux": true,
+        "cpu_model": "Intel Xeon E-2246G",
+        "cpu_cores": 6,
+        "cpu_base_frequency_ghz": 3.6,
+        "ram": 32,
+        "storage": 792,
+        "storage_type": "SSD",
+        "bandwidth": 10000,
+        "network_speed_gbps": 10,
+        "single_tenant": true,
+        "hypervisor_based": true,
+        "dedicated_cpu": true,
+        "dedicated_ram": true,
+        "websites": true,
+        "interworx": true,
+        "cpanel_available": true,
+        "plesk_available": true,
+        "root_access": true,
+        "dedicated_ip": true,
+        "ddos_protection": true,
+        "server_hardening": true,
+        "remote_management": true,
+        "server_monitoring": true,
+        "support_24_7": true
+      }
+    },
+    {
+      "plan_name": "Intel Xeon 6226R Single",
+      "type": "dedicated_server",
+      "prices": [
+        {"tenure": 1, "price": 592.5},
+        {"tenure": 12, "price": 533.25},
+        {"tenure": 24, "price": 503.63}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 592.5},
+        {"tenure": 12, "price": 592.5},
+        {"tenure": 24, "price": 592.5}
+      ],
+      "features": {
+        "managed": true,
+        "linux": true,
+        "cpu_model": "Intel Xeon 6226R",
+        "cpu_count": 1,
+        "cpu_cores": 16,
+        "cpu_base_frequency_ghz": 2.9,
+        "ram": 64,
+        "storage": 1700,
+        "storage_type": "SSD",
+        "bandwidth": 10000,
+        "network_speed_gbps": 10,
+        "single_tenant": true,
+        "hypervisor_based": true,
+        "dedicated_cpu": true,
+        "dedicated_ram": true,
+        "websites": true,
+        "interworx": true,
+        "cpanel_available": true,
+        "plesk_available": true,
+        "root_access": true,
+        "dedicated_ip": true,
+        "ddos_protection": true,
+        "server_hardening": true,
+        "remote_management": true,
+        "server_monitoring": true,
+        "support_24_7": true
+      }
+    },
+    {
+      "plan_name": "Intel Xeon 6226R Dual",
+      "type": "dedicated_server",
+      "prices": [
+        {"tenure": 1, "price": 785.25},
+        {"tenure": 12, "price": 706.73},
+        {"tenure": 24, "price": 667.46}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 785.25},
+        {"tenure": 12, "price": 785.25},
+        {"tenure": 24, "price": 785.25}
+      ],
+      "features": {
+        "managed": true,
+        "linux": true,
+        "cpu_model": "Intel Xeon 6226R",
+        "cpu_count": 2,
+        "cpu_cores": 32,
+        "cpu_base_frequency_ghz": 2.9,
+        "ram": 128,
+        "storage": 3200,
+        "storage_type": "SSD",
+        "bandwidth": 10000,
+        "network_speed_gbps": 10,
+        "single_tenant": true,
+        "hypervisor_based": true,
+        "dedicated_cpu": true,
+        "dedicated_ram": true,
+        "websites": true,
+        "interworx": true,
+        "cpanel_available": true,
+        "plesk_available": true,
+        "root_access": true,
+        "dedicated_ip": true,
+        "ddos_protection": true,
+        "server_hardening": true,
+        "remote_management": true,
+        "server_monitoring": true,
+        "support_24_7": true
+      }
+    }
+  ]
+}
+]

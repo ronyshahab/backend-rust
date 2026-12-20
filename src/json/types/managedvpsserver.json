@@ -1,0 +1,5749 @@
+  [
+    {
+      "provider_name": "MochaHost",
+      "plans": [
+        {
+          "plan_name": "Managed cPanel 4gb",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 69,
+              "price_inr": 6893.43,
+              "price_eur": 59,
+              "price_gbp": 51
+            },
+            {
+              "tenure": 12,
+              "price": 57.5,
+              "price_inr": 5744.53,
+              "price_eur": 49.17,
+              "price_gbp": 42.5
+            }
+          ],
+          "type": "linuxvpsserver",
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 69,
+              "price_inr": 6893.43,
+              "price_eur": 59,
+              "price_gbp": 51
+            },
+            {
+              "tenure": 12,
+              "price": 57.5,
+              "price_inr": 5744.53,
+              "price_eur": 49.17,
+              "price_gbp": 42.5
+            }
+          ],
+          "features": {
+            "storage": 100,
+            "cpu_core": 2,
+            "ram": 4,
+            "cpanel": true,
+            "ssl": true,
+            "security": true,
+            "backups": true,
+            "bandwidth": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 8gb",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 109,
+              "price_inr": 10899.63,
+              "price_eur": 95,
+              "price_gbp": 79
+            },
+            {
+              "tenure": 12,
+              "price": 90.83,
+              "price_inr": 9074.69,
+              "price_eur": 79.17,
+              "price_gbp": 65.83
+            }
+          ],
+          "type": "linuxvpsserver",
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 109,
+              "price_inr": 10899.63,
+              "price_eur": 95,
+              "price_gbp": 79
+            },
+            {
+              "tenure": 12,
+              "price": 90.83,
+              "price_inr": 9074.69,
+              "price_eur": 79.17,
+              "price_gbp": 65.83
+            }
+          ],
+          "features": {
+            "storage": 150,
+            "cpu_core": 4,
+            "ram": 8,
+            "cpanel": true,
+            "ssl": true,
+            "security": true,
+            "backups": true,
+            "bandwidth": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 16gb",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 169,
+              "price_inr": 16883.92,
+              "price_eur": 149,
+              "price_gbp": 129
+            },
+            {
+              "tenure": 12,
+              "price": 140.83,
+              "price_inr": 14069.93,
+              "price_eur": 124.17,
+              "price_gbp": 107.5
+            }
+          ],
+          "type": "linuxvpsserver",
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 169,
+              "price_inr": 16883.92,
+              "price_eur": 149,
+              "price_gbp": 129
+            },
+            {
+              "tenure": 12,
+              "price": 140.83,
+              "price_inr": 14069.93,
+              "price_eur": 124.17,
+              "price_gbp": 107.5
+            }
+          ],
+          "features": {
+            "storage": 300,
+            "cpu_core": 8,
+            "ram": 16,
+            "cpanel": true,
+            "ssl": true,
+            "security": true,
+            "backups": true,
+            "bandwidth": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 32gb",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 279,
+              "price_inr": 27873.45,
+              "price_eur": 239,
+              "price_gbp": 209
+            },
+            {
+              "tenure": 12,
+              "price": 232.5,
+              "price_inr": 23227.88,
+              "price_eur": 199.17,
+              "price_gbp": 174.17
+            }
+          ],
+          "type": "linuxvpsserver",
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 279,
+              "price_inr": 27873.45,
+              "price_eur": 239,
+              "price_gbp": 209
+            },
+            {
+              "tenure": 12,
+              "price": 232.5,
+              "price_inr": 23227.88,
+              "price_eur": 199.17,
+              "price_gbp": 174.17
+            }
+          ],
+          "features": {
+            "storage": 400,
+            "cpu_core": 16,
+            "ram": 32,
+            "cpanel": true,
+            "ssl": true,
+            "security": true,
+            "backups": true,
+            "bandwidth": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 64gb",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 499,
+              "price_inr": 49852.52,
+              "price_eur": 449,
+              "price_gbp": 389
+            },
+            {
+              "tenure": 12,
+              "price": 415.83,
+              "price_inr": 41543.77,
+              "price_eur": 374.17,
+              "price_gbp": 324.17
+            }
+          ],
+          "type": "linuxvpsserver",
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 499,
+              "price_inr": 49852.52,
+              "price_eur": 449,
+              "price_gbp": 389
+            },
+            {
+              "tenure": 12,
+              "price": 415.83,
+              "price_inr": 41543.77,
+              "price_eur": 374.17,
+              "price_gbp": 324.17
+            }
+          ],
+          "features": {
+            "storage": 800,
+            "cpu_core": 24,
+            "ram": 64,
+            "cpanel": true,
+            "ssl": true,
+            "security": true,
+            "backups": true,
+            "bandwidth": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 128gb",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 1099,
+              "price_inr": 109795.43,
+              "price_eur": 949,
+              "price_gbp": 819
+            },
+            {
+              "tenure": 12,
+              "price": 915.83,
+              "price_inr": 91496.19,
+              "price_eur": 790.83,
+              "price_gbp": 682.5
+            }
+          ],
+          "type": "linuxvpsserver",
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 1099,
+              "price_inr": 109795.43,
+              "price_eur": 949,
+              "price_gbp": 819
+            },
+            {
+              "tenure": 12,
+              "price": 915.83,
+              "price_inr": 91496.19,
+              "price_eur": 790.83,
+              "price_gbp": 682.5
+            }
+          ],
+          "features": {
+            "storage": 1228,
+            "cpu_core": 32,
+            "ram": 128,
+            "cpanel": true,
+            "ssl": true,
+            "security": true,
+            "backups": true,
+            "bandwidth": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 160gb",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 1399,
+              "price_inr": 139766.89,
+              "price_eur": 1199,
+              "price_gbp": 1039
+            },
+            {
+              "tenure": 12,
+              "price": 1165.83,
+              "price_inr": 116472.41,
+              "price_eur": 999.17,
+              "price_gbp": 865.83
+            }
+          ],
+          "type": "linuxvpsserver",
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 1399,
+              "price_inr": 139766.89,
+              "price_eur": 1199,
+              "price_gbp": 1039
+            },
+            {
+              "tenure": 12,
+              "price": 1165.83,
+              "price_inr": 116472.41,
+              "price_eur": 999.17,
+              "price_gbp": 865.83
+            }
+          ],
+          "features": {
+            "storage": 1433,
+            "cpu_core": 48,
+            "ram": 160,
+            "cpanel": true,
+            "ssl": true,
+            "security": true,
+            "backups": true,
+            "bandwidth": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 256gb",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 2199,
+              "price_inr": 219690.77,
+              "price_eur": 1899,
+              "price_gbp": 1599
+            },
+            {
+              "tenure": 12,
+              "price": 1832.5,
+              "price_inr": 183075.64,
+              "price_eur": 1582.5,
+              "price_gbp": 1332.5
+            }
+          ],
+          "type": "linuxvpsserver",
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 2199,
+              "price_inr": 219690.77,
+              "price_eur": 1899,
+              "price_gbp": 1599
+            },
+            {
+              "tenure": 12,
+              "price": 1832.5,
+              "price_inr": 183075.64,
+              "price_eur": 1582.5,
+              "price_gbp": 1332.5
+            }
+          ],
+          "features": {
+            "storage": 2048,
+            "cpu_core": 64,
+            "ram": 256,
+            "cpanel": true,
+            "ssl": true,
+            "security": true,
+            "backups": true,
+            "bandwidth": true
+          }
+        }
+      ]
+    },
+    {
+      "provider_name": "FastComet",
+      "plans": [
+        {
+          "plan_name": "Managed cPanel 4GB",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 69.0
+            },
+            {
+              "tenure": 12,
+              "price": 57.5
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 69.0
+            },
+            {
+              "tenure": 12,
+              "price": 57.5
+            }
+          ],
+          "type": "vps",
+          "features": {
+            "cpu_core": 2,
+            "ram": 4,
+            "storage": 100,
+            "bandwidth": 1000,
+            "dedicated_ip": 1,
+            "cpanel": "cPanel/WHM",
+            "webserver": "Apache",
+            "ssl_certificates": true,
+            "backup": true,
+            "weekly_backups": true,
+            "security_monitoring": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 8GB",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 109.0
+            },
+            {
+              "tenure": 12,
+              "price": 90.83
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 109.0
+            },
+            {
+              "tenure": 12,
+              "price": 90.83
+            }
+          ],
+          "type": "vps",
+          "features": {
+            "cpu_core": 4,
+            "ram": 8,
+            "storage": 150,
+            "bandwidth": 2000,
+            "dedicated_ip": 1,
+            "cpanel": "cPanel/WHM",
+            "webserver": "Apache",
+            "ssl_certificates": true,
+            "backup": true,
+            "weekly_backups": true,
+            "security_monitoring": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 16GB",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 169.0
+            },
+            {
+              "tenure": 12,
+              "price": 140.83
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 169.0
+            },
+            {
+              "tenure": 12,
+              "price": 140.83
+            }
+          ],
+          "type": "vps",
+          "features": {
+            "cpu_core": 8,
+            "ram": 16,
+            "storage": 300,
+            "bandwidth": 3000,
+            "dedicated_ip": 1,
+            "cpanel": "cPanel/WHM",
+            "webserver": "LiteSpeed",
+            "ssl_certificates": true,
+            "backup": true,
+            "weekly_backups": true,
+            "security_monitoring": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 32GB",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 279.0
+            },
+            {
+              "tenure": 12,
+              "price": 232.5
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 279.0
+            },
+            {
+              "tenure": 12,
+              "price": 232.5
+            }
+          ],
+          "type": "vps",
+          "features": {
+            "cpu_core": 16,
+            "ram": 32,
+            "storage": 400,
+            "bandwidth": 4000,
+            "dedicated_ip": 1,
+            "cpanel": "cPanel/WHM",
+            "webserver": "LiteSpeed",
+            "ssl_certificates": true,
+            "backup": true,
+            "weekly_backups": true,
+            "security_monitoring": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 64GB",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 499.0
+            },
+            {
+              "tenure": 12,
+              "price": 415.83
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 499.0
+            },
+            {
+              "tenure": 12,
+              "price": 415.83
+            }
+          ],
+          "type": "vps",
+          "features": {
+            "cpu_core": 24,
+            "ram": 64,
+            "storage": 800,
+            "storage_type": "NVMe SSD",
+            "bandwidth": true,
+            "dedicated_ip": 1,
+            "cpanel": "cPanel/WHM",
+            "ssl_certificates": true,
+            "backup": true,
+            "weekly_backups": true,
+            "security_monitoring": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 128GB",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 1099.0
+            },
+            {
+              "tenure": 12,
+              "price": 915.83
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 1099.0
+            },
+            {
+              "tenure": 12,
+              "price": 915.83
+            }
+          ],
+          "type": "vps",
+          "features": {
+            "cpu_core": 32,
+            "ram": 128,
+            "storage": 1200,
+            "storage_type": "NVMe SSD",
+            "bandwidth": true,
+            "dedicated_ip": 1,
+            "cpanel": "cPanel/WHM",
+            "ssl_certificates": true,
+            "backup": true,
+            "weekly_backups": true,
+            "security_monitoring": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 160GB",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 1399.0
+            },
+            {
+              "tenure": 12,
+              "price": 1165.83
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 1399.0
+            },
+            {
+              "tenure": 12,
+              "price": 1165.83
+            }
+          ],
+          "type": "vps",
+          "features": {
+            "cpu_core": 48,
+            "ram": 160,
+            "storage": 1400,
+            "storage_type": "NVMe SSD",
+            "bandwidth": true,
+            "dedicated_ip": 1,
+            "cpanel": "cPanel/WHM",
+            "ssl_certificates": true,
+            "backup": true,
+            "weekly_backups": true,
+            "security_monitoring": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 256GB",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 2199.0
+            },
+            {
+              "tenure": 12,
+              "price": 1832.5
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 2199.0
+            },
+            {
+              "tenure": 12,
+              "price": 1832.5
+            }
+          ],
+          "type": "vps",
+          "features": {
+            "cpu_core": 64,
+            "ram": 256,
+            "storage": 2000,
+            "storage_type": "NVMe SSD",
+            "bandwidth": true,
+            "dedicated_ip": 1,
+            "cpanel": "cPanel/WHM",
+            "ssl_certificates": true,
+            "backup": true,
+            "weekly_backups": true,
+            "security_monitoring": true
+          }
+        }
+      ]
+    },
+    {
+      "provider_name": "HostPapa",
+      "plans": [
+        {
+          "plan_name": "Managed VPS Progress",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 51.95,
+              "price_inr": 3829.95,
+              "price_gbp": 41.95,
+              "price_eur": 42.95
+            },
+            {
+              "tenure": 12,
+              "price": 36.95,
+              "price_inr": 2479.95,
+              "price_gbp": 30.95,
+              "price_eur": 31.95
+            },
+            {
+              "tenure": 24,
+              "price": 36.95,
+              "price_inr": 2479.95,
+              "price_gbp": 30.95,
+              "price_eur": 31.95
+            },
+            {
+              "tenure": 36,
+              "price": 36.95,
+              "price_inr": 2479.95,
+              "price_gbp": 30.95,
+              "price_eur": 31.95
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 51.95,
+              "price_inr": 3829.95,
+              "price_gbp": 41.95,
+              "price_eur": 42.95
+            },
+            {
+              "tenure": 12,
+              "price": 48.99,
+              "price_inr": 3482.99,
+              "price_gbp": 40.99,
+              "price_eur": 42.99
+            },
+            {
+              "tenure": 24,
+              "price": 47.99,
+              "price_inr": 3398.99,
+              "price_gbp": 39.99,
+              "price_eur": 41.99
+            },
+            {
+              "tenure": 36,
+              "price": 46.99,
+              "price_inr": 3314.99,
+              "price_gbp": 39.99,
+              "price_eur": 39.99
+            }
+          ],
+          "features": {
+            "cpu_core": 4,
+            "ram": 4,
+            "storage": 100,
+            "bandwidth": 8000,
+            "dedicated_ip": 2,
+            "unlimited_domains": true,
+            "cpanel": "cPanel/WHM",
+            "ssl": "Standard SSL",
+            "security_monitoring": true,
+            "moneyback": 30
+          }
+        },
+        {
+          "plan_name": "Managed VPS Achieve",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 71.95,
+              "price_inr": 5529.95,
+              "price_gbp": 56.95,
+              "price_eur": 62.95
+            },
+            {
+              "tenure": 12,
+              "price": 46.95,
+              "price_inr": 3329.95,
+              "price_gbp": 37.95,
+              "price_eur": 40.95
+            },
+            {
+              "tenure": 24,
+              "price": 46.95,
+              "price_inr": 3329.95,
+              "price_gbp": 37.95,
+              "price_eur": 40.95
+            },
+            {
+              "tenure": 36,
+              "price": 46.95,
+              "price_inr": 3329.95,
+              "price_gbp": 37.95,
+              "price_eur": 40.95
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 71.95,
+              "price_inr": 5529.95,
+              "price_gbp": 56.95,
+              "price_eur": 62.95
+            },
+            {
+              "tenure": 12,
+              "price": 69.99,
+              "price_inr": 5250.99,
+              "price_gbp": 56.99,
+              "price_eur": 60.99
+            },
+            {
+              "tenure": 24,
+              "price": 68.99,
+              "price_inr": 5166.99,
+              "price_gbp": 55.99,
+              "price_eur": 59.99
+            },
+            {
+              "tenure": 36,
+              "price": 66.99,
+              "price_inr": 4998.99,
+              "price_gbp": 54.99,
+              "price_eur": 58.99
+            }
+          ],
+          "features": {
+            "cpu_core": 8,
+            "ram": 8,
+            "storage": 200,
+            "bandwidth": 8000,
+            "dedicated_ip": 2,
+            "unlimited_domains": true,
+            "cpanel": "cPanel/WHM",
+            "ssl": "Standard SSL",
+            "security_monitoring": true,
+            "moneyback": 30
+          }
+        },
+        {
+          "plan_name": "Managed VPS Excel",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 96.95,
+              "price_inr": 7629.95,
+              "price_gbp": 74.95,
+              "price_eur": 82.95
+            },
+            {
+              "tenure": 12,
+              "price": 56.95,
+              "price_inr": 4129.95,
+              "price_gbp": 44.95,
+              "price_eur": 47.95
+            },
+            {
+              "tenure": 24,
+              "price": 56.95,
+              "price_inr": 4129.95,
+              "price_gbp": 44.95,
+              "price_eur": 47.95
+            },
+            {
+              "tenure": 36,
+              "price": 56.95,
+              "price_inr": 4129.95,
+              "price_gbp": 44.95,
+              "price_eur": 47.95
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 96.95,
+              "price_inr": 7629.95,
+              "price_gbp": 74.95,
+              "price_eur": 82.95
+            },
+            {
+              "tenure": 12,
+              "price": 91.99,
+              "price_inr": 7103.99,
+              "price_gbp": 72.99,
+              "price_eur": 80.99
+            },
+            {
+              "tenure": 24,
+              "price": 89.99,
+              "price_inr": 6935.99,
+              "price_gbp": 71.99,
+              "price_eur": 78.99
+            },
+            {
+              "tenure": 36,
+              "price": 86.99,
+              "price_inr": 6682.99,
+              "price_gbp": 69.99,
+              "price_eur": 72.99
+            }
+          ],
+          "features": {
+            "cpu_core": 16,
+            "ram": 16,
+            "storage": 300,
+            "bandwidth_tb": true,
+            "bandwidth": true,
+            "dedicated_ip": 2,
+            "unlimited_domains": true,
+            "cpanel": "cPanel/WHM",
+            "ssl": "Standard SSL",
+            "security_monitoring": true,
+            "moneyback": 30
+          }
+        },
+        {
+          "plan_name": "Managed VPS Triumph",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 126.95,
+              "price_inr": 10229.95,
+              "price_gbp": 97.95,
+              "price_eur": 112.95
+            },
+            {
+              "tenure": 12,
+              "price": 86.95,
+              "price_inr": 6629.95,
+              "price_gbp": 67.95,
+              "price_eur": 72.95
+            },
+            {
+              "tenure": 24,
+              "price": 86.95,
+              "price_inr": 6629.95,
+              "price_gbp": 67.95,
+              "price_eur": 72.95
+            },
+            {
+              "tenure": 36,
+              "price": 86.95,
+              "price_inr": 6629.95,
+              "price_gbp": 67.95,
+              "price_eur": 72.95
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 126.95,
+              "price_inr": 10229.95,
+              "price_gbp": 97.95,
+              "price_eur": 112.95
+            },
+            {
+              "tenure": 12,
+              "price": 116.99,
+              "price_inr": 9208.99,
+              "price_gbp": 91.99,
+              "price_eur": 107.99
+            },
+            {
+              "tenure": 24,
+              "price": 111.99,
+              "price_inr": 8787.99,
+              "price_gbp": 88.99,
+              "price_eur": 102.99
+            },
+            {
+              "tenure": 36,
+              "price": 106.99,
+              "price_inr": 8366.99,
+              "price_gbp": 84.99,
+              "price_eur": 97.99
+            }
+          ],
+          "features": {
+            "cpu_core": 32,
+            "ram": 32,
+            "storage": 500,
+            "bandwidth_tb": true,
+            "bandwidth": true,
+            "dedicated_ip": 2,
+            "unlimited_domains": true,
+            "cpanel": "cPanel/WHM",
+            "ssl": "Standard SSL",
+            "security_monitoring": true,
+            "moneyback": 30
+          }
+        }
+      ]
+    },
+    {
+      "provider_name": "DreamHost",
+      "plans": [
+        {
+          "plan_name": "Managed VPS Business",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 15,
+              "price_eur": 15,
+              "price_gbp": 15
+            },
+            {
+              "tenure": 12,
+              "price": 13.75,
+              "price_eur": 13.75,
+              "price_gbp": 13.75
+            },
+            {
+              "tenure": 36,
+              "price": 10.0,
+              "price_eur": 10.0,
+              "price_gbp": 10.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 31.99,
+              "price_eur": 31.99,
+              "price_gbp": 31.99
+            },
+            {
+              "tenure": 12,
+              "price": 31.99,
+              "price_eur": 31.99,
+              "price_gbp": 31.99
+            },
+            {
+              "tenure": 36,
+              "price": 24.99,
+              "price_eur": 24.99,
+              "price_gbp": 24.99
+            }
+          ],
+          "features": {
+            "security_patches": true,
+            "cpu_core": 2,
+            "ram": true,
+            "storage": 60,
+            "storage_type": "NVMe SSD",
+            "dedicated_storage": true,
+            "bandwidth": true,
+            "bandwidth_type": true,
+            "websites": true,
+            "unlimited_websites": true,
+            "web_server_options": [
+              "Apache",
+              "Nginx"
+            ],
+            "git": true,
+            "crontab": true,
+            "ipv4": true,
+            "ipv6": true,
+            "dedicated_ip": true,
+            "free_ssl": true,
+            "unlimited_free_ssl_certificates": true,
+            "unlimited_email": true,
+            "webmail": true,
+            "backup": true,
+            "cpanel": true,
+            "website_management_panel": true,
+            "traffic_analytics": true,
+            "cpu_usage_monitoring": true,
+            "free_domain": true,
+            "free_domain_years": 1,
+            "free_domain_on_monthly_plan": false,
+            "moneyback": 30
+          }
+        },
+        {
+          "plan_name": "Managed VPS Professional",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": null,
+              "price_eur": null,
+              "price_gbp": null
+            },
+            {
+              "tenure": 12,
+              "price": null,
+              "price_eur": null,
+              "price_gbp": null
+            },
+            {
+              "tenure": 36,
+              "price": 20.0,
+              "price_eur": 20.0,
+              "price_gbp": 20.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 46.99,
+              "price_eur": 46.99,
+              "price_gbp": 46.99
+            },
+            {
+              "tenure": 12,
+              "price": 46.99,
+              "price_eur": 46.99,
+              "price_gbp": 46.99
+            },
+            {
+              "tenure": 36,
+              "price": 46.99,
+              "price_eur": 46.99,
+              "price_gbp": 46.99
+            }
+          ],
+          "features": {
+            "security_patches": true,
+            "cpu_core": 2,
+            "ram": true,
+            "storage": 120,
+            "storage_type": "NVMe SSD",
+            "dedicated_storage": true,
+            "bandwidth": true,
+            "bandwidth_type": true,
+            "websites": true,
+            "unlimited_websites": true,
+            "web_server_options": [
+              "Apache",
+              "Nginx"
+            ],
+            "git": true,
+            "crontab": true,
+            "ipv4": true,
+            "ipv6": true,
+            "dedicated_ip": true,
+            "free_ssl": true,
+            "unlimited_free_ssl_certificates": true,
+            "unlimited_email": true,
+            "webmail": true,
+            "backup": true,
+            "cpanel": true,
+            "website_management_panel": true,
+            "traffic_analytics": true,
+            "cpu_usage_monitoring": true,
+            "free_domain": true,
+            "free_domain_years": 1,
+            "free_domain_on_monthly_plan": false,
+            "moneyback": 30
+          }
+        },
+        {
+          "plan_name": "Managed VPS Enterprise",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": null,
+              "price_eur": null,
+              "price_gbp": null
+            },
+            {
+              "tenure": 12,
+              "price": null,
+              "price_eur": null,
+              "price_gbp": null
+            },
+            {
+              "tenure": 36,
+              "price": 40.0,
+              "price_eur": 40.0,
+              "price_gbp": 40.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 92.99,
+              "price_eur": 92.99,
+              "price_gbp": 92.99
+            },
+            {
+              "tenure": 12,
+              "price": 92.99,
+              "price_eur": 92.99,
+              "price_gbp": 92.99
+            },
+            {
+              "tenure": 36,
+              "price": 92.99,
+              "price_eur": 92.99,
+              "price_gbp": 92.99
+            }
+          ],
+          "features": {
+            "security_patches": true,
+            "cpu_core": 4,
+            "ram": true,
+            "storage": 240,
+            "storage_type": "NVMe SSD",
+            "dedicated_storage": true,
+            "bandwidth": true,
+            "bandwidth_type": true,
+            "websites": true,
+            "unlimited_websites": true,
+            "web_server_options": [
+              "Apache",
+              "Nginx"
+            ],
+            "git": true,
+            "crontab": true,
+            "ipv4": true,
+            "ipv6": true,
+            "dedicated_ip": true,
+            "free_ssl": true,
+            "unlimited_free_ssl_certificates": true,
+            "unlimited_email": true,
+            "webmail": true,
+            "backup": true,
+            "cpanel": true,
+            "website_management_panel": true,
+            "traffic_analytics": true,
+            "cpu_usage_monitoring": true,
+            "free_domain": true,
+            "free_domain_years": 1,
+            "free_domain_on_monthly_plan": false,
+            "moneyback": 30
+          }
+        },
+        {
+          "plan_name": "Managed VPS Premier",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": null,
+              "price_eur": null,
+              "price_gbp": null
+            },
+            {
+              "tenure": 12,
+              "price": null,
+              "price_eur": null,
+              "price_gbp": null
+            },
+            {
+              "tenure": 36,
+              "price": 60.0,
+              "price_eur": 60.0,
+              "price_gbp": 60.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 114.99,
+              "price_eur": 114.99,
+              "price_gbp": 114.99
+            },
+            {
+              "tenure": 12,
+              "price": 114.99,
+              "price_eur": 114.99,
+              "price_gbp": 114.99
+            },
+            {
+              "tenure": 36,
+              "price": 114.99,
+              "price_eur": 114.99,
+              "price_gbp": 114.99
+            }
+          ],
+          "features": {
+            "security_patches": true,
+            "cpu_core": 6,
+            "ram": true,
+            "storage": 360,
+            "storage_type": "NVMe SSD",
+            "dedicated_storage": true,
+            "bandwidth": true,
+            "bandwidth_type": true,
+            "websites": true,
+            "unlimited_websites": true,
+            "web_server_options": [
+              "Apache",
+              "Nginx"
+            ],
+            "git": true,
+            "crontab": true,
+            "ipv4": true,
+            "ipv6": true,
+            "dedicated_ip": true,
+            "free_ssl": true,
+            "unlimited_free_ssl_certificates": true,
+            "unlimited_email": true,
+            "webmail": true,
+            "backup": true,
+            "cpanel": true,
+            "website_management_panel": true,
+            "traffic_analytics": true,
+            "cpu_usage_monitoring": true,
+            "free_domain": true,
+            "free_domain_years": 1,
+            "free_domain_on_monthly_plan": false,
+            "moneyback": 30
+          }
+        }
+      ]
+    },
+    {
+      "provider_name": "TMDHosting",
+      "plans": [
+        {
+          "plan_name": "Managed cPanel 4GB",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 69.0,
+              "price_inr": 6895.4,
+              "price_eur": 59.0,
+              "price_gbp": 51.0
+            },
+            {
+              "tenure": 12,
+              "price": 57.5,
+              "price_inr": 5746.17,
+              "price_eur": 49.17,
+              "price_gbp": 42.5
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 69.0,
+              "price_inr": 6895.4,
+              "price_eur": 59.0,
+              "price_gbp": 51.0
+            },
+            {
+              "tenure": 12,
+              "price": 57.5,
+              "price_inr": 5746.17,
+              "price_eur": 49.17,
+              "price_gbp": 42.5
+            }
+          ],
+          "features": {
+            "cpu_core": 2,
+            "cpu_model": "AMD EPYC",
+            "ram": 4,
+            "storage": 100,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 1000,
+            "dedicated_ip": 1,
+            "cpanel": "cPanel Solo",
+            "cpanel_management": "cPanel/WHM",
+            "ssl": true,
+            "free_ssl": true,
+            "web_application_firewall": true,
+            "antivirus": true,
+            "backup": true,
+            "monitoring": "24/7/365",
+            "moneyback": 30
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 8GB",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 109.0,
+              "price_inr": 10892.74,
+              "price_eur": 95.0,
+              "price_gbp": 79.0
+            },
+            {
+              "tenure": 12,
+              "price": 90.83,
+              "price_inr": 9077.28,
+              "price_eur": 83.75,
+              "price_gbp": 65.83
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 109.0,
+              "price_inr": 10892.74,
+              "price_eur": 95.0,
+              "price_gbp": 79.0
+            },
+            {
+              "tenure": 12,
+              "price": 90.83,
+              "price_inr": 9077.28,
+              "price_eur": 83.75,
+              "price_gbp": 65.83
+            }
+          ],
+          "features": {
+            "cpu_core": 4,
+            "cpu_model": "AMD EPYC",
+            "ram": 8,
+            "storage": 150,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 2000,
+            "dedicated_ip": 1,
+            "cpanel": "cPanel Solo",
+            "cpanel_management": "cPanel/WHM",
+            "ssl": true,
+            "free_ssl": true,
+            "web_application_firewall": true,
+            "antivirus": true,
+            "backup": true,
+            "monitoring": "24/7/365",
+            "moneyback": 30
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 16GB",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 169.0,
+              "price_inr": 16888.74,
+              "price_eur": 149.0,
+              "price_gbp": 129.0
+            },
+            {
+              "tenure": 12,
+              "price": 140.83,
+              "price_inr": 14073.95,
+              "price_eur": 124.17,
+              "price_gbp": 107.5
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 169.0,
+              "price_inr": 16888.74,
+              "price_eur": 149.0,
+              "price_gbp": 129.0
+            },
+            {
+              "tenure": 12,
+              "price": 140.83,
+              "price_inr": 14073.95,
+              "price_eur": 124.17,
+              "price_gbp": 107.5
+            }
+          ],
+          "features": {
+            "cpu_core": 8,
+            "cpu_model": "AMD EPYC",
+            "ram": 16,
+            "storage": 300,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 3000,
+            "dedicated_ip": 1,
+            "cpanel": "cPanel Solo",
+            "cpanel_management": "cPanel/WHM",
+            "ssl": true,
+            "free_ssl": true,
+            "web_application_firewall": true,
+            "antivirus": true,
+            "backup": true,
+            "monitoring": "24/7/365",
+            "moneyback": 30
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 32GB",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 279.0,
+              "price_inr": 27881.41,
+              "price_eur": 239.0,
+              "price_gbp": 209.0
+            },
+            {
+              "tenure": 12,
+              "price": 232.5,
+              "price_inr": 23234.51,
+              "price_eur": 199.17,
+              "price_gbp": 174.17
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 279.0,
+              "price_inr": 27881.41,
+              "price_eur": 239.0,
+              "price_gbp": 209.0
+            },
+            {
+              "tenure": 12,
+              "price": 232.5,
+              "price_inr": 23234.51,
+              "price_eur": 199.17,
+              "price_gbp": 174.17
+            }
+          ],
+          "features": {
+            "cpu_core": 16,
+            "cpu_model": "AMD EPYC",
+            "ram": 32,
+            "storage": 400,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 4000,
+            "dedicated_ip": 1,
+            "cpanel": "cPanel Solo",
+            "cpanel_management": "cPanel/WHM",
+            "ssl": true,
+            "free_ssl": true,
+            "web_application_firewall": true,
+            "antivirus": true,
+            "backup": true,
+            "monitoring": "24/7/365",
+            "moneyback": 30
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 64GB",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 499.0,
+              "price_inr": 49866.76,
+              "price_eur": 449.0,
+              "price_gbp": 389.0
+            },
+            {
+              "tenure": 12,
+              "price": 415.83,
+              "price_inr": 41555.63,
+              "price_eur": 374.17,
+              "price_gbp": 324.17
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 499.0,
+              "price_inr": 49866.76,
+              "price_eur": 449.0,
+              "price_gbp": 389.0
+            },
+            {
+              "tenure": 12,
+              "price": 415.83,
+              "price_inr": 41555.63,
+              "price_eur": 374.17,
+              "price_gbp": 324.17
+            }
+          ],
+          "features": {
+            "cpu_core": 24,
+            "cpu_model": "AMD EPYC",
+            "ram": 64,
+            "storage": 800,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 5000,
+            "dedicated_ip": 1,
+            "cpanel": "cPanel Solo",
+            "cpanel_management": "cPanel/WHM",
+            "ssl": true,
+            "free_ssl": true,
+            "web_application_firewall": true,
+            "antivirus": true,
+            "backup": true,
+            "monitoring": "24/7/365",
+            "moneyback": 30
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 128GB",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 1099.0,
+              "price_inr": 109826.78,
+              "price_eur": 949.0,
+              "price_gbp": 819.0
+            },
+            {
+              "tenure": 12,
+              "price": 915.83,
+              "price_inr": 91522.32,
+              "price_eur": 790.83,
+              "price_gbp": 682.5
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 1099.0,
+              "price_inr": 109826.78,
+              "price_eur": 949.0,
+              "price_gbp": 819.0
+            },
+            {
+              "tenure": 12,
+              "price": 915.83,
+              "price_inr": 91522.32,
+              "price_eur": 790.83,
+              "price_gbp": 682.5
+            }
+          ],
+          "features": {
+            "cpu_core": 32,
+            "cpu_model": "AMD EPYC",
+            "ram": 128,
+            "storage": 1200,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 6000,
+            "dedicated_ip": 1,
+            "cpanel": "cPanel Solo",
+            "cpanel_management": "cPanel/WHM",
+            "ssl": true,
+            "free_ssl": true,
+            "web_application_firewall": true,
+            "antivirus": true,
+            "backup": true,
+            "monitoring": "24/7/365",
+            "moneyback": 30
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 160GB",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 1399.0,
+              "price_inr": 139806.79,
+              "price_eur": 1199.0,
+              "price_gbp": 1039.0
+            },
+            {
+              "tenure": 12,
+              "price": 1165.83,
+              "price_inr": 116505.66,
+              "price_eur": 999.17,
+              "price_gbp": 865.83
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 1399.0,
+              "price_inr": 120174,
+              "price_eur": 1289.88,
+              "price_gbp": 1116.4
+            },
+            {
+              "tenure": 12,
+              "price": 1399.0,
+              "price_inr": 120174,
+              "price_eur": 1289.88,
+              "price_gbp": 1116.4
+            }
+          ],
+          "features": {
+            "cpu_core": 48,
+            "cpu_model": "AMD EPYC",
+            "ram": 160,
+            "storage": 1400,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 7000,
+            "dedicated_ip": 1,
+            "cpanel": "cPanel Solo",
+            "cpanel_management": "cPanel/WHM",
+            "ssl": true,
+            "free_ssl": true,
+            "web_application_firewall": true,
+            "antivirus": true,
+            "backup": true,
+            "monitoring": "24/7/365",
+            "moneyback": 30
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 256GB",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 2199.0,
+              "price_inr": 219753.5,
+              "price_eur": 1599.0,
+              "price_gbp": 1754.8
+            },
+            {
+              "tenure": 12,
+              "price": 1832.5,
+              "price_inr": 183127.91,
+              "price_eur": 1332.5,
+              "price_gbp": 1462.34
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 2199.0,
+              "price_inr": 188894,
+              "price_eur": 2027.48,
+              "price_gbp": 1754.8
+            },
+            {
+              "tenure": 12,
+              "price": 2199.0,
+              "price_inr": 188894,
+              "price_eur": 2027.48,
+              "price_gbp": 1754.8
+            }
+          ],
+          "features": {
+            "cpu_core": 64,
+            "cpu_model": "AMD EPYC",
+            "ram": 256,
+            "storage": 2000,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 8000,
+            "dedicated_ip": 1,
+            "cpanel": "cPanel Solo",
+            "cpanel_management": "cPanel/WHM",
+            "ssl": true,
+            "free_ssl": true,
+            "web_application_firewall": true,
+            "antivirus": true,
+            "backup": true,
+            "monitoring": "24/7/365",
+            "moneyback": 30
+          }
+        }
+      ]
+    },
+    {
+      "provider_name": "GreenGeeks",
+      "plans": [
+        {
+          "plan_name": "Managed 4GB",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 69.95
+            },
+            {
+              "tenure": 12,
+              "price": 69.95
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 69.95
+            },
+            {
+              "tenure": 12,
+              "price": 69.95
+            }
+          ],
+          "features": {
+            "cpu_core": 4,
+            "ram": 4,
+            "storage": 75,
+            "storage_type": "SSD",
+            "bandwidth": 10240,
+            "bandwidth_type": "GB",
+            "cpanel": "cPanel",
+            "whm": true,
+            "cpanel_license": "Solo",
+            "dedicated_ip": true,
+            "ssl": true,
+            "backup": true,
+            "security_patching": true,
+            "moneyback": 30
+          }
+        },
+        {
+          "plan_name": "Managed 8GB",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 129.95
+            },
+            {
+              "tenure": 12,
+              "price": 129.95
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 129.95
+            },
+            {
+              "tenure": 12,
+              "price": 129.95
+            }
+          ],
+          "features": {
+            "cpu_core": 6,
+            "ram": 8,
+            "storage": 150,
+            "storage_type": "SSD",
+            "bandwidth": 10240,
+            "bandwidth_type": "GB",
+            "cpanel": "cPanel",
+            "whm": true,
+            "cpanel_license": "Solo",
+            "dedicated_ip": true,
+            "ssl": true,
+            "backup": true,
+            "security_patching": true,
+            "moneyback": 30
+          }
+        },
+        {
+          "plan_name": "Managed 16GB",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 179.95
+            },
+            {
+              "tenure": 12,
+              "price": 179.95
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 179.95
+            },
+            {
+              "tenure": 12,
+              "price": 179.95
+            }
+          ],
+          "features": {
+            "cpu_core": 6,
+            "ram": 16,
+            "storage": 250,
+            "storage_type": "SSD",
+            "bandwidth": 10240,
+            "bandwidth_type": "GB",
+            "cpanel": "cPanel",
+            "whm": true,
+            "cpanel_license": "Solo",
+            "dedicated_ip": true,
+            "ssl": true,
+            "backup": true,
+            "security_patching": true,
+            "moneyback": 30
+          }
+        }
+      ]
+    },
+    {
+      "provider_name": "Inmotion hosting",
+      "plans": [
+        {
+          "plan_name": "VPS 4 cpu_core",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 16.99,
+              "price_eur": 16.49
+            },
+            {
+              "tenure": 12,
+              "price": 14.99,
+              "price_eur": 14.5
+            },
+            {
+              "tenure": 24,
+              "price": 13.99,
+              "price_eur": 13.52
+            },
+            {
+              "tenure": 36,
+              "price": 9.99,
+              "price_eur": 9.65
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 36.99,
+              "price_eur": 35.99
+            },
+            {
+              "tenure": 12,
+              "price": 26.917,
+              "price_eur": 26.08
+            },
+            {
+              "tenure": 24,
+              "price": 26.99,
+              "price_eur": 26.08
+            },
+            {
+              "tenure": 36,
+              "price": 16.99,
+              "price_eur": 16.43
+            }
+          ],
+          "features": {
+            "cpu_core": 4,
+            "ram": 8,
+            "storage": 160,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 5120,
+            "bandwidth_type": "GB",
+            "dedicated_ip": 2,
+            "cpanel": "cPanel",
+            "whm": true,
+            "security_patching": true,
+            "backup": true,
+            "moneyback": 90
+          }
+        },
+        {
+          "plan_name": "VPS 8 cpu_core",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 29.99,
+              "price_eur": 28.99
+            },
+            {
+              "tenure": 12,
+              "price": 22.99,
+              "price_eur": 22.21
+            },
+            {
+              "tenure": 24,
+              "price": 21.99,
+              "price_eur": 21.25
+            },
+            {
+              "tenure": 36,
+              "price": 19.99,
+              "price_eur": 19.32
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 66.99,
+              "price_eur": 64.99
+            },
+            {
+              "tenure": 12,
+              "price": 56.917,
+              "price_eur": 55.08
+            },
+            {
+              "tenure": 24,
+              "price": 56.99,
+              "price_eur": 55.10375
+            },
+            {
+              "tenure": 36,
+              "price": 46.99,
+              "price_eur": 45.43
+            }
+          ],
+          "features": {
+            "cpu_core": 8,
+            "ram": 16,
+            "storage": 260,
+            "storage_type": "NVMe SSD",
+            "bandwidth": true,
+            "dedicated_ip": 3,
+            "cpanel": "cPanel",
+            "whm": true,
+            "security_patching": true,
+            "backup": true,
+            "moneyback": 90
+          }
+        },
+        {
+          "plan_name": "VPS 12 cpu_core",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 39.99,
+              "price_eur": 38.49
+            },
+            {
+              "tenure": 12,
+              "price": 36.99,
+              "price_eur": 35.75
+            },
+            {
+              "tenure": 24,
+              "price": 32.99,
+              "price_eur": 31.9
+            },
+            {
+              "tenure": 36,
+              "price": 31.99,
+              "price_eur": 30.93
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 96.99,
+              "price_eur": 93.99
+            },
+            {
+              "tenure": 12,
+              "price": 86.917,
+              "price_eur": 83.415
+            },
+            {
+              "tenure": 24,
+              "price": 83.66,
+              "price_eur": 83.77
+            },
+            {
+              "tenure": 36,
+              "price": 76.99,
+              "price_eur": 74.43
+            }
+          ],
+          "features": {
+            "cpu_core": 12,
+            "ram": 24,
+            "storage": 360,
+            "storage_type": "NVMe SSD",
+            "bandwidth": true,
+            "dedicated_ip": 5,
+            "cpanel": "cPanel",
+            "whm": true,
+            "security_patching": true,
+            "backup": true,
+            "moneyback": 90
+          }
+        },
+        {
+          "plan_name": "VPS 16 cpu_core",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 52.99,
+              "price_eur": 50.99
+            },
+            {
+              "tenure": 12,
+              "price": 48.99,
+              "price_eur": 47.37
+            },
+            {
+              "tenure": 24,
+              "price": 44.99,
+              "price_eur": 43.5
+            },
+            {
+              "tenure": 36,
+              "price": 39.99,
+              "price_eur": 38.67
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 131.99,
+              "price_eur": 127.49
+            },
+            {
+              "tenure": 12,
+              "price": 121.92,
+              "price_eur": 117.915
+            },
+            {
+              "tenure": 24,
+              "price": 121.99,
+              "price_eur": 84.6
+            },
+            {
+              "tenure": 36,
+              "price": 112.16,
+              "price_eur": 86.04
+            }
+          ],
+          "features": {
+            "cpu_core": 16,
+            "ram": 32,
+            "storage": 460,
+            "storage_type": "NVMe SSD",
+            "bandwidth": true,
+            "dedicated_ip": 10,
+            "cpanel": "cPanel",
+            "whm": true,
+            "security_patching": true,
+            "backup": true,
+            "moneyback": 90
+          }
+        }
+      ]
+    },
+    {
+      "provider_name": "NameHero",
+      "plans": [
+        {
+          "plan_name": "Managed Starter CloudShield VPS",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 25.06
+            },
+            {
+              "tenure": 3,
+              "price": 25.06
+            },
+            {
+              "tenure": 6,
+              "price": 25.06
+            },
+            {
+              "tenure": 12,
+              "price": 21.3
+            },
+            {
+              "tenure": 24,
+              "price": 18.8
+            },
+            {
+              "tenure": 36,
+              "price": 16.29
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 75.95
+            },
+            {
+              "tenure": 3,
+              "price": 75.95
+            },
+            {
+              "tenure": 6,
+              "price": 75.95
+            },
+            {
+              "tenure": 12,
+              "price": 64.56
+            },
+            {
+              "tenure": 24,
+              "price": 56.96
+            },
+            {
+              "tenure": 36,
+              "price": 49.37
+            }
+          ],
+          "features": {
+            "cpu_core": 2,
+            "cpu_type": "AMD",
+            "ram": 4,
+            "storage": 150,
+            "storage_type": "NVMe",
+            "bandwidth": 2048,
+            "dedicated_ip": 1,
+            "cpanel": "cPanel and WHM",
+            "free_ssl": true,
+            "unlimited_domains": true,
+            "reseller_cpanel": true,
+            "24_7_managed_support": true,
+            "moneyback": 30
+          }
+        },
+        {
+          "plan_name": "Managed Plus CloudShield VPS",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 34.3
+            },
+            {
+              "tenure": 3,
+              "price": 34.3
+            },
+            {
+              "tenure": 6,
+              "price": 34.3
+            },
+            {
+              "tenure": 12,
+              "price": 29.16
+            },
+            {
+              "tenure": 24,
+              "price": 25.73
+            },
+            {
+              "tenure": 36,
+              "price": 22.3
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 103.95
+            },
+            {
+              "tenure": 3,
+              "price": 103.95
+            },
+            {
+              "tenure": 6,
+              "price": 103.95
+            },
+            {
+              "tenure": 12,
+              "price": 88.36
+            },
+            {
+              "tenure": 24,
+              "price": 77.96
+            },
+            {
+              "tenure": 36,
+              "price": 67.57
+            }
+          ],
+          "features": {
+            "cpu_core": 6,
+            "cpu_type": "AMD",
+            "ram": 8,
+            "storage": 250,
+            "storage_type": "NVMe",
+            "bandwidth": 2048,
+            "dedicated_ip": 1,
+            "cpanel": "cPanel and WHM",
+            "free_ssl": true,
+            "unlimited_domains": true,
+            "reseller_cpanel": true,
+            "24_7_managed_support": true,
+            "moneyback": 30
+          }
+        },
+        {
+          "plan_name": "Managed Turbo CloudShield VPS",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 42.55
+            },
+            {
+              "tenure": 3,
+              "price": 42.55
+            },
+            {
+              "tenure": 6,
+              "price": 42.55
+            },
+            {
+              "tenure": 12,
+              "price": 36.6
+            },
+            {
+              "tenure": 24,
+              "price": 31.92
+            },
+            {
+              "tenure": 36,
+              "price": 27.66
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 128.95
+            },
+            {
+              "tenure": 3,
+              "price": 128.95
+            },
+            {
+              "tenure": 6,
+              "price": 128.95
+            },
+            {
+              "tenure": 12,
+              "price": 110.9
+            },
+            {
+              "tenure": 24,
+              "price": 96.71
+            },
+            {
+              "tenure": 36,
+              "price": 83.82
+            }
+          ],
+          "features": {
+            "cpu_core": 8,
+            "cpu_type": "AMD",
+            "ram": 16,
+            "storage": 450,
+            "storage_type": "NVMe",
+            "bandwidth": 2048,
+            "dedicated_ip": 1,
+            "cpanel": "cPanel and WHM",
+            "free_ssl": true,
+            "unlimited_domains": true,
+            "reseller_cpanel": true,
+            "24_7_managed_support": true,
+            "moneyback": 30
+          }
+        },
+        {
+          "plan_name": " Managed Business CloudShield VPS",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 51.86
+            },
+            {
+              "tenure": 3,
+              "price": 51.86
+            },
+            {
+              "tenure": 6,
+              "price": 51.86
+            },
+            {
+              "tenure": 12,
+              "price": 44.08
+            },
+            {
+              "tenure": 24,
+              "price": 38.89
+            },
+            {
+              "tenure": 36,
+              "price": 33.71
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 157.14
+            },
+            {
+              "tenure": 3,
+              "price": 157.14
+            },
+            {
+              "tenure": 6,
+              "price": 157.14
+            },
+            {
+              "tenure": 12,
+              "price": 133.57
+            },
+            {
+              "tenure": 24,
+              "price": 117.86
+            },
+            {
+              "tenure": 36,
+              "price": 102.14
+            }
+          ],
+          "features": {
+            "cpu_core": 10,
+            "cpu_type": "AMD",
+            "ram": 32,
+            "storage": 500,
+            "storage_type": "NVMe",
+            "bandwidth": 2048,
+            "dedicated_ip": 1,
+            "cpanel": "cPanel and WHM",
+            "free_ssl": true,
+            "unlimited_domains": true,
+            "reseller_cpanel": true,
+            "24_7_managed_support": true,
+            "moneyback": 30
+          }
+        }
+      ]
+    },
+    {
+      "provider_name": "KnownHost",
+      "plans": [
+        {
+          "plan_name": " Managed Basic NVMe",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 47.25
+            },
+            {
+              "tenure": 3,
+              "price": 46.05
+            },
+            {
+              "tenure": 6,
+              "price": 44.85
+            },
+            {
+              "tenure": 12,
+              "price": 43.616
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 47.25
+            },
+            {
+              "tenure": 3,
+              "price": 46.05
+            },
+            {
+              "tenure": 6,
+              "price": 44.85
+            },
+            {
+              "tenure": 12,
+              "price": 43.616
+            }
+          ],
+          "features": {
+            "cpu_core": 3,
+            "cpu_type": "High Frequency cpu_core",
+            "ram": 6,
+            "storage": 80,
+            "storage_type": "NVMe",
+            "bandwidth": 3072,
+            "dedicated_ipv4": 2,
+            "cpanel": true,
+            "cpanel_options": [
+              "DirectAdmin",
+              "cPanel",
+              "Plesk"
+            ],
+            "free_ssl": true,
+            "csf_firewall": true,
+            "security_patches": true,
+            "free_backups": true,
+            "white_label": true,
+            "mone_back_guarantee_days": 30
+          }
+        },
+        {
+          "plan_name": " Managed Standard NVMe",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 71.25
+            },
+            {
+              "tenure": 3,
+              "price": 68.85
+            },
+            {
+              "tenure": 6,
+              "price": 66.45
+            },
+            {
+              "tenure": 12,
+              "price": 64.06
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 71.25
+            },
+            {
+              "tenure": 3,
+              "price": 68.85
+            },
+            {
+              "tenure": 6,
+              "price": 66.45
+            },
+            {
+              "tenure": 12,
+              "price": 64.06
+            }
+          ],
+          "features": {
+            "cpu_core": 4,
+            "cpu_type": "High Frequency cpu_core",
+            "ram": 10,
+            "storage": 140,
+            "storage_type": "NVMe",
+            "bandwidth": 5120,
+            "dedicated_ipv4": 2,
+            "cpanel": true,
+            "cpanel_options": [
+              "DirectAdmin",
+              "cPanel",
+              "Plesk"
+            ],
+            "free_ssl": true,
+            "csf_firewall": true,
+            "security_patches": true,
+            "free_backups": true,
+            "white_label": true,
+            "mone_back_guarantee_days": 30
+          }
+        },
+        {
+          "plan_name": " Managed Professional NVMe",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 119.25
+            },
+            {
+              "tenure": 3,
+              "price": 114.45
+            },
+            {
+              "tenure": 6,
+              "price": 109.56
+            },
+            {
+              "tenure": 12,
+              "price": 104.85
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 119.25
+            },
+            {
+              "tenure": 3,
+              "price": 114.45
+            },
+            {
+              "tenure": 6,
+              "price": 109.56
+            },
+            {
+              "tenure": 12,
+              "price": 104.85
+            }
+          ],
+          "features": {
+            "cpu_core": 6,
+            "cpu_type": "High Frequency cpu_core",
+            "ram": 18,
+            "storage": 260,
+            "storage_type": "NVMe",
+            "bandwidth": 6144,
+            "dedicated_ipv4": 2,
+            "cpanel": true,
+            "cpanel_options": [
+              "DirectAdmin",
+              "cPanel",
+              "Plesk"
+            ],
+            "free_ssl": true,
+            "csf_firewall": true,
+            "security_patches": true,
+            "free_backups": true,
+            "white_label": true,
+            "mone_back_guarantee_days": 30
+          }
+        },
+        {
+          "plan_name": "Managed Premium NVMe",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 167.25
+            },
+            {
+              "tenure": 3,
+              "price": 159.91
+            },
+            {
+              "tenure": 6,
+              "price": 152.95
+            },
+            {
+              "tenure": 12,
+              "price": 145.65
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 167.25
+            },
+            {
+              "tenure": 3,
+              "price": 159.91
+            },
+            {
+              "tenure": 6,
+              "price": 152.95
+            },
+            {
+              "tenure": 12,
+              "price": 145.65
+            }
+          ],
+          "features": {
+            "cpu_core": 8,
+            "cpu_type": "High Frequency cpu_core",
+            "ram": 24,
+            "storage": 340,
+            "storage_type": "NVMe",
+            "bandwidth": 6144,
+            "dedicated_ipv4": 2,
+            "cpanel": true,
+            "cpanel_options": [
+              "DirectAdmin",
+              "cPanel",
+              "Plesk"
+            ],
+            "free_ssl": true,
+            "csf_firewall": true,
+            "security_patches": true,
+            "free_backups": true,
+            "white_label": true,
+            "mone_back_guarantee_days": 30
+          }
+        },
+        {
+          "plan_name": " Managed Extreme NVMe",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 215.25
+            },
+            {
+              "tenure": 3,
+              "price": 205.65
+            },
+            {
+              "tenure": 6,
+              "price": 196.05
+            },
+            {
+              "tenure": 12,
+              "price": 186.45
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 215.25
+            },
+            {
+              "tenure": 3,
+              "price": 205.65
+            },
+            {
+              "tenure": 6,
+              "price": 196.05
+            },
+            {
+              "tenure": 12,
+              "price": 186.45
+            }
+          ],
+          "features": {
+            "cpu_core": 10,
+            "cpu_type": "High Frequency cpu_core",
+            "ram": 32,
+            "storage": 400,
+            "storage_type": "NVMe",
+            "bandwidth": 10240,
+            "dedicated_ipv4": 2,
+            "cpanel": true,
+            "cpanel_options": [
+              "DirectAdmin",
+              "cPanel",
+              "Plesk"
+            ],
+            "free_ssl": true,
+            "csf_firewall": true,
+            "security_patches": true,
+            "free_backups": true,
+            "white_label": true,
+            "mone_back_guarantee_days": 30
+          }
+        }
+      ]
+    },
+    {
+      "provider_name": "Heart Internet",
+      "plans": [
+        {
+          "plan_name": "Linux Lite",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_gbp": 48.99
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 44.1
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_gbp": 48.99
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 44.1
+            }
+          ],
+          "features": {
+            "cpu_core": 1,
+            "ram": 2,
+            "storage": 75,
+            "storage_type": "SSD",
+            "backup": true,
+            "ssl": true
+          }
+        },
+        {
+          "plan_name": "Linux Plus",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_gbp": 54.99
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 49.5
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_gbp": 54.99
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 49.5
+            }
+          ],
+          "features": {
+            "cpu_core": 2,
+            "ram": 4,
+            "storage": 100,
+            "storage_type": "SSD",
+            "backup": true,
+            "ssl": true
+          }
+        },
+        {
+          "plan_name": "Linux Advanced",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_gbp": 69.99
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 63.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_gbp": 69.99
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 63.0
+            }
+          ],
+          "features": {
+            "cpu_core": 4,
+            "ram": 8,
+            "storage": 200,
+            "storage_type": "SSD",
+            "backup": true,
+            "ssl": true
+          }
+        },
+        {
+          "plan_name": "Linux Premium",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_gbp": 79.99
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 72.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_gbp": 79.99
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 72.0
+            }
+          ],
+          "features": {
+            "cpu_core": 6,
+            "ram": 12,
+            "storage": 250,
+            "storage_type": "SSD",
+            "backup": true,
+            "ssl": true
+          }
+        },
+        {
+          "plan_name": "Linux Elite",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_gbp": 99.99
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 90.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_gbp": 99.99
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 90.0
+            }
+          ],
+          "features": {
+            "cpu_core": 8,
+            "ram": 16,
+            "storage": 300,
+            "storage_type": "SSD",
+            "backup": true,
+            "ssl": true
+          }
+        }
+      ]
+    },
+    {
+      "provider": "BigRock",
+      "plans": [
+        {
+          "plan_name": "NVMe 4",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_inr": 849.0
+            },
+            {
+              "tenure": 3,
+              "price_inr": 849.0
+            },
+            {
+              "tenure": 6,
+              "price_inr": 849.0
+            },
+            {
+              "tenure": 12,
+              "price_inr": 349.0
+            },
+            {
+              "tenure": 24,
+              "price_inr": 409.0
+            },
+            {
+              "tenure": 36,
+              "price_inr": 409.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_inr": null
+            },
+            {
+              "tenure": 3,
+              "price_inr": null
+            },
+            {
+              "tenure": 6,
+              "price_inr": null
+            },
+            {
+              "tenure": 12,
+              "price_inr": null
+            },
+            {
+              "tenure": 24,
+              "price_inr": null
+            },
+            {
+              "tenure": 36,
+              "price_inr": null
+            }
+          ],
+          "features": {
+            "storage_location": "India",
+            "cpu_core": 2,
+            "ram": 4,
+            "storage": 100,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 2000,
+            "dedicated_ip": true,
+            "backup_storage_gb": 10,
+            "security_updates": true,
+            "cpanel_license_required": true,
+            "cpanel_license_included_in_price": false,
+            "cpanel_license_starting_price_inr_monthly": 1299
+          }
+        },
+        {
+          "plan_name": "NVMe 8",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_inr": 2149.0
+            },
+            {
+              "tenure": 3,
+              "price_inr": 2149.0
+            },
+            {
+              "tenure": 6,
+              "price_inr": 2149.0
+            },
+            {
+              "tenure": 12,
+              "price_inr": 839.0
+            },
+            {
+              "tenure": 24,
+              "price_inr": 949.0
+            },
+            {
+              "tenure": 36,
+              "price_inr": 949.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_inr": null
+            },
+            {
+              "tenure": 3,
+              "price_inr": null
+            },
+            {
+              "tenure": 6,
+              "price_inr": null
+            },
+            {
+              "tenure": 12,
+              "price_inr": null
+            },
+            {
+              "tenure": 24,
+              "price_inr": null
+            },
+            {
+              "tenure": 36,
+              "price_inr": null
+            }
+          ],
+          "features": {
+            "storage_location": "India",
+            "cpu_core": 4,
+            "ram": 8,
+            "storage": 200,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 3000,
+            "dedicated_ip": true,
+            "backup_storage_gb": 10,
+            "security_updates": true,
+            "cpanel_license_required": true,
+            "cpanel_license_included_in_price": false,
+            "cpanel_license_starting_price_inr_monthly": 1299
+          }
+        },
+        {
+          "plan_name": "NVMe 12",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_inr": 2599.0
+            },
+            {
+              "tenure": 3,
+              "price_inr": 2599.0
+            },
+            {
+              "tenure": 6,
+              "price_inr": 2599.0
+            },
+            {
+              "tenure": 12,
+              "price_inr": 1029.0
+            },
+            {
+              "tenure": 24,
+              "price_inr": 1249.0
+            },
+            {
+              "tenure": 36,
+              "price_inr": 1249.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_inr": null
+            },
+            {
+              "tenure": 3,
+              "price_inr": null
+            },
+            {
+              "tenure": 6,
+              "price_inr": null
+            },
+            {
+              "tenure": 12,
+              "price_inr": null
+            },
+            {
+              "tenure": 24,
+              "price_inr": null
+            },
+            {
+              "tenure": 36,
+              "price_inr": null
+            }
+          ],
+          "features": {
+            "storage_location": "India",
+            "cpu_core": 4,
+            "ram": 12,
+            "storage": 300,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 4000,
+            "dedicated_ip": true,
+            "backup_storage_gb": 10,
+            "security_updates": true,
+            "cpanel_license_required": true,
+            "cpanel_license_included_in_price": false,
+            "cpanel_license_starting_price_inr_monthly": 1299
+          }
+        },
+        {
+          "plan_name": "NVMe 12+",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_inr": 3449.0
+            },
+            {
+              "tenure": 3,
+              "price_inr": 3449.0
+            },
+            {
+              "tenure": 6,
+              "price_inr": 3449.0
+            },
+            {
+              "tenure": 12,
+              "price_inr": 1149.0
+            },
+            {
+              "tenure": 24,
+              "price_inr": 1449.0
+            },
+            {
+              "tenure": 36,
+              "price_inr": 1449.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_inr": null
+            },
+            {
+              "tenure": 3,
+              "price_inr": null
+            },
+            {
+              "tenure": 6,
+              "price_inr": null
+            },
+            {
+              "tenure": 12,
+              "price_inr": null
+            },
+            {
+              "tenure": 24,
+              "price_inr": null
+            },
+            {
+              "tenure": 36,
+              "price_inr": null
+            }
+          ],
+          "features": {
+            "storage_location": "India",
+            "cpu_core": 6,
+            "ram": 12,
+            "storage": 350,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 5000,
+            "dedicated_ip": true,
+            "backup_storage_gb": 10,
+            "security_updates": true,
+            "cpanel_license_required": true,
+            "cpanel_license_included_in_price": false,
+            "cpanel_license_starting_price_inr_monthly": 1299
+          }
+        },
+        {
+          "plan_name": "NVMe 16",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_inr": 4349.0
+            },
+            {
+              "tenure": 3,
+              "price_inr": 4349.0
+            },
+            {
+              "tenure": 6,
+              "price_inr": 4349.0
+            },
+            {
+              "tenure": 12,
+              "price_inr": 1399.0
+            },
+            {
+              "tenure": 24,
+              "price_inr": 1499.0
+            },
+            {
+              "tenure": 36,
+              "price_inr": 1499.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_inr": null
+            },
+            {
+              "tenure": 3,
+              "price_inr": null
+            },
+            {
+              "tenure": 6,
+              "price_inr": null
+            },
+            {
+              "tenure": 12,
+              "price_inr": null
+            },
+            {
+              "tenure": 24,
+              "price_inr": null
+            },
+            {
+              "tenure": 36,
+              "price_inr": null
+            }
+          ],
+          "features": {
+            "storage_location": "India",
+            "cpu_core": 6,
+            "ram": 16,
+            "storage": 400,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 6000,
+            "dedicated_ip": true,
+            "backup_storage_gb": 10,
+            "security_updates": true,
+            "cpanel_license_required": true,
+            "cpanel_license_included_in_price": false,
+            "cpanel_license_starting_price_inr_monthly": 1299
+          }
+        },
+        {
+          "plan_name": "NVMe 16+",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_inr": 6499.0
+            },
+            {
+              "tenure": 3,
+              "price_inr": 6499.0
+            },
+            {
+              "tenure": 6,
+              "price_inr": 6499.0
+            },
+            {
+              "tenure": 12,
+              "price_inr": 1799.0
+            },
+            {
+              "tenure": 24,
+              "price_inr": 2049.0
+            },
+            {
+              "tenure": 36,
+              "price_inr": 2049.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_inr": null
+            },
+            {
+              "tenure": 3,
+              "price_inr": null
+            },
+            {
+              "tenure": 6,
+              "price_inr": null
+            },
+            {
+              "tenure": 12,
+              "price_inr": null
+            },
+            {
+              "tenure": 24,
+              "price_inr": null
+            },
+            {
+              "tenure": 36,
+              "price_inr": null
+            }
+          ],
+          "features": {
+            "storage_location": "India",
+            "cpu_core": 8,
+            "ram": 16,
+            "storage": 450,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 8000,
+            "dedicated_ip": true,
+            "backup_storage_gb": 10,
+            "security_updates": true,
+            "cpanel_license_required": true,
+            "cpanel_license_included_in_price": false,
+            "cpanel_license_starting_price_inr_monthly": 1299
+          }
+        },
+        {
+          "plan_name": "NVMe 32",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_inr": 8699.0
+            },
+            {
+              "tenure": 3,
+              "price_inr": 8699.0
+            },
+            {
+              "tenure": 6,
+              "price_inr": 8699.0
+            },
+            {
+              "tenure": 12,
+              "price_inr": 2399.0
+            },
+            {
+              "tenure": 24,
+              "price_inr": 2799.0
+            },
+            {
+              "tenure": 36,
+              "price_inr": 2799.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_inr": null
+            },
+            {
+              "tenure": 3,
+              "price_inr": null
+            },
+            {
+              "tenure": 6,
+              "price_inr": null
+            },
+            {
+              "tenure": 12,
+              "price_inr": null
+            },
+            {
+              "tenure": 24,
+              "price_inr": null
+            },
+            {
+              "tenure": 36,
+              "price_inr": null
+            }
+          ],
+          "features": {
+            "storage_location": "India",
+            "cpu_core": 8,
+            "ram": 32,
+            "storage": 500,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 16000,
+            "dedicated_ip": true,
+            "backup_storage_gb": 10,
+            "security_updates": true,
+            "cpanel_license_required": true,
+            "cpanel_license_included_in_price": false,
+            "cpanel_license_starting_price_inr_monthly": 1299
+          }
+        }
+      ]
+    },
+    {
+      "provider": "Liquid Web",
+      "plans": [
+        {
+          "plan_name": "4 GB RAM",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 76.25
+            },
+            {
+              "tenure": 12,
+              "price": 68.63
+            },
+            {
+              "tenure": 24,
+              "price": 64.81
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 76.25
+            },
+            {
+              "tenure": 12,
+              "price": 76.25
+            },
+            {
+              "tenure": 24,
+              "price": 76.25
+            }
+          ],
+          "features": {
+            "cpu_core": 2,
+            "ram": 4,
+            "storage": 80,
+            "storage_type": "SSD",
+            "bandwidth": 3000,
+            "unmetered_inbound_bandwidth": true,
+            "websites": true,
+            "dedicated_ip": true,
+            "cpanel_available": true,
+            "security_alerts": true,
+            "security_patches": true,
+            "cpanel_updates": true,
+            "backup": true
+          }
+        },
+        {
+          "plan_name": "8 GB RAM",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 106.0
+            },
+            {
+              "tenure": 12,
+              "price": 95.4
+            },
+            {
+              "tenure": 24,
+              "price": 90.1
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 106.0
+            },
+            {
+              "tenure": 12,
+              "price": 106.0
+            },
+            {
+              "tenure": 24,
+              "price": 106.0
+            }
+          ],
+          "features": {
+            "cpu_core": 4,
+            "ram": 8,
+            "storage": 240,
+            "storage_type": "SSD",
+            "bandwidth": 5000,
+            "unmetered_inbound_bandwidth": true,
+            "websites": true,
+            "dedicated_ip": true,
+            "cpanel_available": true,
+            "security_alerts": true,
+            "security_patches": true,
+            "cpanel_updates": true,
+            "backup": true
+          }
+        },
+        {
+          "plan_name": "16 GB RAM",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 153.75
+            },
+            {
+              "tenure": 12,
+              "price": 138.38
+            },
+            {
+              "tenure": 24,
+              "price": 130.69
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 153.75
+            },
+            {
+              "tenure": 12,
+              "price": 153.75
+            },
+            {
+              "tenure": 24,
+              "price": 153.75
+            }
+          ],
+          "features": {
+            "cpu_core": 6,
+            "ram": 16,
+            "storage": 440,
+            "storage_type": "SSD",
+            "bandwidth": 7000,
+            "unmetered_inbound_bandwidth": true,
+            "websites": true,
+            "dedicated_ip": true,
+            "cpanel_available": true,
+            "security_alerts": true,
+            "security_patches": true,
+            "cpanel_updates": true,
+            "backup": true
+          }
+        },
+        {
+          "plan_name": "24 GB RAM",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 188.75
+            },
+            {
+              "tenure": 12,
+              "price": 169.88
+            },
+            {
+              "tenure": 24,
+              "price": 160.44
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 188.75
+            },
+            {
+              "tenure": 12,
+              "price": 188.75
+            },
+            {
+              "tenure": 24,
+              "price": 188.75
+            }
+          ],
+          "features": {
+            "cpu_core": 6,
+            "ram": 24,
+            "storage": 540,
+            "storage_type": "SSD",
+            "bandwidth": 8000,
+            "unmetered_inbound_bandwidth": true,
+            "websites": true,
+            "dedicated_ip": true,
+            "cpanel_available": true,
+            "security_alerts": true,
+            "security_patches": true,
+            "cpanel_updates": true,
+            "backup": true
+          }
+        }
+      ]
+    },
+    {
+      "provider_name": "Webcentral",
+      "plans": [
+        {
+          "plan_name": "Managed cPanel 4GB",
+          "type": "vps",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 34.5,
+              "price_eur": 29.5,
+              "price_gbp": 25.5
+            },
+            {
+              "tenure": 12,
+              "price": 28.75,
+              "price_eur": 24.58,
+              "price_gbp": 21.25
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 69.0,
+              "price_eur": 59.0,
+              "price_gbp": 51.0
+            },
+            {
+              "tenure": 12,
+              "price": 57.5,
+              "price_eur": 49.17,
+              "price_gbp": 42.5
+            }
+          ],
+          "features": {
+            "cpu_core": 2,
+            "ram": 4,
+            "storage": 100,
+            "storage_type": "NVMe SSD",
+            "dedicated_ip": 1,
+            "cpanel": "cPanel Solo",
+            "ssl": true,
+            "backup": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 8GB",
+          "type": "vps",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 54.5,
+              "price_eur": 47.5,
+              "price_gbp": 39.5
+            },
+            {
+              "tenure": 12,
+              "price": 45.42,
+              "price_eur": 39.58,
+              "price_gbp": 32.92
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 109.0,
+              "price_eur": 95.0,
+              "price_gbp": 79.0
+            },
+            {
+              "tenure": 12,
+              "price": 90.83,
+              "price_eur": 79.17,
+              "price_gbp": 65.83
+            }
+          ],
+          "features": {
+            "cpu_core": 4,
+            "ram": 8,
+            "storage": 150,
+            "storage_type": "NVMe SSD",
+            "dedicated_ip": 1,
+            "cpanel": "cPanel Solo",
+            "ssl": true,
+            "backup": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 16GB",
+          "type": "vps",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 84.5,
+              "price_eur": 74.5,
+              "price_gbp": 64.5
+            },
+            {
+              "tenure": 12,
+              "price": 70.42,
+              "price_eur": 62.08,
+              "price_gbp": 53.75
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 169.0,
+              "price_eur": 149.0,
+              "price_gbp": 129.0
+            },
+            {
+              "tenure": 12,
+              "price": 140.83,
+              "price_eur": 124.17,
+              "price_gbp": 107.5
+            }
+          ],
+          "features": {
+            "cpu_core": 8,
+            "ram": 16,
+            "storage": 300,
+            "storage_type": "NVMe SSD",
+            "dedicated_ip": 1,
+            "cpanel": "cPanel Solo",
+            "ssl": true,
+            "backup": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 32GB",
+          "type": "vps",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 139.5,
+              "price_eur": 119.5,
+              "price_gbp": 104.5
+            },
+            {
+              "tenure": 12,
+              "price": 116.25,
+              "price_eur": 99.58,
+              "price_gbp": 87.08
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 279.0,
+              "price_eur": 239.0,
+              "price_gbp": 209.0
+            },
+            {
+              "tenure": 12,
+              "price": 232.5,
+              "price_eur": 199.17,
+              "price_gbp": 174.17
+            }
+          ],
+          "features": {
+            "cpu_core": 16,
+            "ram": 32,
+            "storage": 400,
+            "storage_type": "NVMe SSD",
+            "dedicated_ip": 1,
+            "cpanel": "cPanel Solo",
+            "ssl": true,
+            "backup": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 64GB",
+          "type": "vps",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 249.5,
+              "price_eur": 224.5,
+              "price_gbp": 194.5
+            },
+            {
+              "tenure": 12,
+              "price": 207.92,
+              "price_eur": 187.08,
+              "price_gbp": 162.08
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 499.0,
+              "price_eur": 449.0,
+              "price_gbp": 389.0
+            },
+            {
+              "tenure": 12,
+              "price": 415.83,
+              "price_eur": 374.17,
+              "price_gbp": 324.17
+            }
+          ],
+          "features": {
+            "cpu_core": 24,
+            "ram": 64,
+            "storage": 800,
+            "storage_type": "NVMe SSD",
+            "dedicated_ip": 1,
+            "cpanel": "cPanel Solo",
+            "backup": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 128GB",
+          "type": "vps",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 549.5,
+              "price_eur": 474.5,
+              "price_gbp": 409.5
+            },
+            {
+              "tenure": 12,
+              "price": 457.92,
+              "price_eur": 392.42,
+              "price_gbp": 341.25
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 1099,
+              "price_eur": 949.0,
+              "price_gbp": 819.0
+            },
+            {
+              "tenure": 12,
+              "price": 915.83,
+              "price_eur": 790.83,
+              "price_gbp": 682.8
+            }
+          ],
+          "features": {
+            "cpu_core": 32,
+            "ram": 128,
+            "storage": 1200,
+            "storage_type": "NVMe SSD",
+            "dedicated_ip": 1,
+            "cpanel": "cPanel Solo",
+            "backup": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 160GB",
+          "type": "vps",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 699.5,
+              "price_eur": 599.5,
+              "price_gbp": 519.5
+            },
+            {
+              "tenure": 12,
+              "price": 582.92,
+              "price_eur": 499.58,
+              "price_gbp": 432.92
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 1399.0,
+              "price_eur": 1199.0,
+              "price_gbp": 1039.0
+            },
+            {
+              "tenure": 12,
+              "price": 1165.83,
+              "price_eur": 999.17,
+              "price_gbp": 865.83
+            }
+          ],
+          "features": {
+            "cpu_core": 48,
+            "ram": 160,
+            "storage": 1400,
+            "storage_type": "NVMe SSD",
+            "dedicated_ip": 1,
+            "cpanel": "cPanel Solo",
+            "backup": true
+          }
+        },
+        {
+          "plan_name": "Managed cPanel 256GB",
+          "type": "vps",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 1099.5,
+              "price_eur": 949.5,
+              "price_gbp": 799.5
+            },
+            {
+              "tenure": 12,
+              "price": 916.25,
+              "price_eur": 791.25,
+              "price_gbp": 666.25
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 2199.0,
+              "price_eur": 1899.0,
+              "price_gbp": 1599.0
+            },
+            {
+              "tenure": 12,
+              "price": 1832.5,
+              "price_eur": 1582.0,
+              "price_gbp": 1332.5
+            }
+          ],
+          "features": {
+            "cpu_core": 64,
+            "ram": 256,
+            "storage": 2000,
+            "storage_type": "NVMe SSD",
+            "dedicated_ip": 1,
+            "cpanel": "cPanel Solo",
+            "backup": true
+          }
+        }
+      ]
+    },
+    {
+      "provider_name": "Host.co.in",
+      "plans": [
+        {
+          "plan_name": "V1",
+          "type": "vps",
+          "source_url": "https://www.host.co.in/hosting/managed-vps-hosting",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 13.99,
+              "price_inr": 2599.0
+            },
+            {
+              "tenure": 6,
+              "price": 11.19,
+              "price_inr": 2079.0
+            },
+            {
+              "tenure": 12,
+              "price": 9.79,
+              "price_inr": 1819.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 13.99,
+              "price_inr": 2599.0
+            },
+            {
+              "tenure": 6,
+              "price": 11.19,
+              "price_inr": 2079.0
+            },
+            {
+              "tenure": 12,
+              "price": 9.79,
+              "price_inr": 1819.0
+            }
+          ],
+          "features": {
+            "cpu_core": 2,
+            "ram": 4,
+            "ram_type": "DDR5",
+            "storage": 100,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 1000,
+            "moneyback": 7
+          }
+        },
+        {
+          "plan_name": "V2",
+          "type": "vps",
+          "source_url": "https://www.host.co.in/hosting/managed-vps-hosting",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 33.59,
+              "price_inr": 4399.0
+            },
+            {
+              "tenure": 6,
+              "price": 26.87,
+              "price_inr": 3519.0
+            },
+            {
+              "tenure": 12,
+              "price": 23.51,
+              "price_inr": 3079.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 33.59,
+              "price_inr": 4399.0
+            },
+            {
+              "tenure": 6,
+              "price": 26.87,
+              "price_inr": 3519.0
+            },
+            {
+              "tenure": 12,
+              "price": 23.51,
+              "price_inr": 3079.0
+            }
+          ],
+          "features": {
+            "cpu_core": 3,
+            "ram": 8,
+            "ram_type": "DDR5",
+            "storage": 200,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 2000,
+            "moneyback": 7
+          }
+        },
+        {
+          "plan_name": "V3",
+          "type": "vps",
+          "source_url": "https://www.host.co.in/hosting/managed-vps-hosting",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 13.99,
+              "price_inr": 2599.0
+            },
+            {
+              "tenure": 6,
+              "price": 13.99,
+              "price_inr": 2599.0
+            },
+            {
+              "tenure": 12,
+              "price": 13.99,
+              "price_inr": 2599.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 13.99,
+              "price_inr": 2599.0
+            },
+            {
+              "tenure": 6,
+              "price": 13.99,
+              "price_inr": 2599.0
+            },
+            {
+              "tenure": 12,
+              "price": 13.99,
+              "price_inr": 2599.0
+            }
+          ],
+          "features": {
+            "cpu_core": 4,
+            "ram": 12,
+            "ram_type": "DDR5",
+            "storage": 300,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 3000,
+            "moneyback": 7
+          }
+        },
+        {
+          "plan_name": "V4",
+          "type": "vps",
+          "source_url": "https://www.host.co.in/hosting/managed-vps-hosting",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 67.19,
+              "price_inr": 7499.0
+            },
+            {
+              "tenure": 6,
+              "price": 53.75,
+              "price_inr": 5999.0
+            },
+            {
+              "tenure": 12,
+              "price": 47.03,
+              "price_inr": 5249.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 67.19,
+              "price_inr": 7499.0
+            },
+            {
+              "tenure": 6,
+              "price": 53.75,
+              "price_inr": 5999.0
+            },
+            {
+              "tenure": 12,
+              "price": 47.03,
+              "price_inr": 5249.0
+            }
+          ],
+          "features": {
+            "cpu_core": 6,
+            "ram": 16,
+            "ram_type": "DDR5",
+            "storage": 400,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 3000,
+            "moneyback": 7
+          }
+        },
+        {
+          "plan_name": "V5",
+          "type": "vps",
+          "source_url": "https://www.host.co.in/hosting/managed-vps-hosting",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 78.39,
+              "price_inr": 8499.0
+            },
+            {
+              "tenure": 6,
+              "price": 62.71,
+              "price_inr": 6799.0
+            },
+            {
+              "tenure": 12,
+              "price": 54.87,
+              "price_inr": 5949.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 78.39,
+              "price_inr": 8499.0
+            },
+            {
+              "tenure": 6,
+              "price": 62.71,
+              "price_inr": 6799.0
+            },
+            {
+              "tenure": 12,
+              "price": 54.87,
+              "price_inr": 5949.0
+            }
+          ],
+          "features": {
+            "cpu_core": 8,
+            "ram": 24,
+            "ram_type": "DDR5",
+            "storage": 500,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 4000,
+            "moneyback": 7
+          }
+        },
+        {
+          "plan_name": "V6",
+          "type": "vps",
+          "source_url": "https://www.host.co.in/hosting/managed-vps-hosting",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 111.99,
+              "price_inr": 11699.0
+            },
+            {
+              "tenure": 6,
+              "price": 89.59,
+              "price_inr": 9359.0
+            },
+            {
+              "tenure": 12,
+              "price": 78.36,
+              "price_inr": 8189.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 111.99,
+              "price_inr": 11699.0
+            },
+            {
+              "tenure": 6,
+              "price": 89.59,
+              "price_inr": 9359.0
+            },
+            {
+              "tenure": 12,
+              "price": 78.36,
+              "price_inr": 8189.0
+            }
+          ],
+          "features": {
+            "cpu_core": 10,
+            "ram": 32,
+            "ram_type": "DDR5",
+            "storage": 600,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 5000,
+            "moneyback": 7
+          }
+        }
+      ]
+    },
+    {
+      "provider_name": "MilesWeb",
+      "plans": [
+        {
+          "plan_name": "VM1",
+          "type": "vps",
+          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_inr": 1499
+            },
+            {
+              "tenure": 12,
+              "price_inr": 899
+            },
+            {
+              "tenure": 24,
+              "price_inr": 799
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_inr": 1499
+            },
+            {
+              "tenure": 12,
+              "price_inr": 1040
+            },
+            {
+              "tenure": 24,
+              "price_inr": 975
+            }
+          ],
+          "features": {
+            "cpu_core": 1,
+            "ram": 1,
+            "storage": 25,
+            "storage_type": "SSD NVMe",
+            "bandwidth": 1000,
+            "dedicated_ip": 1,
+            "moneyback": 30
+          },
+          "notes": "Displayed as a monthly promotional rate; the captured plan section does not specify the initial billing-cycle length."
+        },
+        {
+          "plan_name": "VM2",
+          "type": "vps",
+          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_inr": 1699
+            },
+            {
+              "tenure": 12,
+              "price_inr": 999
+            },
+            {
+              "tenure": 24,
+              "price_inr": 899
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_inr": 1699
+            },
+            {
+              "tenure": 12,
+              "price_inr": 1200
+            },
+            {
+              "tenure": 24,
+              "price_inr": 1125
+            }
+          ],
+          "features": {
+            "cpu_core": 1,
+            "ram": 2,
+            "storage": 55,
+            "storage_type": "SSD NVMe",
+            "bandwidth": 2000,
+            "dedicated_ip": 1,
+            "moneyback": 30
+          },
+          "notes": "Displayed as a monthly promotional rate; the captured plan section does not specify the initial billing-cycle length."
+        },
+        {
+          "plan_name": "VM3",
+          "type": "vps",
+          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_inr": 2999
+            },
+            {
+              "tenure": 12,
+              "price_inr": 1799
+            },
+            {
+              "tenure": 24,
+              "price_inr": 1499
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_inr": 2999
+            },
+            {
+              "tenure": 12,
+              "price_inr": 2200
+            },
+            {
+              "tenure": 24,
+              "price_inr": 2062
+            }
+          ],
+          "features": {
+            "cpu_core": 2,
+            "ram": 4,
+            "storage": 80,
+            "storage_type": "SSD NVMe",
+            "bandwidth": 3000,
+            "dedicated_ip": 1,
+            "moneyback": 30
+          },
+          "notes": "Displayed as a monthly promotional rate; the captured plan section does not specify the initial billing-cycle length."
+        },
+        {
+          "plan_name": "VM4",
+          "type": "vps",
+          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_inr": 5499
+            },
+            {
+              "tenure": 12,
+              "price_inr": 3299
+            },
+            {
+              "tenure": 24,
+              "price_inr": 2799
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_inr": 5499
+            },
+            {
+              "tenure": 12,
+              "price_inr": 4120
+            },
+            {
+              "tenure": 24,
+              "price_inr": 3862
+            }
+          ],
+          "features": {
+            "cpu_core": 4,
+            "ram": 8,
+            "storage": 160,
+            "storage_type": "SSD NVMe",
+            "bandwidth": 4000,
+            "dedicated_ip": 1,
+            "moneyback": 30
+          },
+          "notes": "Displayed as a monthly promotional rate; the captured plan section does not specify the initial billing-cycle length."
+        },
+        {
+          "plan_name": "VM5",
+          "type": "vps",
+          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_inr": 9499
+            },
+            {
+              "tenure": 12,
+              "price_inr": 5799
+            },
+            {
+              "tenure": 24,
+              "price_inr": 4899
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_inr": 9499
+            },
+            {
+              "tenure": 12,
+              "price_inr": 7200
+            },
+            {
+              "tenure": 24,
+              "price_inr": 6750
+            }
+          ],
+          "features": {
+            "cpu_core": 4,
+            "ram": 12,
+            "storage": 260,
+            "storage_type": "SSD NVMe",
+            "bandwidth": 5000,
+            "dedicated_ip": 1,
+            "moneyback": 30
+          },
+          "notes": "Displayed as a monthly promotional rate; the captured plan section does not specify the initial billing-cycle length."
+        },
+        {
+          "plan_name": "VM6",
+          "type": "vps",
+          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_inr": 10499
+            },
+            {
+              "tenure": 12,
+              "price_inr": 6499
+            },
+            {
+              "tenure": 24,
+              "price_inr": 5599
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_inr": 10499
+            },
+            {
+              "tenure": 12,
+              "price_inr": 7920
+            },
+            {
+              "tenure": 24,
+              "price_inr": 7425
+            }
+          ],
+          "features": {
+            "cpu_core": 6,
+            "ram": 16,
+            "storage": 320,
+            "storage_type": "SSD NVMe",
+            "bandwidth": 5000,
+            "dedicated_ip": 1,
+            "moneyback": 30
+          },
+          "notes": "Displayed as a monthly promotional rate; the captured plan section does not specify the initial billing-cycle length."
+        },
+        {
+          "plan_name": "VM7",
+          "type": "vps",
+          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_inr": 12499
+            },
+            {
+              "tenure": 12,
+              "price_inr": 7499
+            },
+            {
+              "tenure": 24,
+              "price_inr": 6499
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_inr": 12499
+            },
+            {
+              "tenure": 12,
+              "price_inr": 9520
+            },
+            {
+              "tenure": 24,
+              "price_inr": 8925
+            }
+          ],
+          "features": {
+            "cpu_core": 8,
+            "ram": 16,
+            "storage": 350,
+            "storage_type": "SSD NVMe",
+            "bandwidth": 8000,
+            "dedicated_ip": 1,
+            "moneyback": 30
+          },
+          "notes": "Displayed as a monthly promotional rate; the captured plan section does not specify the initial billing-cycle length."
+        },
+        {
+          "plan_name": "VM8",
+          "type": "vps",
+          "source_url": "https://www.milesweb.in/hosting/vps-hosting/managed",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_inr": 18499
+            },
+            {
+              "tenure": 12,
+              "price_inr": 11499
+            },
+            {
+              "tenure": 24,
+              "price_inr": 9249
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_inr": 18499
+            },
+            {
+              "tenure": 12,
+              "price_inr": 14384
+            },
+            {
+              "tenure": 24,
+              "price_inr": 13485
+            }
+          ],
+          "features": {
+            "cpu_core": 12,
+            "ram": 24,
+            "storage": 500,
+            "storage_type": "SSD NVMe",
+            "bandwidth": 12000,
+            "dedicated_ip": 1,
+            "moneyback": 30
+          },
+          "notes": "Displayed as a monthly promotional rate; the captured plan section does not specify the initial billing-cycle length."
+        }
+      ]
+    },
+    {
+      "provider_name": "HostingRaja",
+      "plans": [
+        {
+          "plan_name": "MANAGED CPANEL 4GB",
+          "type": "vps",
+          "source_url": "https://www.hostingraja.in/server/vps-servers/linux-vps-hosting/",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 3,
+              "price": 41.4,
+              "price_inr": 3719.4,
+              "price_eur": 35.4,
+              "price_gbp": 29.86
+            },
+            {
+              "tenure": 12,
+              "price": 34.5,
+              "price_inr": 3099.5,
+              "price_eur": 29.5,
+              "price_gbp": 24.89
+            },
+            {
+              "tenure": 24,
+              "price": 41.4,
+              "price_inr": 3719.4,
+              "price_eur": 35.4,
+              "price_gbp": 29.86
+            },
+            {
+              "tenure": 36,
+              "price": 41.4,
+              "price_inr": 3719.4,
+              "price_eur": 35.4,
+              "price_gbp": 29.86
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 3,
+              "price": 69.0,
+              "price_inr": 6199.0,
+              "price_eur": 59.0,
+              "price_gbp": 49.77
+            },
+            {
+              "tenure": 12,
+              "price": 57.5,
+              "price_inr": 5165.83,
+              "price_eur": 49.17,
+              "price_gbp": 41.48
+            },
+            {
+              "tenure": 24,
+              "price": 69.0,
+              "price_inr": 6199.0,
+              "price_eur": 59.0,
+              "price_gbp": 49.77
+            },
+            {
+              "tenure": 36,
+              "price": 69.0,
+              "price_inr": 6199.0,
+              "price_eur": 59.0,
+              "price_gbp": 49.77
+            }
+          ],
+          "features": {
+            "cpanel": "cPanel",
+            "cpu_core": 2,
+            "ram": 4,
+            "storage": 100,
+            "bandwidth": true,
+            "backup": true
+          }
+        },
+        {
+          "plan_name": "MANAGED CPANEL 8GB",
+          "type": "vps",
+          "source_url": "https://www.hostingraja.in/server/vps-servers/linux-vps-hosting/",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 3,
+              "price": 59.95,
+              "price_inr": 5445.0,
+              "price_eur": 52.25,
+              "price_gbp": 43.72
+            },
+            {
+              "tenure": 12,
+              "price": 49.96,
+              "price_inr": 4537.5,
+              "price_eur": 43.54,
+              "price_gbp": 36.43
+            },
+            {
+              "tenure": 24,
+              "price": 59.95,
+              "price_inr": 5445.0,
+              "price_eur": 52.25,
+              "price_gbp": 43.72
+            },
+            {
+              "tenure": 36,
+              "price": 59.95,
+              "price_inr": 5445.0,
+              "price_eur": 52.25,
+              "price_gbp": 43.72
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 3,
+              "price": 109.0,
+              "price_inr": 9900.0,
+              "price_eur": 95.0,
+              "price_gbp": 79.49
+            },
+            {
+              "tenure": 12,
+              "price": 90.83,
+              "price_inr": 8250.0,
+              "price_eur": 79.17,
+              "price_gbp": 66.24
+            },
+            {
+              "tenure": 24,
+              "price": 109.0,
+              "price_inr": 9900.0,
+              "price_eur": 95.0,
+              "price_gbp": 79.49
+            },
+            {
+              "tenure": 36,
+              "price": 109.0,
+              "price_inr": 9900.0,
+              "price_eur": 95.0,
+              "price_gbp": 79.49
+            }
+          ],
+          "features": {
+            "cpanel": "cPanel",
+            "cpu_core": 4,
+            "ram": 8,
+            "storage": 150,
+            "bandwidth": true,
+            "backup": true
+          }
+        },
+        {
+          "plan_name": "MANAGED CPANEL 16GB",
+          "type": "vps",
+          "source_url": "https://www.hostingraja.in/server/vps-servers/linux-vps-hosting/",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 3,
+              "price": 84.5,
+              "price_inr": 7500.0,
+              "price_eur": 74.5,
+              "price_gbp": 60.22
+            },
+            {
+              "tenure": 12,
+              "price": 70.42,
+              "price_inr": 6250.0,
+              "price_eur": 62.08,
+              "price_gbp": 50.18
+            },
+            {
+              "tenure": 24,
+              "price": 84.5,
+              "price_inr": 7500.0,
+              "price_eur": 74.5,
+              "price_gbp": 60.22
+            },
+            {
+              "tenure": 36,
+              "price": 84.5,
+              "price_inr": 7500.0,
+              "price_eur": 74.5,
+              "price_gbp": 60.22
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 3,
+              "price": 169.0,
+              "price_inr": 15000.0,
+              "price_eur": 149.0,
+              "price_gbp": 120.44
+            },
+            {
+              "tenure": 12,
+              "price": 140.83,
+              "price_inr": 12500.0,
+              "price_eur": 124.17,
+              "price_gbp": 100.36
+            },
+            {
+              "tenure": 24,
+              "price": 169.0,
+              "price_inr": 15000.0,
+              "price_eur": 149.0,
+              "price_gbp": 120.44
+            },
+            {
+              "tenure": 36,
+              "price": 169.0,
+              "price_inr": 15000.0,
+              "price_eur": 149.0,
+              "price_gbp": 120.44
+            }
+          ],
+          "features": {
+            "cpanel": "cPanel",
+            "cpu_core": 8,
+            "ram": 16,
+            "storage": 300,
+            "bandwidth": true,
+            "backup": true
+          }
+        },
+        {
+          "plan_name": "MANAGED CPANEL 32GB",
+          "type": "vps",
+          "source_url": "https://www.hostingraja.in/server/vps-servers/linux-vps-hosting/",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 3,
+              "price": 136.71,
+              "price_inr": 12250.0,
+              "price_eur": 117.11,
+              "price_gbp": 98.36
+            },
+            {
+              "tenure": 12,
+              "price": 113.93,
+              "price_inr": 10208.33,
+              "price_eur": 97.59,
+              "price_gbp": 81.96
+            },
+            {
+              "tenure": 24,
+              "price": 136.71,
+              "price_inr": 12250.0,
+              "price_eur": 117.11,
+              "price_gbp": 98.36
+            },
+            {
+              "tenure": 36,
+              "price": 136.71,
+              "price_inr": 12250.0,
+              "price_eur": 117.11,
+              "price_gbp": 98.36
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 3,
+              "price": 279.0,
+              "price_inr": 25000.0,
+              "price_eur": 239.0,
+              "price_gbp": 200.73
+            },
+            {
+              "tenure": 12,
+              "price": 232.5,
+              "price_inr": 20833.33,
+              "price_eur": 199.17,
+              "price_gbp": 167.27
+            },
+            {
+              "tenure": 24,
+              "price": 279.0,
+              "price_inr": 25000.0,
+              "price_eur": 239.0,
+              "price_gbp": 200.73
+            },
+            {
+              "tenure": 36,
+              "price": 279.0,
+              "price_inr": 25000.0,
+              "price_eur": 239.0,
+              "price_gbp": 200.73
+            }
+          ],
+          "features": {
+            "cpanel": "cPanel",
+            "cpu_core": 16,
+            "ram": 32,
+            "storage": 400,
+            "bandwidth": true,
+            "backup": true
+          }
+        }
+      ]
+    },
+    {
+      "provider_name": "Cloudexter",
+      "plans": [
+        {
+          "plan_name": "Managed VPS 4GB",
+          "type": "vps",
+          "management_type": "managed",
+          "operating_system_family": "Not explicitly stated",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 23.33,
+              "price_eur": 21.16,
+              "price_gbp": 17.66,
+              "price_inr": 1999
+            },
+            {
+              "tenure": 1,
+              "price": 23.33,
+              "price_eur": 21.16,
+              "price_gbp": 17.66,
+              "price_inr": 1999
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 23.33,
+              "price_eur": 21.16,
+              "price_gbp": 17.66,
+              "price_inr": 1999
+            },
+            {
+              "tenure": 1,
+              "price": 23.33,
+              "price_eur": 21.16,
+              "price_gbp": 17.66,
+              "price_inr": 1999
+            }
+          ],
+          "features": {
+            "cpu_core": 2,
+            "ram": 4,
+            "storage": 80,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 1000,
+            "cpanel": "Configurable during setup",
+            "backup": true
+          }
+        },
+        {
+          "plan_name": "Managed VPS 8GB",
+          "type": "vps",
+          "source_url": "https://cloudexter.com/vps-hosting/",
+          "management_type": "managed",
+          "operating_system_family": "Not explicitly stated",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 43.16,
+              "price_eur": 39.15,
+              "price_gbp": 32.67,
+              "price_inr": 3699
+            },
+            {
+              "tenure": 12,
+              "price": 43.16,
+              "price_eur": 39.15,
+              "price_gbp": 32.67,
+              "price_inr": 3699
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 43.16,
+              "price_eur": 39.15,
+              "price_gbp": 32.67,
+              "price_inr": 3699
+            },
+            {
+              "tenure": 12,
+              "price": 43.16,
+              "price_eur": 39.15,
+              "price_gbp": 32.67,
+              "price_inr": 3699
+            }
+          ],
+          "features": {
+            "cpu_core": 4,
+            "ram": 8,
+            "storage": 160,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 2000,
+            "cpanel": "Configurable during setup",
+            "backup": true
+          },
+          "checkout_url": "https://my.cloudexter.com/order/product?pid=0381d780-e72d-4d81-189f-7413569926e5&currency=INR&bcm=12",
+          "notes": "Placed in ManagedLinuxVPS per the supplied grouping. The page calls the offering Managed VPS but does not explicitly identify the OS family; verify OS before relying on Linux-only compatibility."
+        },
+        {
+          "plan_name": "Managed VPS 16GB",
+          "type": "vps",
+          "source_url": "https://cloudexter.com/vps-hosting/",
+          "management_type": "managed",
+          "operating_system_family": "Not explicitly stated",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 77,
+              "price_eur": 69.85,
+              "price_gbp": 58.28,
+              "price_inr": 6599
+            },
+            {
+              "tenure": 1,
+              "price": 77,
+              "price_eur": 69.85,
+              "price_gbp": 58.28,
+              "price_inr": 6599
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 77,
+              "price_eur": 69.85,
+              "price_gbp": 58.28,
+              "price_inr": 6599
+            },
+            {
+              "tenure": 1,
+              "price": 77,
+              "price_eur": 69.85,
+              "price_gbp": 58.28,
+              "price_inr": 6599
+            }
+          ],
+          "features": {
+            "cpu_core": 6,
+            "ram": 16,
+            "storage": 320,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 4000,
+            "cpanel": "Configurable during setup",
+            "backup": true
+          },
+          "checkout_url": "https://my.cloudexter.com/order/product?pid=93e8d569-d072-4532-23da-d4e853121607&currency=INR&bcm=12",
+          "notes": "Placed in ManagedLinuxVPS per the supplied grouping. The page calls the offering Managed VPS but does not explicitly identify the OS family; verify OS before relying on Linux-only compatibility."
+        },
+        {
+          "plan_name": "Managed VPS 32GB",
+          "type": "vps",
+          "source_url": "https://cloudexter.com/vps-hosting/",
+          "management_type": "managed",
+          "operating_system_family": "Not explicitly stated",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 122.51,
+              "price_eur": 111.13,
+              "price_gbp": 92.73,
+              "price_inr": 10499
+            },
+            {
+              "tenure": 1,
+              "price": 122.51,
+              "price_eur": 111.13,
+              "price_gbp": 92.73,
+              "price_inr": 10499
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 122.51,
+              "price_eur": 111.13,
+              "price_gbp": 92.73,
+              "price_inr": 10499
+            },
+            {
+              "tenure": 1,
+              "price": 122.51,
+              "price_eur": 111.13,
+              "price_gbp": 92.73,
+              "price_inr": 10499
+            }
+          ],
+          "features": {
+            "cpu_core": 8,
+            "ram": 32,
+            "storage": 500,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 6000,
+            "cpanel": "Configurable during setup",
+            "backup": true
+          },
+          "checkout_url": "https://my.cloudexter.com/order/product?pid=5983e230-6e75-40ed-de9f-14981d210d76&currency=INR&bcm=12",
+          "notes": "Placed in ManagedLinuxVPS per the supplied grouping. The page calls the offering Managed VPS but does not explicitly identify the OS family; verify OS before relying on Linux-only compatibility."
+        },
+        {
+          "plan_name": "Managed VPS 48GB",
+          "type": "vps",
+          "source_url": "https://cloudexter.com/vps-hosting/",
+          "management_type": "managed",
+          "operating_system_family": "Not explicitly stated",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 175.02,
+              "price_eur": 158.76,
+              "price_gbp": 132.47,
+              "price_inr": 14999
+            },
+            {
+              "tenure": 12,
+              "price": 175.02,
+              "price_eur": 158.76,
+              "price_gbp": 92.73,
+              "price_inr": 14999
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 175.02,
+              "price_eur": 158.76,
+              "price_gbp": 132.47,
+              "price_inr": 14999
+            },
+            {
+              "tenure": 12,
+              "price": 175.02,
+              "price_eur": 158.76,
+              "price_gbp": 92.73,
+              "price_inr": 14999
+            }
+          ],
+          "features": {
+            "cpu_core": 12,
+            "ram": 48,
+            "storage": 750,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 8000,
+            "cpanel": "Configurable during setup",
+            "backup": true
+          }
+        }
+      ]
+    },
+    {
+      "provider_name": "VHosting Solutions",
+      "plans": [
+        {
+          "plan_name": "SSD 1",
+          "type": "vps",
+          "source_url": "https://www.vhosting.com/server-cloud-virtuali-managed-ssd-nvme-italia/",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_eur": 65.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_eur": 65.0
+            }
+          ],
+          "features": {
+            "cpu_core": 2,
+            "cpu_allocation": "100% dedicated cpu_core",
+            "ram": 8,
+            "ram_type": "DDR4 ECC vRAM",
+            "storage": 120,
+            "storage_type": "NVMe on Ceph",
+            "bandwidth": 50000
+          }
+        },
+        {
+          "plan_name": "SSD 2",
+          "type": "vps",
+          "source_url": "https://www.vhosting.com/server-cloud-virtuali-managed-ssd-nvme-italia/",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_eur": 95.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_eur": 95.0
+            }
+          ],
+          "features": {
+            "cpu_core": 4,
+            "cpu_allocation": "100% dedicated cpu_core",
+            "ram": 16,
+            "ram_type": "DDR4 ECC vRAM",
+            "storage": 240,
+            "storage_type": "NVMe on Ceph",
+            "bandwidth": 50000
+          }
+        },
+        {
+          "plan_name": "SSD 3",
+          "type": "vps",
+          "source_url": "https://www.vhosting.com/server-cloud-virtuali-managed-ssd-nvme-italia/",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_eur": 125.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_eur": 125.0
+            }
+          ],
+          "features": {
+            "cpu_core": 6,
+            "cpu_allocation": "100% dedicated cpu_core",
+            "ram": 24,
+            "ram_type": "DDR4 ECC vRAM",
+            "storage": 360,
+            "storage_type": "NVMe on Ceph",
+            "bandwidth": 50000
+          }
+        },
+        {
+          "plan_name": "SSD 4",
+          "type": "vps",
+          "source_url": "https://www.vhosting.com/server-cloud-virtuali-managed-ssd-nvme-italia/",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_eur": 155.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_eur": 155.0
+            }
+          ],
+          "features": {
+            "cpu_core": 8,
+            "cpu_allocation": "100% dedicated cpu_core",
+            "ram": 32,
+            "ram_type": "DDR4 ECC vRAM",
+            "storage": 480,
+            "storage_type": "NVMe on Ceph",
+            "bandwidth": 50000
+          }
+        },
+        {
+          "plan_name": "SSD 5",
+          "type": "vps",
+          "source_url": "https://www.vhosting.com/server-cloud-virtuali-managed-ssd-nvme-italia/",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_eur": 215.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_eur": 215.0
+            }
+          ],
+          "features": {
+            "cpu_core": 12,
+            "cpu_allocation": "100% dedicated cpu_core",
+            "ram": 48,
+            "ram_type": "DDR4 ECC vRAM",
+            "storage": 720,
+            "storage_type": "NVMe on Ceph",
+            "bandwidth": 50000
+          }
+        },
+        {
+          "plan_name": "SSD 6",
+          "type": "vps",
+          "source_url": "https://www.vhosting.com/server-cloud-virtuali-managed-ssd-nvme-italia/",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_eur": 275.0
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_eur": 275.0
+            }
+          ],
+          "features": {
+            "cpu_core": 16,
+            "cpu_allocation": "100% dedicated cpu_core",
+            "ram": 64,
+            "ram_type": "DDR4 ECC vRAM",
+            "storage": 960,
+            "storage_type": "NVMe on Ceph",
+            "bandwidth": 50000
+          }
+        }
+      ]
+    },
+    {
+      "provider_name": "Doteasy",
+      "plans": [
+        {
+          "plan_name": "Linux Lite",
+          "type": "vps",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 33.98,
+              "price_eur": 30.97,
+              "price_gbp": 25.84,
+              "price_inr": 3175.75
+            },
+            {
+              "tenure": 12,
+              "price": 29.12,
+              "price_eur": 26.54,
+              "price_gbp": 22.15,
+              "price_inr": 2722.07
+            },
+            {
+              "tenure": 24,
+              "price": 29.12,
+              "price_eur": 26.54,
+              "price_gbp": 22.15,
+              "price_inr": 2722.07
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 48.54,
+              "price_eur": 44.24,
+              "price_gbp": 36.92,
+              "price_inr": 4536.78
+            },
+            {
+              "tenure": 12,
+              "price": 48.54,
+              "price_eur": 44.24,
+              "price_gbp": 36.92,
+              "price_inr": 4536.78
+            },
+            {
+              "tenure": 24,
+              "price": 48.54,
+              "price_eur": 44.24,
+              "price_gbp": 36.92,
+              "price_inr": 4536.78
+            }
+          ],
+          "features": {
+            "cpanel": "cPanel",
+            "cpu_core": 2,
+            "ram": 4,
+            "ram_type": "DDR4",
+            "storage": 80,
+            "storage_type": "NVMe"
+          }
+        },
+        {
+          "plan_name": "Linux Standard",
+          "type": "vps",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 62.18,
+              "price_eur": 56.68,
+              "price_gbp": 47.3,
+              "price_inr": 5812.22
+            },
+            {
+              "tenure": 12,
+              "price": 53.3,
+              "price_eur": 48.58,
+              "price_gbp": 40.54,
+              "price_inr": 4981.9
+            },
+            {
+              "tenure": 24,
+              "price": 53.3,
+              "price_eur": 48.58,
+              "price_gbp": 40.54,
+              "price_inr": 4981.9
+            },
+            {
+              "tenure": 36,
+              "price": 62.18,
+              "price_eur": 56.68,
+              "price_gbp": 47.3,
+              "price_inr": 5812.22
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 88.83,
+              "price_eur": 80.97,
+              "price_gbp": 67.57,
+              "price_inr": 8303.17
+            },
+            {
+              "tenure": 12,
+              "price": 88.83,
+              "price_eur": 80.97,
+              "price_gbp": 67.57,
+              "price_inr": 8303.17
+            },
+            {
+              "tenure": 24,
+              "price": 88.83,
+              "price_eur": 80.97,
+              "price_gbp": 67.57,
+              "price_inr": 8303.17
+            },
+            {
+              "tenure": 36,
+              "price": 88.83,
+              "price_eur": 80.97,
+              "price_gbp": 67.57,
+              "price_inr": 8303.17
+            }
+          ],
+          "features": {
+            "cpanel": "cPanel",
+            "cpu_core": 4,
+            "ram": 8,
+            "storage": 160,
+            "storage_type": "NVMe"
+          }
+        },
+        {
+          "plan_name": "Linux Advanced",
+          "type": "vps",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 108.34,
+              "price_eur": 98.74,
+              "price_gbp": 82.41,
+              "price_inr": 10126.45
+            },
+            {
+              "tenure": 12,
+              "price": 92.86,
+              "price_eur": 84.64,
+              "price_gbp": 70.64,
+              "price_inr": 8679.81
+            },
+            {
+              "tenure": 24,
+              "price": 92.86,
+              "price_eur": 84.64,
+              "price_gbp": 70.64,
+              "price_inr": 8679.81
+            },
+            {
+              "tenure": 36,
+              "price": 108.34,
+              "price_eur": 98.74,
+              "price_gbp": 82.41,
+              "price_inr": 10126.45
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 154.77,
+              "price_eur": 141.06,
+              "price_gbp": 117.73,
+              "price_inr": 14466.35
+            },
+            {
+              "tenure": 12,
+              "price": 154.77,
+              "price_eur": 141.06,
+              "price_gbp": 117.73,
+              "price_inr": 14466.35
+            },
+            {
+              "tenure": 24,
+              "price": 154.77,
+              "price_eur": 141.06,
+              "price_gbp": 117.73,
+              "price_inr": 14466.35
+            },
+            {
+              "tenure": 36,
+              "price": 154.77,
+              "price_eur": 141.06,
+              "price_gbp": 117.73,
+              "price_inr": 14466.35
+            }
+          ],
+          "features": {
+            "cpanel": "cPanel",
+            "cpu_core": 8,
+            "ram": 16,
+            "storage": 320,
+            "storage_type": "NVMe"
+          }
+        },
+        {
+          "plan_name": "Linux Pro",
+          "type": "vps",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 172.45,
+              "price_eur": 157.17,
+              "price_gbp": 131.18,
+              "price_inr": 16118.42
+            },
+            {
+              "tenure": 12,
+              "price": 147.81,
+              "price_eur": 134.72,
+              "price_gbp": 112.44,
+              "price_inr": 13815.79
+            },
+            {
+              "tenure": 24,
+              "price": 147.81,
+              "price_eur": 134.72,
+              "price_gbp": 112.44,
+              "price_inr": 13815.79
+            },
+            {
+              "tenure": 36,
+              "price": 172.45,
+              "price_eur": 157.17,
+              "price_gbp": 131.18,
+              "price_inr": 16118.42
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 246.36,
+              "price_eur": 224.53,
+              "price_gbp": 187.4,
+              "price_inr": 23026.32
+            },
+            {
+              "tenure": 12,
+              "price": 246.36,
+              "price_eur": 224.53,
+              "price_gbp": 187.4,
+              "price_inr": 23026.32
+            },
+            {
+              "tenure": 24,
+              "price": 246.36,
+              "price_eur": 224.53,
+              "price_gbp": 187.4,
+              "price_inr": 23026.32
+            },
+            {
+              "tenure": 36,
+              "price": 246.36,
+              "price_eur": 224.53,
+              "price_gbp": 187.4,
+              "price_inr": 23026.32
+            }
+          ],
+          "features": {
+            "cpanel": "cPanel",
+            "cpu_core": 16,
+            "ram": 32,
+            "storage": 640,
+            "storage_type": "NVMe"
+          }
+        },
+        {
+          "plan_name": "Linux Premium",
+          "type": "vps",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 351.95,
+              "price_eur": 320.78,
+              "price_gbp": 267.72,
+              "price_inr": 32895.96
+            },
+            {
+              "tenure": 12,
+              "price": 301.67,
+              "price_eur": 274.95,
+              "price_gbp": 229.47,
+              "price_inr": 28196.54
+            },
+            {
+              "tenure": 24,
+              "price": 301.67,
+              "price_eur": 274.95,
+              "price_gbp": 229.47,
+              "price_inr": 28196.54
+            },
+            {
+              "tenure": 36,
+              "price": 351.95,
+              "price_eur": 320.78,
+              "price_gbp": 267.72,
+              "price_inr": 32895.96
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 502.79,
+              "price_eur": 458.25,
+              "price_gbp": 382.45,
+              "price_inr": 46994.23
+            },
+            {
+              "tenure": 12,
+              "price": 502.79,
+              "price_eur": 458.25,
+              "price_gbp": 382.45,
+              "price_inr": 46994.23
+            },
+            {
+              "tenure": 24,
+              "price": 502.79,
+              "price_eur": 458.25,
+              "price_gbp": 382.45,
+              "price_inr": 46994.23
+            },
+            {
+              "tenure": 36,
+              "price": 502.79,
+              "price_eur": 458.25,
+              "price_gbp": 382.45,
+              "price_inr": 46994.23
+            }
+          ],
+          "features": {
+            "cpanel": "cPanel",
+            "cpu_core": 32,
+            "ram": 64,
+            "storage": 960,
+            "storage_type": "NVMe"
+          }
+        },
+        {
+          "plan_name": "Linux Ultimate",
+          "type": "vps",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 736.6,
+              "price_eur": 671.34,
+              "price_gbp": 560.31,
+              "price_inr": 68847.83
+            },
+            {
+              "tenure": 12,
+              "price": 631.37,
+              "price_eur": 575.44,
+              "price_gbp": 480.26,
+              "price_inr": 59012.42
+            },
+            {
+              "tenure": 24,
+              "price": 631.37,
+              "price_eur": 575.44,
+              "price_gbp": 480.26,
+              "price_inr": 59012.42
+            },
+            {
+              "tenure": 36,
+              "price": 736.6,
+              "price_eur": 671.34,
+              "price_gbp": 560.31,
+              "price_inr": 68847.83
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 1052.28,
+              "price_eur": 959.06,
+              "price_gbp": 800.44,
+              "price_inr": 98354.04
+            },
+            {
+              "tenure": 12,
+              "price": 1052.28,
+              "price_eur": 959.06,
+              "price_gbp": 800.44,
+              "price_inr": 98354.04
+            },
+            {
+              "tenure": 24,
+              "price": 1052.28,
+              "price_eur": 959.06,
+              "price_gbp": 800.44,
+              "price_inr": 98354.04
+            },
+            {
+              "tenure": 36,
+              "price": 1052.28,
+              "price_eur": 959.06,
+              "price_gbp": 800.44,
+              "price_inr": 98354.04
+            }
+          ],
+          "features": {
+            "cpanel": "cPanel",
+            "cpu_core": 64,
+            "ram": 128,
+            "storage": 960,
+            "storage_type": "NVMe"
+          }
+        }
+      ]
+    }
+  ]

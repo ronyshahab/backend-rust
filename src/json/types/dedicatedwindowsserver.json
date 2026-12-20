@@ -1,571 +1,2604 @@
-[
-      {
-    "provider_name": "MochaHost",
-    "plans": [
-                    {
-        "plan_name": "Frappe Windows I",
-        "prices": [
-          {
-            "tenure": 1,
-            "price":43.13,
-            "price_inr":4230.30,
-            "price_eur":41.40,
-            "price_gbp":36.66
-          },{
-            "tenure": 12,
-            "price":43.13,
-            "price_inr":4230.30,
-            "price_eur":41.40,
-            "price_gbp":36.66
-          }, {
-            "tenure": 24,
-            "price": 71.25,
-            "price_inr":7071.70,
-            "price_eur":68.40,
-            "price_gbp":60.56
-          }, {
-            "tenure": 36,
-            "price": 71.25,
-            "price_inr":7071.70,
-            "price_eur":68.40,
-            "price_gbp":60.56
-          }
-        ],
-        "type":"dedicatedwindowsserver",
-        "renewal_price": [
-          {
-            "tenure": 1,
-            "price": 71.25,
-            "price_inr": 7071.70,
-            "price_eur":68.40,
-            "price_gbp":60.56
-          },{
-            "tenure": 12,
-            "price": 71.25,
-            "price_inr": 7071.70,
-            "price_eur":68.40,
-            "price_gbp":60.56
-          }, {
-            "tenure": 24,
-            "price": 71.25,
-            "price_inr": 7071.70,
-            "price_eur":68.40,
-            "price_gbp":60.56
-          }, {
-            "tenure": 36,
-            "price": 71.25,
-            "price_inr": 7071.70,
-            "price_eur":68.40,
-            "price_gbp":60.56
-          }
-        ],
-        "features": {
-          "os":"windows2022",
-          "domain":10,
-          "storage": 80,
-          "cpu": 2,
-          "ram": 4
-        }
-      },
+  [
+    {
+      "provider_name": "MochaHost",
+      "plans": [
+        {
+          "plan_name": "Frappe Windows I",
+          "prices": [
             {
-        "plan_name": "Frappe Windows II",
-        "prices": [
-          {
-            "tenure": 1,
-            "price": 68.13,
-            "price_inr":6761.63,
-            "price_eur":65.40,
-            "price_gbp":57.91
-          },{
-            "tenure": 12,
-            "price": 68.13,
-            "price_inr":6761.63,
-            "price_eur":65.40,
-            "price_gbp":57.91
-          }, {
-            "tenure": 24,
-            "price": 121.25,
-            "price_inr":12034.46,
-            "price_eur":116.40,
-            "price_gbp":103.06
-          }, {
-            "tenure": 36,
-            "price": 121.25,
-            "price_inr":12034.46,
-            "price_eur":116.40,
-            "price_gbp":103.06
-          }
-        ],
-        "type":"dedicatedwindowsserver",
-        "renewal_price": [
-          {
-            "tenure": 1,
-            "price": 121.25,
-            "price_inr": 12034.46,
-            "price_eur":116.40,
-            "price_gbp":103.06
-          },{
-            "tenure": 12,
-            "price": 121.25,
-            "price_inr": 12034.46,
-            "price_eur":116.40,
-            "price_gbp":103.06
-          }, {
-            "tenure": 24,
-            "price": 121.25,
-            "price_inr": 12034.46,
-            "price_eur":116.40,
-            "price_gbp":103.06
-          }, {
-            "tenure": 36,
-            "price": 121.25,
-            "price_inr": 12034.46,
-            "price_eur":116.40,
-            "price_gbp":103.06
-          }
-        ],
-        "features": {
-          "os":"windows2022",
-          "domain":10,
-          "storage": 160,
-          "cpu": 4,
-          "ram": 8
-        }
-      },
+              "tenure": 1,
+              "price": 43.13,
+              "price_inr": 4230.3,
+              "price_eur": 41.4,
+              "price_gbp": 36.66
+            },
             {
-        "plan_name": "Frappe Windows III",
-        "prices": [
-          {
-            "tenure": 1,
-            "price": 111.88,
-            "price_inr":11103.96,
-            "price_eur":107.40,
-            "price_gbp":95.10
-          },{
-            "tenure": 12,
-            "price": 111.88,
-            "price_inr":11103.96,
-            "price_eur":107.40,
-            "price_gbp":95.10
-          }, {
-            "tenure": 24,
-            "price": 208.75,
-            "price_inr":20719.11,
-            "price_eur":200.40,
-            "price_gbp":177.44
-          }, {
-            "tenure": 36,
-            "price": 208.75,
-            "price_inr":20719.11,
-            "price_eur":200.40,
-            "price_gbp":177.44
-          }
-        ],
-        "type":"dedicatedwindowsserver",
-        "renewal_price": [
-          {
-            "tenure": 1,
-            "price": 208.75,
-            "price_inr": 20719.11,
-            "price_eur":200.40,
-            "price_gbp":177.44
-          },{
-            "tenure": 12,
-            "price": 208.75,
-            "price_inr": 20719.11,
-            "price_eur":200.40,
-            "price_gbp":177.44
-          }, {
-            "tenure": 24,
-            "price": 208.75,
-            "price_inr": 20719.11,
-            "price_eur":200.40,
-            "price_gbp":177.44
-          }, {
-            "tenure": 36,
-            "price": 208.75,
-            "price_inr": 20719.11,
-            "price_eur":200.40,
-            "price_gbp":177.44
-          }
-        ],
-        "features": {
-          "os":"windows2022",
-          "domain":10,
-          "storage": 320,
-          "cpu": 8,
-          "ram": 16
-        }
-      },
+              "tenure": 12,
+              "price": 43.13,
+              "price_inr": 4230.3,
+              "price_eur": 41.4,
+              "price_gbp": 36.66
+            },
             {
-        "plan_name": "Frappe Windows IV",
-        "prices": [
-          {
-            "tenure": 1,
-            "price": 180.63,
-            "price_inr":17927.62,
-            "price_eur":173.40,
-            "price_gbp":153.53
-          },{
-            "tenure": 12,
-            "price": 180.63,
-            "price_inr":17927.62,
-            "price_eur":173.40,
-            "price_gbp":153.53
-          }, {
-            "tenure": 24,
-            "price": 346.25,
-            "price_inr":34366.44,
-            "price_eur":332.40,
-            "price_gbp":294.31
-          }, {
-            "tenure": 36,
-            "price": 346.25,
-            "price_inr":34366.44,
-            "price_eur":332.40,
-            "price_gbp":294.31
+              "tenure": 24,
+              "price": 71.25,
+              "price_inr": 7071.7,
+              "price_eur": 68.4,
+              "price_gbp": 60.56
+            },
+            {
+              "tenure": 36,
+              "price": 71.25,
+              "price_inr": 7071.7,
+              "price_eur": 68.4,
+              "price_gbp": 60.56
+            }
+          ],
+          "type": "dedicatedwindowsserver",
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 71.25,
+              "price_inr": 7071.7,
+              "price_eur": 68.4,
+              "price_gbp": 60.56
+            },
+            {
+              "tenure": 12,
+              "price": 71.25,
+              "price_inr": 7071.7,
+              "price_eur": 68.4,
+              "price_gbp": 60.56
+            },
+            {
+              "tenure": 24,
+              "price": 71.25,
+              "price_inr": 7071.7,
+              "price_eur": 68.4,
+              "price_gbp": 60.56
+            },
+            {
+              "tenure": 36,
+              "price": 71.25,
+              "price_inr": 7071.7,
+              "price_eur": 68.4,
+              "price_gbp": 60.56
+            }
+          ],
+          "features": {
+            "storage": 80,
+            "cpu_core": 2,
+            "ram": 4
           }
-        ],
-        "type":"dedicatedwindowsserver",
-        "renewal_price": [
-          {
-            "tenure": 1,
-            "price": 346.25,
-            "price_inr": 34366.44,
-            "price_eur":332.40,
-            "price_gbp":294.31
-          },{
-            "tenure": 12,
-            "price": 346.25,
-            "price_inr": 34366.44,
-            "price_eur":332.40,
-            "price_gbp":294.31
-          }, {
-            "tenure": 24,
-            "price": 346.25,
-            "price_inr": 34366.44,
-            "price_eur":332.40,
-            "price_gbp":294.31
-          }, {
-            "tenure": 36,
-            "price": 346.25,
-            "price_inr": 34366.44,
-            "price_eur":332.40,
-            "price_gbp":294.31
+        },
+        {
+          "plan_name": "Frappe Windows II",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 68.13,
+              "price_inr": 6761.63,
+              "price_eur": 65.4,
+              "price_gbp": 57.91
+            },
+            {
+              "tenure": 12,
+              "price": 68.13,
+              "price_inr": 6761.63,
+              "price_eur": 65.4,
+              "price_gbp": 57.91
+            },
+            {
+              "tenure": 24,
+              "price": 121.25,
+              "price_inr": 12034.46,
+              "price_eur": 116.4,
+              "price_gbp": 103.06
+            },
+            {
+              "tenure": 36,
+              "price": 121.25,
+              "price_inr": 12034.46,
+              "price_eur": 116.4,
+              "price_gbp": 103.06
+            }
+          ],
+          "type": "dedicatedwindowsserver",
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 121.25,
+              "price_inr": 12034.46,
+              "price_eur": 116.4,
+              "price_gbp": 103.06
+            },
+            {
+              "tenure": 12,
+              "price": 121.25,
+              "price_inr": 12034.46,
+              "price_eur": 116.4,
+              "price_gbp": 103.06
+            },
+            {
+              "tenure": 24,
+              "price": 121.25,
+              "price_inr": 12034.46,
+              "price_eur": 116.4,
+              "price_gbp": 103.06
+            },
+            {
+              "tenure": 36,
+              "price": 121.25,
+              "price_inr": 12034.46,
+              "price_eur": 116.4,
+              "price_gbp": 103.06
+            }
+          ],
+          "features": {
+            "storage": 160,
+            "cpu_core": 4,
+            "ram": 8
           }
-        ],
-        "features": {
-          "os":"windows2022",
-          "domain":10,
-          "storage": 640,
-          "cpu": 16,
-          "ram": 32
+        },
+        {
+          "plan_name": "Frappe Windows III",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 111.88,
+              "price_inr": 11103.96,
+              "price_eur": 107.4,
+              "price_gbp": 95.1
+            },
+            {
+              "tenure": 12,
+              "price": 111.88,
+              "price_inr": 11103.96,
+              "price_eur": 107.4,
+              "price_gbp": 95.1
+            },
+            {
+              "tenure": 24,
+              "price": 208.75,
+              "price_inr": 20719.11,
+              "price_eur": 200.4,
+              "price_gbp": 177.44
+            },
+            {
+              "tenure": 36,
+              "price": 208.75,
+              "price_inr": 20719.11,
+              "price_eur": 200.4,
+              "price_gbp": 177.44
+            }
+          ],
+          "type": "dedicatedwindowsserver",
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 208.75,
+              "price_inr": 20719.11,
+              "price_eur": 200.4,
+              "price_gbp": 177.44
+            },
+            {
+              "tenure": 12,
+              "price": 208.75,
+              "price_inr": 20719.11,
+              "price_eur": 200.4,
+              "price_gbp": 177.44
+            },
+            {
+              "tenure": 24,
+              "price": 208.75,
+              "price_inr": 20719.11,
+              "price_eur": 200.4,
+              "price_gbp": 177.44
+            },
+            {
+              "tenure": 36,
+              "price": 208.75,
+              "price_inr": 20719.11,
+              "price_eur": 200.4,
+              "price_gbp": 177.44
+            }
+          ],
+          "features": {
+            "storage": 320,
+            "cpu_core": 8,
+            "ram": 16
+          }
+        },
+        {
+          "plan_name": "Frappe Windows IV",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 180.63,
+              "price_inr": 17927.62,
+              "price_eur": 173.4,
+              "price_gbp": 153.53
+            },
+            {
+              "tenure": 12,
+              "price": 180.63,
+              "price_inr": 17927.62,
+              "price_eur": 173.4,
+              "price_gbp": 153.53
+            },
+            {
+              "tenure": 24,
+              "price": 346.25,
+              "price_inr": 34366.44,
+              "price_eur": 332.4,
+              "price_gbp": 294.31
+            },
+            {
+              "tenure": 36,
+              "price": 346.25,
+              "price_inr": 34366.44,
+              "price_eur": 332.4,
+              "price_gbp": 294.31
+            }
+          ],
+          "type": "dedicatedwindowsserver",
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 346.25,
+              "price_inr": 34366.44,
+              "price_eur": 332.4,
+              "price_gbp": 294.31
+            },
+            {
+              "tenure": 12,
+              "price": 346.25,
+              "price_inr": 34366.44,
+              "price_eur": 332.4,
+              "price_gbp": 294.31
+            },
+            {
+              "tenure": 24,
+              "price": 346.25,
+              "price_inr": 34366.44,
+              "price_eur": 332.4,
+              "price_gbp": 294.31
+            },
+            {
+              "tenure": 36,
+              "price": 346.25,
+              "price_inr": 34366.44,
+              "price_eur": 332.4,
+              "price_gbp": 294.31
+            }
+          ],
+          "features": {
+            "storage": 640,
+            "cpu_core": 16,
+            "ram": 32
+          }
         }
-      }
-    ]
-},
-
-{
-    "provider_name": "TMDHosting",
-    "plans": [
-          {
-      "plan_name": "Windows Starter",
-      "type": "vps",
-      "prices": [
-        {
-          "tenure": 1,
-          "price": 124.99,
-          "price_inr": 12490.67,
-          "price_eur": 117.95,
-          "price_gbp": 98.63
-        },
-        {
-          "tenure": 12,
-          "price": 112.49,
-          "price_inr": 11241.61,
-          "price_eur": 106.16,
-          "price_gbp": 88.77
-        },
-        {
-          "tenure": 24,
-          "price": 106.24,
-          "price_inr": 10617.07,
-          "price_eur": 100.26,
-          "price_gbp": 83.84
-        },
-        {
-          "tenure": 36,
-          "price": 99.99,
-          "price_inr": 9992.54 ,
-          "price_eur": 94.36,
-          "price_gbp": 78.91
-        }
-      ],
-      "renewal_price": [
-         {
-          "tenure": 1,
-          "price": 124.99,
-          "price_inr": 12490.67,
-          "price_eur": 117.95,
-          "price_gbp": 98.63
-        },
-        {
-          "tenure": 12,
-          "price": 124.99,
-          "price_inr": 12490.67,
-          "price_eur": 117.95,
-          "price_gbp": 98.63
-        },
-        {
-          "tenure": 24,
-          "price": 124.99,
-          "price_inr": 12490.67,
-          "price_eur": 117.95,
-          "price_gbp": 98.63
-        },
-        {
-          "tenure": 36,
-          "price": 124.99,
-          "price_inr": 12490.67,
-          "price_eur": 117.95,
-          "price_gbp": 98.63
-        }
-      ],
-      "features": {
-        "cpu_cores": 2,
-        "ram_gb": 4,
-        "storage_gb": 128,
-        "storage_type": "NVMe SSD",
-        "bandwidth_gb": 3000,
-        "operating_system": "Windows",
-        "virtualization": "VPS"
-      }
+      ]
     },
     {
-      "plan_name": "Windows The Original",
-      "type": "vps",
-      "prices": [
+      "provider_name": "TMDHosting",
+      "plans": [
         {
-          "tenure": 1,
-          "price": 187.49,
-          "price_inr": 18736.51,
-          "price_eur": 176.93,
-          "price_gbp": 147.95
+          "plan_name": "Windows Starter",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 124.99,
+              "price_inr": 12490.67,
+              "price_eur": 117.95,
+              "price_gbp": 98.63
+            },
+            {
+              "tenure": 12,
+              "price": 112.49,
+              "price_inr": 11241.61,
+              "price_eur": 106.16,
+              "price_gbp": 88.77
+            },
+            {
+              "tenure": 24,
+              "price": 106.24,
+              "price_inr": 10617.07,
+              "price_eur": 100.26,
+              "price_gbp": 83.84
+            },
+            {
+              "tenure": 36,
+              "price": 99.99,
+              "price_inr": 9992.54,
+              "price_eur": 94.36,
+              "price_gbp": 78.91
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 124.99,
+              "price_inr": 12490.67,
+              "price_eur": 117.95,
+              "price_gbp": 98.63
+            },
+            {
+              "tenure": 12,
+              "price": 124.99,
+              "price_inr": 12490.67,
+              "price_eur": 117.95,
+              "price_gbp": 98.63
+            },
+            {
+              "tenure": 24,
+              "price": 124.99,
+              "price_inr": 12490.67,
+              "price_eur": 117.95,
+              "price_gbp": 98.63
+            },
+            {
+              "tenure": 36,
+              "price": 124.99,
+              "price_inr": 12490.67,
+              "price_eur": 117.95,
+              "price_gbp": 98.63
+            }
+          ],
+          "features": {
+            "cpu_core": 2,
+            "ram": 4,
+            "storage": 128,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 3000
+          }
         },
         {
-          "tenure": 12,
-          "price": 168.74,
-          "price_inr": 16862.64,
-          "price_eur": 159.24,
-          "price_gbp": 133.16
+          "plan_name": "Windows The Original",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 187.49,
+              "price_inr": 18736.51,
+              "price_eur": 176.93,
+              "price_gbp": 147.95
+            },
+            {
+              "tenure": 12,
+              "price": 168.74,
+              "price_inr": 16862.64,
+              "price_eur": 159.24,
+              "price_gbp": 133.16
+            },
+            {
+              "tenure": 24,
+              "price": 159.37,
+              "price_inr": 15926.64,
+              "price_eur": 150.39,
+              "price_gbp": 125.76
+            },
+            {
+              "tenure": 36,
+              "price": 149.99,
+              "price_inr": 14898.64,
+              "price_eur": 141.55,
+              "price_gbp": 118.36
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 187.49,
+              "price_inr": 18736.51,
+              "price_eur": 176.93,
+              "price_gbp": 147.95
+            },
+            {
+              "tenure": 12,
+              "price": 187.49,
+              "price_inr": 18736.51,
+              "price_eur": 176.93,
+              "price_gbp": 147.95
+            },
+            {
+              "tenure": 24,
+              "price": 187.49,
+              "price_inr": 18736.51,
+              "price_eur": 176.93,
+              "price_gbp": 147.95
+            },
+            {
+              "tenure": 36,
+              "price": 187.49,
+              "price_inr": 18736.51,
+              "price_eur": 176.93,
+              "price_gbp": 147.95
+            }
+          ],
+          "features": {
+            "cpu_core": 3,
+            "ram": 8,
+            "storage": 256,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 4000
+          }
         },
         {
-          "tenure": 24,
-          "price": 159.37,
-          "price_inr": 15926.64,
-          "price_eur": 150.39,
-          "price_gbp": 125.76
+          "plan_name": "Windows Smart",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 274.99,
+              "price_inr": 27480.68,
+              "price_eur": 259.5,
+              "price_gbp": 217.0
+            },
+            {
+              "tenure": 12,
+              "price": 247.99,
+              "price_inr": 24732.61,
+              "price_eur": 233.55,
+              "price_gbp": 195.3
+            },
+            {
+              "tenure": 24,
+              "price": 233.74,
+              "price_inr": 23358.58,
+              "price_eur": 220.55,
+              "price_gbp": 184.45
+            },
+            {
+              "tenure": 36,
+              "price": 219.99,
+              "price_inr": 21984.54,
+              "price_eur": 207.55,
+              "price_gbp": 173.6
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 274.99,
+              "price_inr": 27480.68,
+              "price_eur": 259.5,
+              "price_gbp": 217.0
+            },
+            {
+              "tenure": 12,
+              "price": 274.99,
+              "price_inr": 27480.68,
+              "price_eur": 259.5,
+              "price_gbp": 217.0
+            },
+            {
+              "tenure": 24,
+              "price": 274.99,
+              "price_inr": 27480.68,
+              "price_eur": 259.5,
+              "price_gbp": 217.0
+            },
+            {
+              "tenure": 36,
+              "price": 274.99,
+              "price_inr": 27480.68,
+              "price_eur": 259.5,
+              "price_gbp": 217.0
+            }
+          ],
+          "features": {
+            "cpu_core": 4,
+            "ram": 16,
+            "storage": 384,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 5000
+          }
         },
         {
-          "tenure": 36,
-          "price": 149.99,
-          "price_inr": 14898.64,
-          "price_eur": 141.55,
-          "price_gbp": 118.36
+          "plan_name": "Windows Super Powerful",
+          "type": "vps",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 374.99,
+              "price_inr": 37474.02,
+              "price_eur": 353.87,
+              "price_gbp": 295.91
+            },
+            {
+              "tenure": 12,
+              "price": 337.49,
+              "price_inr": 33726.62,
+              "price_eur": 318.49,
+              "price_gbp": 266.32
+            },
+            {
+              "tenure": 24,
+              "price": 318.74,
+              "price_inr": 31852.91,
+              "price_eur": 300.79,
+              "price_gbp": 251.53
+            },
+            {
+              "tenure": 36,
+              "price": 299.99,
+              "price_inr": 29979.21,
+              "price_eur": 283.1,
+              "price_gbp": 236.73
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 374.99,
+              "price_inr": 37474.02,
+              "price_eur": 353.87,
+              "price_gbp": 295.91
+            },
+            {
+              "tenure": 12,
+              "price": 374.99,
+              "price_inr": 37474.02,
+              "price_eur": 353.87,
+              "price_gbp": 295.91
+            },
+            {
+              "tenure": 24,
+              "price": 374.99,
+              "price_inr": 37474.02,
+              "price_eur": 353.87,
+              "price_gbp": 295.91
+            },
+            {
+              "tenure": 36,
+              "price": 374.99,
+              "price_inr": 37474.02,
+              "price_eur": 353.87,
+              "price_gbp": 295.91
+            }
+          ],
+          "features": {
+            "cpu_core": 6,
+            "ram": 24,
+            "storage": 448,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 6000
+          }
         }
-      ],
-      "renewal_price": [
-        {
-          "tenure": 1,
-          "price": 187.49,
-          "price_inr": 18736.51,
-          "price_eur": 176.93,
-          "price_gbp": 147.95
-        },
-        {
-          "tenure": 12,
-          "price": 187.49,
-          "price_inr": 18736.51,
-          "price_eur": 176.93,
-          "price_gbp": 147.95
-        },
-        {
-          "tenure": 24,
-          "price": 187.49,
-          "price_inr": 18736.51,
-          "price_eur": 176.93,
-          "price_gbp": 147.95
-        },
-        {
-          "tenure": 36,
-          "price": 187.49,
-          "price_inr": 18736.51,
-          "price_eur": 176.93,
-          "price_gbp": 147.95
-        }
-      ],
-      "features": {
-        "cpu_cores": 3,
-        "ram_gb": 8,
-        "storage_gb": 256,
-        "storage_type": "NVMe SSD",
-        "bandwidth_gb": 4000,
-        "operating_system": "Windows",
-        "virtualization": "VPS"
-      }
+      ]
     },
     {
-      "plan_name": "Windows Smart",
-      "type": "vps",
-      "prices": [
+      "provider_name": "eukhost",
+      "plans": [
         {
-          "tenure": 1,
-          "price": 274.99,
-          "price_inr": 27480.68,
-          "price_eur": 259.50,
-          "price_gbp": 217.00
+          "plan_name": "Professional 1220 4 Core",
+          "type": "dedicated_server",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_gbp": 131.34
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 128.6667
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 125.9933
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 120.6483
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_gbp": 131.34
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 128.6667
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 125.9933
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 120.6483
+            }
+          ],
+          "features": {
+            "cpu_model": "Intel Xeon E3-1220v5",
+            "cpu_core": 4,
+            "cpu_threads": 4,
+            "cpu_base_frequency_ghz": 3.0,
+            "cpu_turbo_frequency_ghz": 3.5,
+            "ram": 8,
+            "ram_type": "DDR4 ECC",
+            "storage": 240,
+            "storage_type": "SSD",
+            "storage_configuration": "2 x 240GB SSD RAID 1",
+            "bandwidth": 10240,
+            "dedicated_ip": true
+          }
         },
         {
-          "tenure": 12,
-          "price": 247.99,
-          "price_inr": 24732.61,
-          "price_eur": 233.55,
-          "price_gbp": 195.30
+          "plan_name": "Professional 2236 6 Core",
+          "type": "dedicated_server",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_gbp": 172.84
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 168.9233
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 165.0117
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 157.1883
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_gbp": 172.84
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 168.9233
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 165.0117
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 157.1883
+            }
+          ],
+          "features": {
+            "cpu_model": "Intel Xeon E-2236",
+            "cpu_core": 6,
+            "cpu_threads": 12,
+            "cpu_base_frequency_ghz": 3.4,
+            "cpu_turbo_frequency_ghz": 4.8,
+            "ram": 32,
+            "ram_type": "DDR4 ECC",
+            "storage": 960,
+            "storage_type": "SSD",
+            "storage_configuration": "2 x 960GB SSD RAID 1",
+            "bandwidth": 10240,
+            "dedicated_ip": true
+          }
         },
         {
-          "tenure": 24,
-          "price": 233.74,
-          "price_inr": 23358.58 ,
-          "price_eur": 220.55,
-          "price_gbp": 184.45
+          "plan_name": "Professional 2336 6 Core",
+          "type": "dedicated_server",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_gbp": 220.75
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 214.6767
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 208.6017
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 196.4517
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_gbp": 220.75
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 214.6767
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 208.6017
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 196.4517
+            }
+          ],
+          "features": {
+            "cpu_model": "Intel Xeon E-2336",
+            "cpu_core": 6,
+            "cpu_threads": 12,
+            "cpu_base_frequency_ghz": 2.9,
+            "cpu_turbo_frequency_ghz": 4.8,
+            "ram": 32,
+            "ram_type": "DDR4 ECC",
+            "storage": 960,
+            "storage_type": "SSD",
+            "storage_configuration": "2 x 960GB SSD RAID 1",
+            "bandwidth": 10240,
+            "dedicated_ip": true
+          }
         },
         {
-          "tenure": 36,
-          "price": 219.99,
-          "price_inr": 21984.54,
-          "price_eur": 207.55,
-          "price_gbp": 173.60
+          "plan_name": "Professional 2488 8 Core",
+          "type": "dedicated_server",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_gbp": 336.11
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 326.44
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 316.77
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 297.4317
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_gbp": 336.11
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 326.44
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 316.77
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 297.4317
+            }
+          ],
+          "features": {
+            "cpu_model": "Intel Xeon E-2488",
+            "cpu_core": 8,
+            "cpu_threads": 16,
+            "cpu_base_frequency_ghz": 3.2,
+            "cpu_turbo_frequency_ghz": 5.6,
+            "ram": 64,
+            "ram_type": "DDR5 ECC",
+            "storage": 960,
+            "storage_type": "SSD",
+            "storage_configuration": "2 x 960GB SSD RAID 1",
+            "bandwidth": 10240,
+            "dedicated_ip": true
+          }
+        },
+        {
+          "plan_name": "Enterprise 6426Y 16 Core",
+          "type": "dedicated_server",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_gbp": 613.66
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 598.3833
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 583.11
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 552.5642
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_gbp": 613.66
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 598.3833
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 583.11
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 552.5642
+            }
+          ],
+          "features": {
+            "cpu_model": "Intel Xeon 6426Y",
+            "cpu_core": 16,
+            "cpu_threads": 32,
+            "cpu_base_frequency_ghz": 2.5,
+            "cpu_turbo_frequency_ghz": 4.1,
+            "ram": 128,
+            "ram_type": "DDR5 ECC",
+            "storage": 1920,
+            "storage_type": "NVMe",
+            "storage_configuration": "2 x 1.92TB NVMe RAID 1",
+            "bandwidth": 10240,
+            "dedicated_ip": true
+          }
+        },
+        {
+          "plan_name": "Enterprise 6426Y 32 Core",
+          "type": "dedicated_server",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_gbp": 870.44
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 850.7133
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 830.9767
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 791.5083
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_gbp": 870.44
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 850.7133
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 830.9767
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 791.5083
+            }
+          ],
+          "features": {
+            "cpu_model": "2 x Intel Xeon 6426Y",
+            "cpu_core": 32,
+            "cpu_threads": 64,
+            "cpu_base_frequency_ghz": 2.5,
+            "cpu_turbo_frequency_ghz": 4.1,
+            "ram": 128,
+            "ram_type": "DDR5 ECC",
+            "storage": 1920,
+            "storage_type": "NVMe",
+            "storage_configuration": "2 x 1.92TB NVMe RAID 1",
+            "bandwidth": 10240,
+            "dedicated_ip": true
+          }
         }
-      ],
-      "renewal_price": [
-        {
-          "tenure": 1,
-          "price": 274.99,
-          "price_inr": 27480.68,
-          "price_eur": 259.50,
-          "price_gbp": 217.00
-        },
-        {
-          "tenure": 12,
-          "price": 274.99,
-          "price_inr": 27480.68,
-          "price_eur": 259.50,
-          "price_gbp": 217.00
-        },
-        {
-          "tenure": 24,
-          "price": 274.99,
-          "price_inr": 27480.68,
-          "price_eur": 259.50,
-          "price_gbp": 217.00
-        },
-        {
-          "tenure": 36,
-          "price": 274.99,
-          "price_inr": 27480.68,
-          "price_eur": 259.50,
-          "price_gbp": 217.00
-        }
-      ],
-      "features": {
-        "cpu_cores": 4,
-        "ram_gb": 16,
-        "storage_gb": 384,
-        "storage_type": "NVMe SSD",
-        "bandwidth_gb": 5000,
-        "operating_system": "Windows",
-        "virtualization": "VPS"
-      }
+      ]
     },
     {
-      "plan_name": "Windows Super Powerful",
-      "type": "vps",
-      "prices": [
+      "provider_name": "webhosting uk",
+      "plans": [
         {
-          "tenure": 1,
-          "price": 374.99,
-          "price_inr": 37474.02,
-          "price_eur": 353.87,
-          "price_gbp": 295.91
+          "plan_name": "Professional 1220 4 Core",
+          "type": "dedicated_server",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_gbp": 131.34
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 128.6667
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 125.9933
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 120.6483
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_gbp": 131.34
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 128.6667
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 125.9933
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 120.6483
+            }
+          ],
+          "features": {
+            "cpu_model": "Intel Xeon E3-1220v5",
+            "cpu_core": 4,
+            "cpu_threads": 4,
+            "cpu_base_frequency_ghz": 3.0,
+            "cpu_turbo_frequency_ghz": 3.5,
+            "ram": 8,
+            "ram_type": "DDR4 ECC",
+            "storage": 240,
+            "storage_type": "SSD",
+            "storage_configuration": "2 x 240GB SSD RAID 1",
+            "bandwidth": 10240,
+            "dedicated_ip": true
+          }
         },
         {
-          "tenure": 12,
-          "price": 337.49,
-          "price_inr": 33726.62,
-          "price_eur": 318.49,
-          "price_gbp": 266.32
+          "plan_name": "Professional 2236 6 Core",
+          "type": "dedicated_server",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_gbp": 172.84
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 168.9233
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 165.0117
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 157.1883
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_gbp": 172.84
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 168.9233
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 165.0117
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 157.1883
+            }
+          ],
+          "features": {
+            "cpu_model": "Intel Xeon E-2236",
+            "cpu_core": 6,
+            "cpu_threads": 12,
+            "cpu_base_frequency_ghz": 3.4,
+            "cpu_turbo_frequency_ghz": 4.8,
+            "ram": 32,
+            "ram_type": "DDR4 ECC",
+            "storage": 960,
+            "storage_type": "SSD",
+            "storage_configuration": "2 x 960GB SSD RAID 1",
+            "bandwidth": 10240,
+            "dedicated_ip": true
+          }
         },
         {
-          "tenure": 24,
-          "price": 318.74,
-          "price_inr": 31852.91,
-          "price_eur": 300.79,
-          "price_gbp": 251.53
+          "plan_name": "Professional 2336 6 Core",
+          "type": "dedicated_server",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_gbp": 220.75
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 214.6767
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 208.6017
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 196.4517
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_gbp": 220.75
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 214.6767
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 208.6017
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 196.4517
+            }
+          ],
+          "features": {
+            "cpu_model": "Intel Xeon E-2336",
+            "cpu_core": 6,
+            "cpu_threads": 12,
+            "cpu_base_frequency_ghz": 2.9,
+            "cpu_turbo_frequency_ghz": 4.8,
+            "ram": 32,
+            "ram_type": "DDR4 ECC",
+            "storage": 960,
+            "storage_type": "SSD",
+            "storage_configuration": "2 x 960GB SSD RAID 1",
+            "bandwidth": 10240,
+            "dedicated_ip": true
+          }
         },
         {
-          "tenure": 36,
-          "price": 299.99,
-          "price_inr": 29979.21,
-          "price_eur": 283.10,
-          "price_gbp": 236.73
+          "plan_name": "Professional 2488 8 Core",
+          "type": "dedicated_server",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_gbp": 336.11
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 326.44
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 316.77
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 297.4317
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_gbp": 336.11
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 326.44
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 316.77
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 297.4317
+            }
+          ],
+          "features": {
+            "cpu_model": "Intel Xeon E-2488",
+            "cpu_core": 8,
+            "cpu_threads": 16,
+            "cpu_base_frequency_ghz": 3.2,
+            "cpu_turbo_frequency_ghz": 5.6,
+            "ram": 64,
+            "ram_type": "DDR5 ECC",
+            "storage": 960,
+            "storage_type": "SSD",
+            "storage_configuration": "2 x 960GB SSD RAID 1",
+            "bandwidth": 10240,
+            "dedicated_ip": true
+          }
+        },
+        {
+          "plan_name": "Enterprise 6426Y 16 Core",
+          "type": "dedicated_server",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_gbp": 613.66
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 598.3833
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 583.11
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 552.5642
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_gbp": 613.66
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 598.3833
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 583.11
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 552.5642
+            }
+          ],
+          "features": {
+            "cpu_model": "Intel Xeon 6426Y",
+            "cpu_core": 16,
+            "cpu_threads": 32,
+            "cpu_base_frequency_ghz": 2.5,
+            "cpu_turbo_frequency_ghz": 4.1,
+            "ram": 128,
+            "ram_type": "DDR5 ECC",
+            "storage": 1920,
+            "storage_type": "NVMe",
+            "storage_configuration": "2 x 1.92TB NVMe RAID 1",
+            "bandwidth": 10240,
+            "dedicated_ip": true
+          }
+        },
+        {
+          "plan_name": "Enterprise 6426Y 32 Core",
+          "type": "dedicated_server",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_gbp": 870.44
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 850.7133
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 830.9767
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 791.5083
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_gbp": 870.44
+            },
+            {
+              "tenure": 3,
+              "price_gbp": 850.7133
+            },
+            {
+              "tenure": 6,
+              "price_gbp": 830.9767
+            },
+            {
+              "tenure": 12,
+              "price_gbp": 791.5083
+            }
+          ],
+          "features": {
+            "cpu_model": "2 x Intel Xeon 6426Y",
+            "cpu_core": 32,
+            "cpu_threads": 64,
+            "cpu_base_frequency_ghz": 2.5,
+            "cpu_turbo_frequency_ghz": 4.1,
+            "ram": 128,
+            "ram_type": "DDR5 ECC",
+            "storage": 1920,
+            "storage_type": "NVMe",
+            "storage_configuration": "2 x 1.92TB NVMe RAID 1",
+            "bandwidth": 10240,
+            "dedicated_ip": true
+          }
         }
-      ],
-      "renewal_price": [
+      ]
+    },
+    {
+      "provider": "Liquid Web",
+      "plans": [
         {
-          "tenure": 1,
-          "price": 374.99,
-          "price_inr": 37474.02,
-          "price_eur": 353.87,
-          "price_gbp": 295.91
+          "plan_name": "Intel Xeon E-2134",
+          "type": "dedicated_server",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 142.0
+            },
+            {
+              "tenure": 12,
+              "price": 127.8
+            },
+            {
+              "tenure": 24,
+              "price": 120.7
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 142.0
+            },
+            {
+              "tenure": 12,
+              "price": 142.0
+            },
+            {
+              "tenure": 24,
+              "price": 142.0
+            }
+          ],
+          "features": {
+            "cpu_model": "Intel Xeon E-2134",
+            "cpu_core": 4,
+            "cpu_base_frequency_ghz": 3.5,
+            "ram": 12,
+            "storage": 383,
+            "storage_type": "SSD",
+            "bandwidth": 10000,
+            "websites": true,
+            "cpanel_available": true,
+            "dedicated_ip": true,
+            "remote_management": true
+          }
         },
         {
-          "tenure": 12,
-          "price": 374.99,
-          "price_inr": 37474.02,
-          "price_eur": 353.87,
-          "price_gbp": 295.91
+          "plan_name": "Intel Xeon E-2246G",
+          "type": "dedicated_server",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 210.75
+            },
+            {
+              "tenure": 12,
+              "price": 189.68
+            },
+            {
+              "tenure": 24,
+              "price": 179.14
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 210.75
+            },
+            {
+              "tenure": 12,
+              "price": 210.75
+            },
+            {
+              "tenure": 24,
+              "price": 210.75
+            }
+          ],
+          "features": {
+            "cpu_model": "Intel Xeon E-2246G",
+            "cpu_core": 6,
+            "cpu_base_frequency_ghz": 3.6,
+            "ram": 32,
+            "storage": 792,
+            "storage_type": "SSD",
+            "bandwidth": 10000,
+            "websites": true,
+            "cpanel_available": true,
+            "dedicated_ip": true,
+            "remote_management": true
+          }
         },
         {
-          "tenure": 24,
-          "price": 374.99,
-          "price_inr": 37474.02,
-          "price_eur": 353.87,
-          "price_gbp": 295.91
+          "plan_name": "Intel Xeon 6226R Single",
+          "type": "dedicated_server",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 519.25
+            },
+            {
+              "tenure": 12,
+              "price": 467.33
+            },
+            {
+              "tenure": 24,
+              "price": 441.36
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 519.25
+            },
+            {
+              "tenure": 12,
+              "price": 519.25
+            },
+            {
+              "tenure": 24,
+              "price": 519.25
+            }
+          ],
+          "features": {
+            "cpu_model": "Intel Xeon 6226R",
+            "cpu_count": 1,
+            "cpu_core": 16,
+            "cpu_base_frequency_ghz": 2.9,
+            "ram": 64,
+            "storage": 1700,
+            "storage_type": "SSD",
+            "bandwidth": 10000,
+            "websites": true,
+            "cpanel_available": true,
+            "dedicated_ip": true,
+            "remote_management": true
+          }
         },
         {
-          "tenure": 36,
-          "price": 374.99,
-          "price_inr": 37474.02,
-          "price_eur": 353.87,
-          "price_gbp": 295.91
+          "plan_name": "Intel Xeon 6226R Dual",
+          "type": "dedicated_server",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 712.0
+            },
+            {
+              "tenure": 12,
+              "price": 640.8
+            },
+            {
+              "tenure": 24,
+              "price": 605.2
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 712.0
+            },
+            {
+              "tenure": 12,
+              "price": 712.0
+            },
+            {
+              "tenure": 24,
+              "price": 712.0
+            }
+          ],
+          "features": {
+            "cpu_model": "Intel Xeon 6226R",
+            "cpu_count": 2,
+            "cpu_core": 32,
+            "cpu_base_frequency_ghz": 2.9,
+            "ram": 128,
+            "storage": 3200,
+            "storage_type": "SSD",
+            "bandwidth": 10000,
+            "websites": true,
+            "cpanel_available": true,
+            "dedicated_ip": true,
+            "remote_management": true
+          }
         }
-      ],
-      "features": {
-        "cpu_cores": 6,
-        "ram_gb": 24,
-        "storage_gb": 448,
-        "storage_type": "NVMe SSD",
-        "bandwidth_gb": 6000,
-        "operating_system": "Windows",
-        "virtualization": "VPS"
-      }
+      ]
+    },
+    {
+      "provider_name": "Host.co.in",
+      "plans": [
+        {
+          "plan_name": "Intel Xeon E-2136",
+          "type": "dedicated_server",
+          "operating_system_family": "Windows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 111.99,
+              "price_inr": 9699
+            },
+            {
+              "tenure": 6,
+              "price": 104.15,
+              "price_inr": 9019
+            },
+            {
+              "tenure": 12,
+              "price": 100.79,
+              "price_inr": 8729
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 111.99,
+              "price_inr": 9699
+            },
+            {
+              "tenure": 6,
+              "price": 104.15,
+              "price_inr": 9019
+            },
+            {
+              "tenure": 12,
+              "price": 100.79,
+              "price_inr": 8729
+            }
+          ],
+          "features": {
+            "cpu_frequency_ghz": 3.3,
+            "cpu_count": 1,
+            "cpu_core": 6,
+            "cpu_threads": 12,
+            "ram": 32,
+            "ram_type": "DDR4",
+            "storage": 480,
+            "storage_type": "SSD",
+            "bandwidth": 10000
+          }
+        },
+        {
+          "plan_name": "Intel Xeon Gold 6244",
+          "type": "dedicated_server",
+          "operating_system_family": "Windows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 461.99,
+              "price_inr": 19899
+            },
+            {
+              "tenure": 6,
+              "price": 429.65,
+              "price_inr": 18499
+            },
+            {
+              "tenure": 12,
+              "price": 451.79,
+              "price_inr": 17899
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 461.99,
+              "price_inr": 19899
+            },
+            {
+              "tenure": 6,
+              "price": 429.65,
+              "price_inr": 18499
+            },
+            {
+              "tenure": 12,
+              "price": 451.79,
+              "price_inr": 17899
+            }
+          ],
+          "features": {
+            "cpu_frequency_ghz": 3.6,
+            "cpu_count": 1,
+            "cpu_core": 8,
+            "cpu_threads": 16,
+            "ram": 64,
+            "ram_type": "DDR4",
+            "storage": 960,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 10000
+          }
+        },
+        {
+          "plan_name": "2 x Intel Xeon Gold 6244",
+          "type": "dedicated_server",
+          "operating_system_family": "Windows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 461.99,
+              "price_inr": 23899
+            },
+            {
+              "tenure": 6,
+              "price": 429.65,
+              "price_inr": 22219
+            },
+            {
+              "tenure": 12,
+              "price": 451.79,
+              "price_inr": 21499
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 461.99,
+              "price_inr": 23899
+            },
+            {
+              "tenure": 6,
+              "price": 429.65,
+              "price_inr": 22219
+            },
+            {
+              "tenure": 12,
+              "price": 451.79,
+              "price_inr": 21499
+            }
+          ],
+          "features": {
+            "cpu_frequency_ghz": 3.6,
+            "cpu_count": 2,
+            "cpu_core": 16,
+            "cpu_threads": 32,
+            "ram": 64,
+            "ram_type": "DDR4",
+            "storage": 960,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 10000
+          }
+        },
+        {
+          "plan_name": "Intel Xeon Gold 6254",
+          "type": "dedicated_server",
+          "operating_system_family": "Windows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 461.99,
+              "price_inr": 25899
+            },
+            {
+              "tenure": 6,
+              "price": 429.65,
+              "price_inr": 24079
+            },
+            {
+              "tenure": 12,
+              "price": 451.79,
+              "price_inr": 23299
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 461.99,
+              "price_inr": 25899
+            },
+            {
+              "tenure": 6,
+              "price": 429.65,
+              "price_inr": 24079
+            },
+            {
+              "tenure": 12,
+              "price": 415.79,
+              "price_inr": 23299
+            }
+          ],
+          "features": {
+            "cpu_frequency_ghz": 3.1,
+            "cpu_count": 1,
+            "cpu_core": 18,
+            "cpu_threads": 36,
+            "ram": 64,
+            "ram_type": "DDR4",
+            "storage": 960,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 10000
+          }
+        },
+        {
+          "plan_name": "2 x Intel Xeon Gold 6254",
+          "type": "dedicated_server",
+          "operating_system_family": "Windows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 461.99,
+              "price_inr": 29399
+            },
+            {
+              "tenure": 6,
+              "price": 429.65,
+              "price_inr": 27339
+            },
+            {
+              "tenure": 12,
+              "price": 415.79,
+              "price_inr": 26459
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 461.99,
+              "price_inr": 29399
+            },
+            {
+              "tenure": 6,
+              "price": 429.65,
+              "price_inr": 27339
+            },
+            {
+              "tenure": 12,
+              "price": 415.79,
+              "price_inr": 26459
+            }
+          ],
+          "features": {
+            "cpu_frequency_ghz": 3.1,
+            "cpu_count": 2,
+            "cpu_core": 36,
+            "cpu_threads": 72,
+            "ram": 128,
+            "ram_type": "DDR4",
+            "storage": 960,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 10000
+          }
+        },
+        {
+          "plan_name": "AMD EPYC 7543",
+          "type": "dedicated_server",
+          "operating_system_family": "Windows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 461.99,
+              "price_inr": 38899
+            },
+            {
+              "tenure": 6,
+              "price": 429.65,
+              "price_inr": 36169
+            },
+            {
+              "tenure": 12,
+              "price": 415.79,
+              "price_inr": 34999
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 461.99,
+              "price_inr": 38899
+            },
+            {
+              "tenure": 6,
+              "price": 429.65,
+              "price_inr": 36169
+            },
+            {
+              "tenure": 12,
+              "price": 415.79,
+              "price_inr": 34999
+            }
+          ],
+          "features": {
+            "cpu_frequency_ghz": 2.8,
+            "cpu_count": 1,
+            "cpu_core": 32,
+            "cpu_threads": 64,
+            "ram": 128,
+            "ram_type": "DDR4",
+            "storage": 960,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 15000
+          }
+        },
+        {
+          "plan_name": "AMD EPYC 7763",
+          "type": "dedicated_server",
+          "operating_system_family": "Windows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 587.99,
+              "price_inr": 44399
+            },
+            {
+              "tenure": 6,
+              "price": 546.83,
+              "price_inr": 41289
+            },
+            {
+              "tenure": 12,
+              "price": 529.19,
+              "price_inr": 39959
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 587.99,
+              "price_inr": 44399
+            },
+            {
+              "tenure": 6,
+              "price": 546.83,
+              "price_inr": 41289
+            },
+            {
+              "tenure": 12,
+              "price": 529.19,
+              "price_inr": 39959
+            }
+          ],
+          "features": {
+            "cpu_frequency_ghz": 2.45,
+            "cpu_count": 1,
+            "cpu_core": 64,
+            "cpu_threads": 128,
+            "ram": 256,
+            "ram_type": "DDR4",
+            "storage": 1920,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 15000
+          }
+        },
+        {
+          "plan_name": "AMD EPYC 9554",
+          "type": "dedicated_server",
+          "operating_system_family": "Windows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 587.99,
+              "price_inr": 86899
+            },
+            {
+              "tenure": 6,
+              "price": 546.83,
+              "price_inr": 80816
+            },
+            {
+              "tenure": 12,
+              "price": 529.19,
+              "price_inr": 78209
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 587.99,
+              "price_inr": 86899
+            },
+            {
+              "tenure": 6,
+              "price": 546.83,
+              "price_inr": 80816
+            },
+            {
+              "tenure": 12,
+              "price": 529.19,
+              "price_inr": 78209
+            }
+          ],
+          "features": {
+            "cpu_frequency_ghz": 3.1,
+            "cpu_count": 1,
+            "cpu_core": 64,
+            "cpu_threads": 128,
+            "ram": 256,
+            "ram_type": "DDR5",
+            "storage": 1920,
+            "storage_type": "NVMe SSD",
+            "bandwidth": 25000
+          }
+        }
+      ]
+    },
+    {
+      "provider_name": "MilesWeb",
+      "plans": [
+        {
+          "plan_name": "DS 3",
+          "type": "dedicatedwindows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_inr": 38999
+            },
+            {
+              "tenure": 3,
+              "price_inr": 36999
+            },
+            {
+              "tenure": 12,
+              "price_inr": 32999
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_inr": 39999
+            },
+            {
+              "tenure": 3,
+              "price_inr": 38999
+            },
+            {
+              "tenure": 12,
+              "price_inr": 34999
+            }
+          ],
+          "features": {
+            "cpu_model": "AMD EPYC 7C13 2.0 GHz",
+            "cpu_count": 1,
+            "cpu_core": 32,
+            "cpu_threads": 64,
+            "ram": 256,
+            "ram_type": "DDR4",
+            "storage": 2840,
+            "bandwidth": 30000,
+            "dedicated_ip": true
+          }
+        },
+        {
+          "plan_name": "DS 6C",
+          "type": "dedicatedwindows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_inr": 6999
+            },
+            {
+              "tenure": 3,
+              "price_inr": 6499
+            },
+            {
+              "tenure": 12,
+              "price_inr": 5499
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_inr": 7999
+            },
+            {
+              "tenure": 3,
+              "price_inr": 6999
+            },
+            {
+              "tenure": 12,
+              "price_inr": 6499
+            }
+          ],
+          "features": {
+            "cpu_model": "AMD EPYC 7C13 2.0 GHz",
+            "cpu_count": 1,
+            "cpu_core": 6,
+            "cpu_threads": 12,
+            "ram": 32,
+            "ram_type": "DDR4",
+            "storage": 480,
+            "storage_type": "NVMe",
+            "bandwidth": 5000,
+            "dedicated_ip": true
+          }
+        },
+        {
+          "plan_name": "DS 1",
+          "type": "dedicatedwindows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_inr": 10999
+            },
+            {
+              "tenure": 3,
+              "price_inr": 9999
+            },
+            {
+              "tenure": 12,
+              "price_inr": 8999
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_inr": 11999
+            },
+            {
+              "tenure": 3,
+              "price_inr": 10999
+            },
+            {
+              "tenure": 12,
+              "price_inr": 9999
+            }
+          ],
+          "features": {
+            "cpu_model": "AMD EPYC 7C13 2.0 GHz",
+            "cpu_count": 1,
+            "cpu_core": 8,
+            "cpu_threads": 16,
+            "ram": 64,
+            "ram_type": "DDR4",
+            "storage": 800,
+            "storage_type": "NVMe",
+            "bandwidth": 10000,
+            "dedicated_ip": true
+          }
+        },
+        {
+          "plan_name": "DS 2",
+          "type": "dedicatedwindows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_inr": 19999
+            },
+            {
+              "tenure": 3,
+              "price_inr": 18999
+            },
+            {
+              "tenure": 12,
+              "price_inr": 15999
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_inr": 20999
+            },
+            {
+              "tenure": 3,
+              "price_inr": 19999
+            },
+            {
+              "tenure": 12,
+              "price_inr": 18999
+            }
+          ],
+          "features": {
+            "cpu_model": "AMD EPYC 7C13 2.0 GHz",
+            "cpu_count": 2,
+            "cpu_core": 16,
+            "cpu_threads": 32,
+            "ram": 128,
+            "ram_type": "DDR4",
+            "storage": 1640,
+            "bandwidth": 20000,
+            "dedicated_ip": true
+          }
+        }
+      ]
+    },
+    {
+      "provider_name": "HostingRaja",
+      "plans": [
+        {
+          "plan_name": "Windows Smart Dedicated Basic",
+          "type": "dedicated_server",
+          "operating_system_family": "Windows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 90.4,
+              "price_eur": 63.51,
+              "price_gbp": 52.97,
+              "price_inr": 6598.9
+            },
+            {
+              "tenure": 3,
+              "price": 90.4,
+              "price_eur": 63.51,
+              "price_gbp": 52.97,
+              "price_inr": 6598.9
+            },
+            {
+              "tenure": 6,
+              "price": 90.4,
+              "price_eur": 63.51,
+              "price_gbp": 52.97,
+              "price_inr": 6598.9
+            },
+            {
+              "tenure": 12,
+              "price": 90.4,
+              "price_eur": 63.51,
+              "price_gbp": 52.98,
+              "price_inr": 6598.9
+            },
+            {
+              "tenure": 24,
+              "price": 90.4,
+              "price_eur": 63.51,
+              "price_gbp": 52.98,
+              "price_inr": 6598.9
+            },
+            {
+              "tenure": 36,
+              "price": 90.4,
+              "price_eur": 63.51,
+              "price_gbp": 52.98,
+              "price_inr": 6598.9
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 184.48,
+              "price_eur": 129.61,
+              "price_gbp": 108.11,
+              "price_inr": 13467.15
+            },
+            {
+              "tenure": 3,
+              "price": 184.48,
+              "price_eur": 129.61,
+              "price_gbp": 108.11,
+              "price_inr": 13467.15
+            },
+            {
+              "tenure": 6,
+              "price": 184.48,
+              "price_eur": 129.61,
+              "price_gbp": 108.11,
+              "price_inr": 13467.15
+            },
+            {
+              "tenure": 12,
+              "price": 184.48,
+              "price_eur": 129.61,
+              "price_gbp": 108.11,
+              "price_inr": 13467.15
+            },
+            {
+              "tenure": 24,
+              "price": 184.48,
+              "price_eur": 129.61,
+              "price_gbp": 108.11,
+              "price_inr": 13467.15
+            },
+            {
+              "tenure": 36,
+              "price": 184.48,
+              "price_eur": 129.61,
+              "price_gbp": 108.11,
+              "price_inr": 13467.15
+            }
+          ],
+          "features": {
+            "cpu_core": 4,
+            "ram": 6,
+            "storage": 500,
+            "monthly_traffic": 5000
+          }
+        },
+        {
+          "plan_name": "Windows Smart Dedicated Value",
+          "type": "dedicated_server",
+          "operating_system_family": "Windows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 120.53,
+              "price_eur": 84.68,
+              "price_gbp": 70.64,
+              "price_inr": 8798.9
+            },
+            {
+              "tenure": 3,
+              "price": 120.53,
+              "price_eur": 84.68,
+              "price_gbp": 70.64,
+              "price_inr": 8798.9
+            },
+            {
+              "tenure": 6,
+              "price": 120.53,
+              "price_eur": 84.68,
+              "price_gbp": 70.64,
+              "price_inr": 8798.9
+            },
+            {
+              "tenure": 12,
+              "price": 120.53,
+              "price_eur": 84.68,
+              "price_gbp": 70.64,
+              "price_inr": 8798.9
+            },
+            {
+              "tenure": 24,
+              "price": 120.53,
+              "price_eur": 84.68,
+              "price_gbp": 70.64,
+              "price_inr": 8798.9
+            },
+            {
+              "tenure": 36,
+              "price": 120.53,
+              "price_eur": 84.68,
+              "price_gbp": 70.64,
+              "price_inr": 8798.9
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 256.45,
+              "price_eur": 180.17,
+              "price_gbp": 150.29,
+              "price_inr": 18721.07
+            },
+            {
+              "tenure": 3,
+              "price": 256.45,
+              "price_eur": 180.17,
+              "price_gbp": 150.29,
+              "price_inr": 18721.07
+            },
+            {
+              "tenure": 6,
+              "price": 256.45,
+              "price_eur": 180.17,
+              "price_gbp": 150.29,
+              "price_inr": 18721.07
+            },
+            {
+              "tenure": 12,
+              "price": 256.45,
+              "price_eur": 180.17,
+              "price_gbp": 150.29,
+              "price_inr": 18721.07
+            },
+            {
+              "tenure": 24,
+              "price": 256.45,
+              "price_eur": 180.17,
+              "price_gbp": 150.29,
+              "price_inr": 18721.07
+            },
+            {
+              "tenure": 36,
+              "price": 256.45,
+              "price_eur": 180.17,
+              "price_gbp": 150.29,
+              "price_inr": 18721.07
+            }
+          ],
+          "features": {
+            "cpu_core": 4,
+            "ram": 16,
+            "storage": 1000,
+            "monthly_traffic": 10000
+          }
+        },
+        {
+          "plan_name": "Windows Smart Dedicated Silver",
+          "type": "dedicated_server",
+          "operating_system_family": "Windows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 150.67,
+              "price_eur": 105.86,
+              "price_gbp": 88.3,
+              "price_inr": 10998.9
+            },
+            {
+              "tenure": 3,
+              "price": 150.67,
+              "price_eur": 105.86,
+              "price_gbp": 88.3,
+              "price_inr": 10998.9
+            },
+            {
+              "tenure": 6,
+              "price": 150.67,
+              "price_eur": 105.86,
+              "price_gbp": 88.3,
+              "price_inr": 10998.9
+            },
+            {
+              "tenure": 12,
+              "price": 150.67,
+              "price_eur": 105.85,
+              "price_gbp": 88.3,
+              "price_inr": 10998.9
+            },
+            {
+              "tenure": 24,
+              "price": 150.67,
+              "price_eur": 105.85,
+              "price_gbp": 88.3,
+              "price_inr": 10998.9
+            },
+            {
+              "tenure": 36,
+              "price": 150.67,
+              "price_eur": 105.85,
+              "price_gbp": 88.3,
+              "price_inr": 10998.9
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 295.43,
+              "price_eur": 207.56,
+              "price_gbp": 173.14,
+              "price_inr": 21566.47
+            },
+            {
+              "tenure": 3,
+              "price": 295.43,
+              "price_eur": 207.56,
+              "price_gbp": 173.14,
+              "price_inr": 21566.47
+            },
+            {
+              "tenure": 6,
+              "price": 295.43,
+              "price_eur": 207.56,
+              "price_gbp": 173.14,
+              "price_inr": 21566.47
+            },
+            {
+              "tenure": 12,
+              "price": 295.43,
+              "price_eur": 207.56,
+              "price_gbp": 173.14,
+              "price_inr": 21566.47
+            },
+            {
+              "tenure": 24,
+              "price": 295.43,
+              "price_eur": 207.56,
+              "price_gbp": 173.14,
+              "price_inr": 21566.47
+            },
+            {
+              "tenure": 36,
+              "price": 295.43,
+              "price_eur": 207.56,
+              "price_gbp": 173.14,
+              "price_inr": 21566.47
+            }
+          ],
+          "features": {
+            "cpu_core": 6,
+            "ram": 24,
+            "storage": 1000,
+            "monthly_traffic": 10000
+          }
+        },
+        {
+          "plan_name": "Windows Smart Dedicated Gold",
+          "type": "dedicated_server",
+          "operating_system_family": "Windows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 180.81,
+              "price_eur": 127.02,
+              "price_gbp": 105.96,
+              "price_inr": 13198.9
+            },
+            {
+              "tenure": 3,
+              "price": 180.81,
+              "price_eur": 127.02,
+              "price_gbp": 105.96,
+              "price_inr": 13198.9
+            },
+            {
+              "tenure": 6,
+              "price": 180.81,
+              "price_eur": 127.02,
+              "price_gbp": 105.96,
+              "price_inr": 13198.9
+            },
+            {
+              "tenure": 12,
+              "price": 180.81,
+              "price_eur": 127.03,
+              "price_gbp": 105.96,
+              "price_inr": 13198.9
+            },
+            {
+              "tenure": 24,
+              "price": 180.81,
+              "price_eur": 127.03,
+              "price_gbp": 105.96,
+              "price_inr": 13198.9
+            },
+            {
+              "tenure": 36,
+              "price": 180.81,
+              "price_eur": 127.03,
+              "price_gbp": 105.96,
+              "price_inr": 13198.9
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 322.87,
+              "price_eur": 226.83,
+              "price_gbp": 189.22,
+              "price_inr": 23569.47
+            },
+            {
+              "tenure": 3,
+              "price": 322.87,
+              "price_eur": 226.83,
+              "price_gbp": 189.22,
+              "price_inr": 23569.47
+            },
+            {
+              "tenure": 6,
+              "price": 322.87,
+              "price_eur": 226.83,
+              "price_gbp": 189.22,
+              "price_inr": 23569.47
+            },
+            {
+              "tenure": 12,
+              "price": 322.87,
+              "price_eur": 226.83,
+              "price_gbp": 189.22,
+              "price_inr": 23569.47
+            },
+            {
+              "tenure": 24,
+              "price": 322.87,
+              "price_eur": 226.83,
+              "price_gbp": 189.22,
+              "price_inr": 23569.47
+            },
+            {
+              "tenure": 36,
+              "price": 322.87,
+              "price_eur": 226.83,
+              "price_gbp": 189.22,
+              "price_inr": 23569.47
+            }
+          ],
+          "features": {
+            "cpu_core": 8,
+            "ram": 32,
+            "storage": 1000,
+            "monthly_traffic": 15000
+          }
+        },
+        {
+          "plan_name": "Windows Smart Dedicated Premium",
+          "type": "dedicated_server",
+          "operating_system_family": "Windows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 307.99,
+              "price_eur": 222.3,
+              "price_gbp": 185.44,
+              "price_inr": 23098.9
+            },
+            {
+              "tenure": 3,
+              "price": 307.99,
+              "price_eur": 222.3,
+              "price_gbp": 185.44,
+              "price_inr": 23098.9
+            },
+            {
+              "tenure": 6,
+              "price": 307.99,
+              "price_eur": 222.3,
+              "price_gbp": 185.44,
+              "price_inr": 23098.9
+            },
+            {
+              "tenure": 12,
+              "price": 307.99,
+              "price_eur": 222.3,
+              "price_gbp": 185.44,
+              "price_inr": 23098.9
+            },
+            {
+              "tenure": 24,
+              "price": 307.99,
+              "price_eur": 222.3,
+              "price_gbp": 185.44,
+              "price_inr": 23098.9
+            },
+            {
+              "tenure": 36,
+              "price": 307.99,
+              "price_eur": 222.3,
+              "price_gbp": 185.44,
+              "price_inr": 23098.9
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 549.98,
+              "price_eur": 396.97,
+              "price_gbp": 331.14,
+              "price_inr": 41248.03
+            },
+            {
+              "tenure": 3,
+              "price": 549.98,
+              "price_eur": 396.97,
+              "price_gbp": 331.14,
+              "price_inr": 41248.03
+            },
+            {
+              "tenure": 6,
+              "price": 549.98,
+              "price_eur": 396.97,
+              "price_gbp": 331.14,
+              "price_inr": 41248.03
+            },
+            {
+              "tenure": 12,
+              "price": 549.98,
+              "price_eur": 396.97,
+              "price_gbp": 331.14,
+              "price_inr": 41248.03
+            },
+            {
+              "tenure": 24,
+              "price": 549.98,
+              "price_eur": 396.97,
+              "price_gbp": 331.14,
+              "price_inr": 41248.03
+            },
+            {
+              "tenure": 36,
+              "price": 549.98,
+              "price_eur": 396.97,
+              "price_gbp": 331.14,
+              "price_inr": 41248.03
+            }
+          ],
+          "features": {
+            "cpu_core": 12,
+            "ram": 48,
+            "storage": 1500,
+            "monthly_traffic": 20000
+          }
+        },
+        {
+          "plan_name": "Windows Smart Dedicated Extreme",
+          "type": "dedicated_server",
+          "operating_system_family": "Windows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 512.32,
+              "price_eur": 359.93,
+              "price_gbp": 300.24,
+              "price_inr": 37398.9
+            },
+            {
+              "tenure": 3,
+              "price": 512.32,
+              "price_eur": 359.93,
+              "price_gbp": 300.24,
+              "price_inr": 37398.9
+            },
+            {
+              "tenure": 6,
+              "price": 512.32,
+              "price_eur": 359.93,
+              "price_gbp": 300.24,
+              "price_inr": 37398.9
+            },
+            {
+              "tenure": 12,
+              "price": 512.31,
+              "price_eur": 359.93,
+              "price_gbp": 300.24,
+              "price_inr": 37398.9
+            },
+            {
+              "tenure": 24,
+              "price": 512.31,
+              "price_eur": 359.93,
+              "price_gbp": 300.24,
+              "price_inr": 37398.9
+            },
+            {
+              "tenure": 36,
+              "price": 512.31,
+              "price_eur": 359.93,
+              "price_gbp": 300.24,
+              "price_inr": 37398.9
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 914.85,
+              "price_eur": 642.73,
+              "price_gbp": 536.14,
+              "price_inr": 66783.75
+            },
+            {
+              "tenure": 3,
+              "price": 914.85,
+              "price_eur": 642.73,
+              "price_gbp": 536.14,
+              "price_inr": 66783.75
+            },
+            {
+              "tenure": 6,
+              "price": 914.85,
+              "price_eur": 642.73,
+              "price_gbp": 536.14,
+              "price_inr": 66783.75
+            },
+            {
+              "tenure": 12,
+              "price": 914.85,
+              "price_eur": 642.73,
+              "price_gbp": 536.14,
+              "price_inr": 66783.75
+            },
+            {
+              "tenure": 24,
+              "price": 914.85,
+              "price_eur": 642.73,
+              "price_gbp": 536.14,
+              "price_inr": 66783.75
+            },
+            {
+              "tenure": 36,
+              "price": 914.85,
+              "price_eur": 642.73,
+              "price_gbp": 536.14,
+              "price_inr": 66783.75
+            }
+          ],
+          "features": {
+            "cpu_core": 16,
+            "ram": 64,
+            "storage": 2000,
+            "monthly_traffic": 40000
+          }
+        }
+      ]
     }
-    
-        
-    ]
+  ]
 
-}
-]
 
 
 

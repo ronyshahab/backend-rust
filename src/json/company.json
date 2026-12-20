@@ -144,5 +144,429 @@
     "email": true
     },
     "rating":4.4
+  },{
+    "provider_name": "Verpex",
+    "rating": 4.5,
+
+
+  "support": {
+    "chatbot": false,
+    "aichatbot": false,
+    "ticket": true,
+    "whatsapp": false,
+    "call": true,
+    "livechat": true,
+    "email": true  }
+
+  },{
+    "provider_name": "InterServer",
+    "rating": 4.2,
+
+  "support": {
+    "chatbot": false,
+    "aichatbot": false,
+    "ticket": true,
+    "whatsapp": false,
+    "call": true,
+    "livechat": true,
+    "email": true  }
+
+  },{
+    "provider_name":"ScalaHosting",
+    "rating": 4.5,
+
+
+  "support": {
+    "chatbot": false,
+    "aichatbot": false,
+    "ticket": true,
+    "whatsapp": false,
+    "call": false,
+    "livechat": true,
+    "email": true
+  }
+  },
+  {
+    "provider_name":"IONOS",
+    "rating": 4.4,
+    
+  "support": {
+    "chatbot": false,
+    "aichatbot": false,
+    "ticket": true,
+    "whatsapp": false,
+    "call": true,
+    "livechat": true,
+    "email": true
+  }
+
+  },
+  {
+    "provider_name":"SiteGround",
+    "rating": 4.5,
+
+
+  "support": {
+    "chatbot": true,
+    "aichatbot": true,
+    "ticket": true,
+    "whatsapp": false,
+    "call": true
+  }
+
+
+  
+  },{
+    "provider_name":"Greengeeks",
+    "rating": 4.3,
+
+
+  "support": {
+    "chatbot": false,
+    "aichatbot": false,
+    "ticket": true,
+    "whatsapp": false,
+    "call": true
+  }
+
+
+  },{
+    "provider_name":"Inmotion Hosting",
+    "rating": 4.2
+  },{
+    "provider_name":"Hosting",
+    "rating": 4.4,
+
+  "support": {
+    "chatbot": false,
+    "aichatbot": true,
+    "ticket": true,
+    "whatsapp": false,
+    "call": true
+  }
+
+  },{
+    "provider_name":"NameHero",
+    "rating": 4.5,
+  "support": {
+    "chatbot": true,
+    "aichatbot": false,
+    "ticket": true,
+    "whatsapp": false,
+    "call": true
+  }
+
+  },{
+    "provider_name":"KnownHost",
+    "rating": 4.1,
+    
+  "support": {
+    "chatbot": true,
+    "aichatbot": false,
+    "ticket": true,
+    "whatsapp": false,
+    "call": true
+  }
+
+  },{
+    "provider_name":"kualo",
+    "rating": 4.4,
+    
+  "support": {
+    "chatbot": false,
+    "aichatbot": false,
+    "ticket": true,
+    "whatsapp": false,
+    "call": true,
+    "livechat": true,
+    "email": true,
+    "knowledgebase": true,
+    "support_availability": "24/7/365",
+    "phone_numbers": [
+      "1-800-995-8256",
+      "+1 813-441-0407"
+    ],
+    "email_address": "support@kualo.com"
+  }
+
+  },{
+    "provider_name": "20i",
+    "rating": 4.5,
+  "support": {
+    "chatbot": false,
+    "aichatbot": false,
+    "ticket": true,
+    "whatsapp": false,
+    "call": true,
+    "livechat": true,
+    "support_24_7": true
+  }
+  },{
+
+    "provider_name":"eukhost",
+    "rating": 4.5,
+    
+  "support": {
+    "chatbot": false,
+    "aichatbot": false,
+    "ticket": true,
+    "whatsapp": false,
+    "call": true,
+    "livechat": true,
+    "support_24_7": true
+  }
+
+  }
+  ,{
+    "provider_name":"webhosting uk",
+    "rating": 4.5,
+  "support": {
+    "chatbot": false,
+    "aichatbot": false,
+    "ticket": true,
+    "whatsapp": false,
+    "call": true,
+    "livechat": true
+  }
+  }
+  ,{
+    "provider_name":"fasthosts",
+    "rating": 4.5, 
+  "support": {
+    "chatbot": false,
+    "aichatbot": false,
+    "ticket": true,
+    "whatsapp": false,
+    "call": true,
+    "livechat": true
+  }
+  }
+  ,{
+    "provider_name":"Heart Internet",
+      "rating": 4.4,
+
+
+  "support": {
+    "chatbot": false,
+    "aichatbot": false,
+    "ticket": true,
+    "whatsapp": false,
+    "call": false
+  }
+
+
+  }
+  ,
+  {
+    "provider_name":"SpidyHost",
+      "rating": 4.4,
+ "support": {
+    "livechatbot": true,
+    "aichatbot": false,
+    "ticket": true,
+    "whatsapp": true,
+    "call": true,
+    "email": true,
+    "knowledgebase": true
+  }
+  },{
+    "provider_name":"BigRock",
+    "rating": 4.4,
+    "support":{
+      
+  "livechatbot": true,
+  "aichatbot": true,
+  "ticket": true,
+  "whatsapp": true,
+  "call": true
+
+    }
+  },{
+    "provider_name":"CeoHost",
+    "rating": 4.5,
+    "support":{
+  "livechatbot": true,
+  "aichatbot": false,
+  "ticket": true,
+  "whatsapp": true,
+  "call": true
+}
+  }
+  ,{
+    "provider_name":"LiquidWeb",
+    "rating": 4.0,
+    "support":{
+  "livechatbot": true,
+  "aichatbot": false,
+  "ticket": true,
+  "whatsapp": false,
+  "call": true
+}
+  },
+  {
+    "provider_name":"Godaddy",
+    "rating": 4.4,
+    "support":{
+  "livechatbot": true,
+  "aichatbot": true,
+  "ticket": null,
+  "whatsapp": true,
+  "call": true
+} 
+  },
+  {
+    "provider_name":"Kinsta",
+    "rating": 4.3,
+    "support": {
+  "livechatbot": true,
+  "aichatbot": true,
+  "ticket": true,
+  "whatsapp": true,
+  "call": true
+}
+  }
+  ,
+
+  {
+    "provider_name":"unlimited webhosting uk",
+    "rating": 4.6,
+    "support": {
+  "livechatbot": true,
+  "aichatbot": false,
+  "ticket": true,
+  "whatsapp": false,
+  "call": true
+}
+  },
+  {
+    "provider_name":"hostingial",
+    "rating": 4.3,
+    "support": {
+  "livechatbot": true,
+  "aichatbot": false,
+  "ticket": true,
+  "whatsapp": true,
+  "call": true
+}
+  }
+  ,
+  {
+    "provider_name":"hostycare",
+    "rating": 4.4,
+    "support": {
+  "livechatbot": true,
+  "aichatbot": false,
+  "ticket": true,
+  "whatsapp": true,
+  "call": true
+}
+  },
+  {
+    "provider_name":"WebCentral",
+    "rating": 4.4,
+    "support":{
+  "livechatbot": true,
+  "aichatbot": false,
+  "ticket": true,
+  "whatsapp": false,
+  "call": true
+}
+  }
+  ,{
+    "provider_name":"StablePoint",
+    "rating": 4.3,
+    "support":{
+  "livechatbot": true,
+  "aichatbot": false,
+  "ticket": true,
+  "whatsapp": false,
+  "call": true
+}
+  }
+  , {
+    "provider_name":"Host Koala",
+    "rating": 4.5,
+    "support":{
+  "livechatbot": true,
+  "aichatbot": false,
+  "ticket": true,
+  "whatsapp": false,
+  "call": false
+}
+  },
+  {
+    "provider_name":"host.co.in",
+    "rating": 4.4,
+    "support":{
+  "livechatbot": true,
+  "aichatbot": false,
+  "ticket": true,
+  "whatsapp": false,
+  "call": true
+}
+  }
+  , {
+    "provider_name":"milesweb",
+    "rating": 4.4,
+    "support": {
+  "livechatbot": true,
+  "aichatbot": true,
+  "ticket": true,
+  "whatsapp": true,
+  "call": true
+}
+  }, {
+    "provider_name":"HostingRaja",
+    "rating": 4.3,
+    "support": {
+  "livechatbot": true,
+  "aichatbot": false,
+  "ticket": true,
+  "whatsapp": false,
+  "call": true
+}
+  },
+  {
+    "provider_name":"Cloudexter",
+    "rating": 4.5,
+    "support":{
+  "livechatbot": true,
+  "aichatbot": false,
+  "ticket": true,
+  "whatsapp": true,
+  "call": true
+}
+  },{
+    "provider_name": "VHosting Solutions",
+    "rating": 4.3,
+    "support":{
+  "livechatbot": true,
+  "aichatbot": false,
+  "ticket": true,
+  "whatsapp": false,
+  "call": true
+}
+  },
+  {
+    "provider_name":"Doteasy",
+    "rating": 4.4,
+    "support":{
+  "livechatbot": true,
+  "aichatbot": false,
+  "ticket": true,
+  "whatsapp": false,
+  "call": true
+}
+  }
+  ,{
+    "provider_name":"Zomro",
+    "rating": 4.2,
+    "support":{
+  "livechatbot": true,
+  "aichatbot": false,
+  "ticket": true,
+  "whatsapp": false,
+  "call": true
+}
   }
 ]

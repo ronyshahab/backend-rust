@@ -1,0 +1,419 @@
+[
+  {
+    "rank": 1,
+    "provider_name": "Doteasy",
+    "plan": {
+      "plan_name": "Budget Cloud",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 48.08,
+          "price_eur": 43.82,
+          "price_gbp": 36.58,
+          "price_inr": 4493.99
+        },
+        {
+          "tenure": 12,
+          "price_cad": 56.25,
+          "price": 41.21,
+          "price_eur": 37.56,
+          "price_gbp": 31.35,
+          "price_inr": 3851.99
+        },
+        {
+          "tenure": 24,
+          "price": 41.21,
+          "price_eur": 37.56,
+          "price_gbp": 31.35,
+          "price_inr": 3851.99
+        },
+        {
+          "tenure": 36,
+          "price": 48.08,
+          "price_eur": 43.82,
+          "price_gbp": 36.57,
+          "price_inr": 4493.99
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 68.69,
+          "price_eur": 62.6,
+          "price_gbp": 52.25,
+          "price_inr": 6419.98
+        },
+        {
+          "tenure": 12,
+          "price_cad": 93.75,
+          "price": 68.69,
+          "price_eur": 62.6,
+          "price_gbp": 52.25,
+          "price_inr": 6419.98
+        },
+        {
+          "tenure": 24,
+          "price": 68.69,
+          "price_eur": 62.6,
+          "price_gbp": 52.25,
+          "price_inr": 6419.98
+        },
+        {
+          "tenure": 36,
+          "price": 68.69,
+          "price_eur": 62.6,
+          "price_gbp": 52.25,
+          "price_inr": 6419.98
+        }
+      ],
+      "features": {
+        "cpu_core": 1,
+        "ram": 1,
+        "storage": 50,
+        "storage_type": "Disk",
+        "bandwidth": 250,
+        "cpanel": "cPanel",
+        "reseller_capability": true,
+        "unlimited_domains": true,
+        "unlimited_subdomains": true,
+        "unlimited_databases": true,
+        "unlimited_ftp_accounts": true,
+        "unlimited_email_accounts": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 41.21,
+    "monthly_renewal_price": 68.69
+  },
+  {
+    "rank": 2,
+    "provider_name": "Doteasy",
+    "plan": {
+      "plan_name": "Power Cloud",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 65.39,
+          "price_eur": 59.6,
+          "price_gbp": 49.74,
+          "price_inr": 6111.82
+        },
+        {
+          "tenure": 12,
+          "price_cad": 76.5,
+          "price": 56.05,
+          "price_eur": 51.08,
+          "price_gbp": 42.63,
+          "price_inr": 5238.7
+        },
+        {
+          "tenure": 24,
+          "price": 56.05,
+          "price_eur": 51.08,
+          "price_gbp": 42.63,
+          "price_inr": 5238.7
+        },
+        {
+          "tenure": 36,
+          "price": 65.39,
+          "price_eur": 59.6,
+          "price_gbp": 49.74,
+          "price_inr": 6111.82
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 93.41,
+          "price_eur": 85.14,
+          "price_gbp": 71.06,
+          "price_inr": 8731.17
+        },
+        {
+          "tenure": 12,
+          "price_cad": 127.5,
+          "price": 93.41,
+          "price_eur": 85.14,
+          "price_gbp": 71.06,
+          "price_inr": 8731.17
+        },
+        {
+          "tenure": 24,
+          "price": 93.41,
+          "price_eur": 85.14,
+          "price_gbp": 71.06,
+          "price_inr": 8731.17
+        },
+        {
+          "tenure": 36,
+          "price": 93.41,
+          "price_eur": 85.14,
+          "price_gbp": 71.06,
+          "price_inr": 8731.17
+        }
+      ],
+      "features": {
+        "cpu_core": 2,
+        "ram": 2,
+        "storage": 100,
+        "storage_type": "Disk",
+        "bandwidth": 500,
+        "cpanel": "cPanel",
+        "reseller_capability": true,
+        "unlimited_domains": true,
+        "unlimited_subdomains": true,
+        "unlimited_databases": true,
+        "unlimited_ftp_accounts": true,
+        "unlimited_email_accounts": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 56.05,
+    "monthly_renewal_price": 93.41
+  },
+  {
+    "rank": 3,
+    "provider_name": "FastComet",
+    "plan": {
+      "plan_name": "Cloud 2",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 53.87
+        },
+        {
+          "tenure": 12,
+          "price": 76.95
+        },
+        {
+          "tenure": 24,
+          "price": 76.95
+        },
+        {
+          "tenure": 36,
+          "price": 76.95
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 76.95
+        },
+        {
+          "tenure": 12,
+          "price": 76.95
+        },
+        {
+          "tenure": 24,
+          "price": 76.95
+        },
+        {
+          "tenure": 36,
+          "price": 76.95
+        }
+      ],
+      "features": {
+        "website": true,
+        "cpu_core": 2,
+        "ram": 4,
+        "ram_type": "ECC",
+        "storage": 80,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 4000,
+        "bandwidth_type": "GB",
+        "cpanel": "cPanel/WHM",
+        "dedicated_resources": true,
+        "web_application_firewall": true,
+        "backup": true,
+        "weekly_backups": true,
+        "free_domain_transfer": true,
+        "bash": true,
+        "storage_quota": null,
+        "dedicated_ip": null,
+        "security": true,
+        "free_ssl": true,
+        "cPanel": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 1,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 76.95,
+    "monthly_renewal_price": 76.95
+  },
+  {
+    "rank": 4,
+    "provider_name": "Doteasy",
+    "plan": {
+      "plan_name": "Extreme Cloud",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 92.95,
+          "price_eur": 84.72,
+          "price_gbp": 70.71,
+          "price_inr": 8688.37
+        },
+        {
+          "tenure": 12,
+          "price": 79.68,
+          "price_eur": 72.62,
+          "price_gbp": 60.61,
+          "price_inr": 7447.17
+        },
+        {
+          "tenure": 24,
+          "price": 79.68,
+          "price_eur": 72.62,
+          "price_gbp": 60.61,
+          "price_inr": 7447.17
+        },
+        {
+          "tenure": 36,
+          "price": 92.95,
+          "price_eur": 84.72,
+          "price_gbp": 70.71,
+          "price_inr": 8688.37
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 132.79,
+          "price_eur": 121.03,
+          "price_gbp": 101.01,
+          "price_inr": 12411.95
+        },
+        {
+          "tenure": 12,
+          "price": 132.79,
+          "price_eur": 121.03,
+          "price_gbp": 101.01,
+          "price_inr": 12411.95
+        },
+        {
+          "tenure": 24,
+          "price": 132.79,
+          "price_eur": 121.03,
+          "price_gbp": 101.01,
+          "price_inr": 12411.95
+        },
+        {
+          "tenure": 36,
+          "price": 132.79,
+          "price_eur": 121.03,
+          "price_gbp": 101.01,
+          "price_inr": 12411.95
+        }
+      ],
+      "features": {
+        "cpu_core": 4,
+        "ram": 4,
+        "storage": 200,
+        "storage_type": "Disk",
+        "bandwidth": 1000,
+        "cpanel": "cPanel",
+        "reseller_capability": true,
+        "unlimited_domains": true,
+        "unlimited_subdomains": true,
+        "unlimited_databases": true,
+        "unlimited_ftp_accounts": true,
+        "unlimited_email_accounts": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 79.68,
+    "monthly_renewal_price": 132.79
+  },
+  {
+    "rank": 5,
+    "provider_name": "FastComet",
+    "plan": {
+      "plan_name": "Cloud 4",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 107.77
+        },
+        {
+          "tenure": 12,
+          "price": 153.95
+        },
+        {
+          "tenure": 24,
+          "price": 153.95
+        },
+        {
+          "tenure": 36,
+          "price": 153.95
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 153.95
+        },
+        {
+          "tenure": 12,
+          "price": 153.95
+        },
+        {
+          "tenure": 24,
+          "price": 153.95
+        },
+        {
+          "tenure": 36,
+          "price": 153.95
+        }
+      ],
+      "features": {
+        "website": true,
+        "cpu_core": 6,
+        "ram": 16,
+        "ram_type": "ECC",
+        "storage": 320,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 8000,
+        "bandwidth_type": "GB",
+        "cpanel": "cPanel/WHM",
+        "dedicated_resources": true,
+        "web_application_firewall": true,
+        "backup": true,
+        "weekly_backups": true,
+        "free_domain_transfer": true,
+        "bash": true,
+        "storage_quota": null,
+        "dedicated_ip": null,
+        "security": true,
+        "free_ssl": true,
+        "cPanel": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 1,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 153.95,
+    "monthly_renewal_price": 153.95
+  }
+]

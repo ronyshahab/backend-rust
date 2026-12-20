@@ -65,7 +65,7 @@
           "cpu": 2,
           "ram": 4,
           "security": true,
-          "control_panel": true,
+          "cpanel": true,
           "os":"windows 2022",
           "ssl": true,
           "domains":10
@@ -134,7 +134,7 @@
           "cpu": 4,
           "ram": 8,
           "security": true,
-          "control_panel": true,
+          "cpanel": true,
           "os":"windows 2022",
           "ssl": true,
           "domains":10
@@ -203,7 +203,7 @@
           "cpu": 8,
           "ram": 16,
           "security": true,
-          "control_panel": true,
+          "cpanel": true,
           "os":"windows 2022",
           "ssl": true,
           "domains":10
@@ -272,7 +272,7 @@
           "cpu": 16,
           "ram": 32,
           "security": true,
-          "control_panel": true,
+          "cpanel": true,
           "os":"windows 2022",
           "ssl": true,
           "domains":10
@@ -341,7 +341,7 @@
           "cpu": 32,
           "ram": 64,
           "security": true,
-          "control_panel": true,
+          "cpanel": true,
           "os":"windows 2022",
           "ssl": true,
           "domains":10
@@ -410,13 +410,3061 @@
           "cpu": 64,
           "ram": 128,
           "security": true,
-          "control_panel": true,
+          "cpanel": true,
           "os":"windows 2022",
           "ssl": true,
           "domains":10
         }
       }
     ]
+},
+{
+  "provider_name":"Verpex",
+  "plans":[
+        {
+      "plan_name": "Unmanaged Windows Server - D4",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 18.00,
+          "price_inr": 1713.80 ,
+          "price_eur": 16.13,
+          "price_gbp": 13.51
+        },
+        {
+          "tenure": 12,
+          "price": 15.00,
+          "price_inr": 1428.16 ,
+          "price_eur": 13.45,
+          "price_gbp": 11.26
+        },
+        {
+          "tenure": 24,
+          "price": 15.00,
+          "price_inr": 1428.16 ,
+          "price_eur": 13.45,
+          "price_gbp": 11.26
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 30.00,
+          "price_inr": 2856.33 ,
+          "price_eur": 26.89,
+          "price_gbp": 22.51 
+        },
+        {
+          "tenure": 12,
+          "price": 30.00,
+          "price_inr": 2856.33 ,
+          "price_eur": 26.89,
+          "price_gbp": 22.51 
+        },
+        {
+          "tenure": 24,
+          "price": 30.00,
+          "price_inr": 2856.33 ,
+          "price_eur": 26.89,
+          "price_gbp": 22.51 
+        }
+      ],
+      "features": {
+        "operating_system": "Windows Server",
+        "cpu_cores": 2,
+        "ram_gb": 4,
+        "storage_gb": 80,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "root_access": true,
+        "remote_desktop_access": true,
+        "windows_license": true,
+        "management": "Unmanaged",
+        "cpanel": [
+          "Plesk",
+          "cPanel",
+          "DirectAdmin"
+        ],
+        "unlimited_websites": true,
+        "unlimited_email_accounts": true,
+        "one_click_installs": true,
+        "dedicated_resources": true,
+        "scalable_resources": true,
+        "global_server_locations": true,
+        "uptime_guarantee": "99.9%",
+        "support_24_7": true,
+        "instant_activation": true,
+        "free_ssl": true
+      }
+    },
+    {
+      "plan_name": "Unmanaged Windows Server - D8",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 30.00,
+          "price_inr": 2856.32,
+          "price_eur": 26.89,
+          "price_gbp": 22.51 
+        },
+        {
+          "tenure": 12,
+          "price": 25.00,
+        
+        "price_inr": 2380.27,
+        "price_eur": 22.41,
+        "price_gbp": 18.76
+        },
+        {
+          "tenure": 24,
+          "price": 25.00,
+        
+        "price_inr": 2380.27,
+        "price_eur": 22.41,
+        "price_gbp": 18.76
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 50.00,
+        "price_inr": 4760.54 ,
+        "price_eur": 44.82,
+        "price_gbp": 37.52
+        },
+        {
+          "tenure": 12,
+          "price": 50.00,
+        "price_inr": 4760.54 ,
+        "price_eur": 44.82,
+        "price_gbp": 37.52
+        },
+        {
+          "tenure": 24,
+          "price": 50.00,
+        "price_inr": 4760.54 ,
+        "price_eur": 44.82,
+        "price_gbp": 37.52
+        }
+      ],
+      "features": {
+        "operating_system": "Windows Server",
+        "cpu_cores": 4,
+        "ram_gb": 8,
+        "storage_gb": 160,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "root_access": true,
+        "remote_desktop_access": true,
+        "windows_license": true,
+        "management": "Unmanaged",
+        "cpanel": [
+          "Plesk",
+          "cPanel",
+          "DirectAdmin"
+        ],
+        "unlimited_websites": true,
+        "unlimited_email_accounts": true,
+        "one_click_installs": true,
+        "dedicated_resources": true,
+        "scalable_resources": true,
+        "global_server_locations": true,
+        "uptime_guarantee": "99.9%",
+        "support_24_7": true,
+        "instant_activation": true,
+        "free_ssl": true
+      }
+    },
+    {
+      "plan_name": "Unmanaged Windows Server - D16",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 53.40,
+          "price_inr": 5084.26,
+          "price_eur": 47.87,
+          "price_gbp": 40.07 
+        },
+        {
+          "tenure": 12,
+          "price": 44.50,
+        "price_inr": 4236.88,
+        "price_eur": 39.89,
+        "price_gbp": 33.39 
+        },
+        {
+          "tenure": 24,
+          "price": 44.50,
+        "price_inr": 4236.88,
+        "price_eur": 39.89,
+        "price_gbp": 33.39 
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 89.00,
+        "price_inr": 8473.77,
+        "price_eur": 79.78,
+        "price_gbp": 66.78
+        },
+        {
+          "tenure": 12,
+          "price": 89.00,
+        "price_inr": 8473.77,
+        "price_eur": 79.78,
+        "price_gbp": 66.78
+        },
+        {
+          "tenure": 24,
+          "price": 89.00,
+        "price_inr": 8473.77,
+        "price_eur": 79.78,
+        "price_gbp": 66.78
+        }
+      ],
+      "features": {
+        "operating_system": "Windows Server",
+        "cpu_cores": 8,
+        "ram_gb": 16,
+        "storage_gb": 320,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "root_access": true,
+        "remote_desktop_access": true,
+        "windows_license": true,
+        "management": "Unmanaged",
+        "cpanel": [
+          "Plesk",
+          "cPanel",
+          "DirectAdmin"
+        ],
+        "unlimited_websites": true,
+        "unlimited_email_accounts": true,
+        "one_click_installs": true,
+        "dedicated_resources": true,
+        "scalable_resources": true,
+        "global_server_locations": true,
+        "uptime_guarantee": "99.9%",
+        "support_24_7": true,
+        "instant_activation": true,
+        "free_ssl": true
+      }
+    },
+    {
+      "plan_name": "Managed Windows Server - D4",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 29.40,
+        "price_inr": 2799.20,
+        "price_eur": 26.35,
+        "price_gbp": 22.06
+        },
+        {
+          "tenure": 12,
+          "price": 24.50,
+          "price_inr": 2332.67,
+          "price_eur": 21.96,
+          "price_gbp": 18.38
+
+        },
+        {
+          "tenure": 24,
+          "price": 24.50,
+        "price_inr": 2332.67,
+        "price_eur": 21.96,
+        "price_gbp": 18.38
+
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 49.00,
+        "price_inr": 4665.33,
+        "price_eur": 43.92,
+        "price_gbp": 36.77
+        },
+        {
+          "tenure": 12,
+          "price": 49.00,
+          "price_inr": 4665.33,
+          "price_eur": 43.92,
+          "price_gbp": 36.77
+        },
+        {
+          "tenure": 24,
+          "price": 49.00,
+        "price_inr": 4665.33,
+        "price_eur": 43.92,
+        "price_gbp": 36.77
+        }
+      ],
+      "features": {
+        "operating_system": "Windows Server",
+        "cpu_cores": 2,
+        "ram_gb": 4,
+        "storage_gb": 80,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "root_access": true,
+        "windows_license": true,
+        "management": "Managed",
+        "cpanel": "Plesk",
+        "automatic_updates": true,
+        "server_management": true,
+        "security_updates": true,
+        "malware_scanning": true,
+        "firewall": true,
+        "scalable_resources": true,
+        "unlimited_websites": true,
+        "unlimited_email_accounts": true,
+        "one_click_installs": true,
+        "uptime_guarantee": "99.9%",
+        "support_24_7": true,
+        "free_migrations": true,
+        "daily_backups": true,
+        "free_ssl": true,
+        "instant_activation": true
+      }
+    },
+    {
+      "plan_name": "Managed Windows Server - D8",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 53.40,
+        "price_inr": 5084.26,
+        "price_eur": 47.87,
+        "price_gbp": 40.07
+        },
+        {
+          "tenure": 12,
+          "price": 44.50,
+          "price_inr": 4236.88,
+          "price_eur": 39.89,
+          "price_gbp": 33.39
+
+        },
+        {
+          "tenure": 24,
+          "price": 44.50,
+        "price_inr": 4236.88,
+        "price_eur": 39.89,
+        "price_gbp": 33.39
+
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 89.00,
+        "price_inr": 8473.77,
+        "price_eur": 79.78,
+        "price_gbp": 66.78
+        },
+        {
+          "tenure": 12,
+          "price": 89.00,
+          "price_inr": 8473.77,
+          "price_eur": 79.78,
+          "price_gbp": 66.78
+        },
+        {
+          "tenure": 24,
+          "price": 89.00,
+        "price_inr": 8473.77,
+        "price_eur": 79.78,
+        "price_gbp": 66.78
+        }
+      
+      ],
+      "features": {
+        "operating_system": "Windows Server",
+        "cpu_cores": 4,
+        "ram_gb": 8,
+        "storage_gb": 160,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "root_access": true,
+        "windows_license": true,
+        "management": "Managed",
+        "cpanel": "Plesk",
+        "automatic_updates": true,
+        "server_management": true,
+        "security_updates": true,
+        "malware_scanning": true,
+        "firewall": true,
+        "scalable_resources": true,
+        "unlimited_websites": true,
+        "unlimited_email_accounts": true,
+        "one_click_installs": true,
+        "uptime_guarantee": "99.9%",
+        "support_24_7": true,
+        "free_migrations": true,
+        "daily_backups": true,
+        "free_ssl": true,
+        "instant_activation": true
+      }
+    },
+    {
+      "plan_name": "Managed Windows Server - D16",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 95.40,
+        "price_inr": 9083.12,
+        "price_eur": 85.52,
+        "price_gbp": 71.59
+        },
+        {
+          "tenure": 12,
+          "price": 79.50,
+          "price_inr": 7569.27,
+          "price_eur": 71.26,
+          "price_gbp": 59.65
+        },
+        {
+          "tenure": 24,
+          "price": 79.50,
+        "price_inr": 7569.27,
+        "price_eur": 71.26,
+        "price_gbp": 59.65
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 159.00,
+        "price_inr": 15138.53,
+        "price_eur": 142.53,
+        "price_gbp": 119.31
+        },
+        {
+          "tenure": 12,
+          "price": 159.00,
+          "price_inr": 15138.53,
+          "price_eur": 142.53,
+          "price_gbp": 119.31
+        },
+        {
+          "tenure": 24,
+          "price": 159.00,
+        "price_inr": 15138.53,
+        "price_eur": 142.53,
+        "price_gbp": 119.31
+        }
+      ],
+      "features": {
+        "operating_system": "Windows Server",
+        "cpu_cores": 8,
+        "ram_gb": 16,
+        "storage_gb": 320,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "root_access": true,
+        "windows_license": true,
+        "management": "Managed",
+        "cpanel": "Plesk",
+        "automatic_updates": true,
+        "server_management": true,
+        "security_updates": true,
+        "malware_scanning": true,
+        "firewall": true,
+        "scalable_resources": true,
+        "unlimited_websites": true,
+        "unlimited_email_accounts": true,
+        "one_click_installs": true,
+        "uptime_guarantee": "99.9%",
+        "support_24_7": true,
+        "free_migrations": true,
+        "daily_backups": true,
+        "free_ssl": true,
+        "instant_activation": true
+      }
+    }
+  ]
+},
+{
+  "provider_name":"eukhost",
+
+  "plans": [
+    {
+      "plan_name": "Hyperslice VPS H1",
+      "type": "vps",
+      "prices": [
+        {"tenure": 1, "price_gbp": 29.90},
+        {"tenure": 3, "price_gbp": 29.9033},
+        {"tenure": 6, "price_gbp": 29.9033},
+        {"tenure": 12, "price_gbp": 29.9042}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price_gbp": 29.90},
+        {"tenure": 3, "price_gbp": 29.9033},
+        {"tenure": 6, "price_gbp": 29.9033},
+        {"tenure": 12, "price_gbp": 29.9042}
+      ],
+      "features": {
+        "operating_system": "Windows Server 2022",
+        "cpu_cores": 2,
+        "ram_gb": 4,
+        "storage_gb": 40,
+        "storage_type": "NVMe",
+        "network_speed_mbps": 250,
+        "backup": true,
+        "backup_type": "Daily snapshots",
+        "backup_retention_days": 3,
+        "managed": true,
+        "root_access": true,
+        "remote_access": "RDP",
+        "cpanel": "Plesk",
+        "data_center": "UK",
+        "free_migration": true,
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Hyperslice VPS H2",
+      "type": "vps",
+      "prices": [
+        {"tenure": 1, "price_gbp": 36.77},
+        {"tenure": 3, "price_gbp": 36.7667},
+        {"tenure": 6, "price_gbp": 36.7683},
+        {"tenure": 12, "price_gbp": 36.7683}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price_gbp": 36.77},
+        {"tenure": 3, "price_gbp": 36.7667},
+        {"tenure": 6, "price_gbp": 36.7683},
+        {"tenure": 12, "price_gbp": 36.7683}
+      ],
+      "features": {
+        "operating_system": "Windows Server 2022",
+        "cpu_cores": 2,
+        "ram_gb": 6,
+        "storage_gb": 60,
+        "storage_type": "NVMe",
+        "network_speed_mbps": 250,
+        "backup": true,
+        "backup_type": "Daily snapshots",
+        "backup_retention_days": 3,
+        "managed": true,
+        "root_access": true,
+        "remote_access": "RDP",
+        "cpanel": "Plesk",
+        "data_center": "UK",
+        "free_migration": true,
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Hyperslice VPS H3",
+      "type": "vps",
+      "prices": [
+        {"tenure": 1, "price_gbp": 51.61},
+        {"tenure": 3, "price_gbp": 51.6133},
+        {"tenure": 6, "price_gbp": 51.6117},
+        {"tenure": 12, "price_gbp": 51.6117}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price_gbp": 51.61},
+        {"tenure": 3, "price_gbp": 51.6133},
+        {"tenure": 6, "price_gbp": 51.6117},
+        {"tenure": 12, "price_gbp": 51.6117}
+      ],
+      "features": {
+        "operating_system": "Windows Server 2022",
+        "cpu_cores": 3,
+        "ram_gb": 8,
+        "storage_gb": 100,
+        "storage_type": "NVMe",
+        "network_speed_mbps": 500,
+        "backup": true,
+        "backup_type": "Daily snapshots",
+        "backup_retention_days": 3,
+        "managed": true,
+        "root_access": true,
+        "remote_access": "RDP",
+        "cpanel": "Plesk",
+        "data_center": "UK",
+        "free_migration": true,
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Hyperslice VPS H4",
+      "type": "vps",
+      "prices": [
+        {"tenure": 1, "price_gbp": 68.12},
+        {"tenure": 3, "price_gbp": 68.1233},
+        {"tenure": 6, "price_gbp": 68.1233},
+        {"tenure": 12, "price_gbp": 68.1242}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price_gbp": 68.12},
+        {"tenure": 3, "price_gbp": 68.1233},
+        {"tenure": 6, "price_gbp": 68.1233},
+        {"tenure": 12, "price_gbp": 68.1242}
+      ],
+      "features": {
+        "operating_system": "Windows Server 2022",
+        "cpu_cores": 4,
+        "ram_gb": 10,
+        "storage_gb": 150,
+        "storage_type": "NVMe",
+        "network_speed_mbps": 500,
+        "backup": true,
+        "backup_type": "Daily snapshots",
+        "backup_retention_days": 3,
+        "managed": true,
+        "root_access": true,
+        "remote_access": "RDP",
+        "cpanel": "Plesk",
+        "data_center": "UK",
+        "free_migration": true,
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Hyperslice VPS H5",
+      "type": "vps",
+      "prices": [
+        {"tenure": 1, "price_gbp": 96.29},
+        {"tenure": 3, "price_gbp": 96.2867},
+        {"tenure": 6, "price_gbp": 96.2883},
+        {"tenure": 12, "price_gbp": 96.2883}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price_gbp": 96.29},
+        {"tenure": 3, "price_gbp": 96.2867},
+        {"tenure": 6, "price_gbp": 96.2883},
+        {"tenure": 12, "price_gbp": 96.2883}
+      ],
+      "features": {
+        "operating_system": "Windows Server 2022",
+        "cpu_cores": 6,
+        "ram_gb": 16,
+        "storage_gb": 200,
+        "storage_type": "NVMe",
+        "network_speed_mbps": 1000,
+        "backup": true,
+        "backup_type": "Daily snapshots",
+        "backup_retention_days": 3,
+        "managed": true,
+        "root_access": true,
+        "remote_access": "RDP",
+        "cpanel": "Plesk",
+        "data_center": "UK",
+        "free_migration": true,
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Hyperslice VPS H6",
+      "type": "vps",
+      "prices": [
+        {"tenure": 1, "price_gbp": 136.34},
+        {"tenure": 3, "price_gbp": 136.3433},
+        {"tenure": 6, "price_gbp": 136.3433},
+        {"tenure": 12, "price_gbp": 136.3442}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price_gbp": 136.34},
+        {"tenure": 3, "price_gbp": 136.3433},
+        {"tenure": 6, "price_gbp": 136.3433},
+        {"tenure": 12, "price_gbp": 136.3442}
+      ],
+      "features": {
+        "operating_system": "Windows Server 2022",
+        "cpu_cores": 8,
+        "ram_gb": 24,
+        "storage_gb": 300,
+        "storage_type": "NVMe",
+        "network_speed_mbps": 1000,
+        "backup": true,
+        "backup_type": "Daily snapshots",
+        "backup_retention_days": 3,
+        "managed": true,
+        "root_access": true,
+        "remote_access": "RDP",
+        "cpanel": "Plesk",
+        "data_center": "UK",
+        "free_migration": true,
+        "money_back_guarantee_days": 30
+      }
+    }
+  ]
+
+},
+{
+  "provider_name":"webhosting uk",
+
+  "plans": [
+    {
+      "plan_name": "Hyperslice VPS H1",
+      "type": "vps",
+      "prices": [
+        {"tenure": 1, "price_gbp": 29.90},
+        {"tenure": 3, "price_gbp": 29.9033},
+        {"tenure": 6, "price_gbp": 29.9033},
+        {"tenure": 12, "price_gbp": 29.9042}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price_gbp": 29.90},
+        {"tenure": 3, "price_gbp": 29.9033},
+        {"tenure": 6, "price_gbp": 29.9033},
+        {"tenure": 12, "price_gbp": 29.9042}
+      ],
+      "features": {
+        "operating_system": "Windows Server 2022",
+        "cpu_cores": 2,
+        "ram_gb": 4,
+        "storage_gb": 40,
+        "storage_type": "NVMe",
+        "network_speed_mbps": 250,
+        "backup": true,
+        "backup_type": "Daily snapshots",
+        "backup_retention_days": 3,
+        "managed": true,
+        "root_access": true,
+        "remote_access": "RDP",
+        "cpanel": "Plesk",
+        "data_center": "UK",
+        "free_migration": true,
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Hyperslice VPS H2",
+      "type": "vps",
+      "prices": [
+        {"tenure": 1, "price_gbp": 36.77},
+        {"tenure": 3, "price_gbp": 36.7667},
+        {"tenure": 6, "price_gbp": 36.7683},
+        {"tenure": 12, "price_gbp": 36.7683}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price_gbp": 36.77},
+        {"tenure": 3, "price_gbp": 36.7667},
+        {"tenure": 6, "price_gbp": 36.7683},
+        {"tenure": 12, "price_gbp": 36.7683}
+      ],
+      "features": {
+        "operating_system": "Windows Server 2022",
+        "cpu_cores": 2,
+        "ram_gb": 6,
+        "storage_gb": 60,
+        "storage_type": "NVMe",
+        "network_speed_mbps": 250,
+        "backup": true,
+        "backup_type": "Daily snapshots",
+        "backup_retention_days": 3,
+        "managed": true,
+        "root_access": true,
+        "remote_access": "RDP",
+        "cpanel": "Plesk",
+        "data_center": "UK",
+        "free_migration": true,
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Hyperslice VPS H3",
+      "type": "vps",
+      "prices": [
+        {"tenure": 1, "price_gbp": 51.61},
+        {"tenure": 3, "price_gbp": 51.6133},
+        {"tenure": 6, "price_gbp": 51.6117},
+        {"tenure": 12, "price_gbp": 51.6117}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price_gbp": 51.61},
+        {"tenure": 3, "price_gbp": 51.6133},
+        {"tenure": 6, "price_gbp": 51.6117},
+        {"tenure": 12, "price_gbp": 51.6117}
+      ],
+      "features": {
+        "operating_system": "Windows Server 2022",
+        "cpu_cores": 3,
+        "ram_gb": 8,
+        "storage_gb": 100,
+        "storage_type": "NVMe",
+        "network_speed_mbps": 500,
+        "backup": true,
+        "backup_type": "Daily snapshots",
+        "backup_retention_days": 3,
+        "managed": true,
+        "root_access": true,
+        "remote_access": "RDP",
+        "cpanel": "Plesk",
+        "data_center": "UK",
+        "free_migration": true,
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Hyperslice VPS H4",
+      "type": "vps",
+      "prices": [
+        {"tenure": 1, "price_gbp": 68.12},
+        {"tenure": 3, "price_gbp": 68.1233},
+        {"tenure": 6, "price_gbp": 68.1233},
+        {"tenure": 12, "price_gbp": 68.1242}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price_gbp": 68.12},
+        {"tenure": 3, "price_gbp": 68.1233},
+        {"tenure": 6, "price_gbp": 68.1233},
+        {"tenure": 12, "price_gbp": 68.1242}
+      ],
+      "features": {
+        "operating_system": "Windows Server 2022",
+        "cpu_cores": 4,
+        "ram_gb": 10,
+        "storage_gb": 150,
+        "storage_type": "NVMe",
+        "network_speed_mbps": 500,
+        "backup": true,
+        "backup_type": "Daily snapshots",
+        "backup_retention_days": 3,
+        "managed": true,
+        "root_access": true,
+        "remote_access": "RDP",
+        "cpanel": "Plesk",
+        "data_center": "UK",
+        "free_migration": true,
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Hyperslice VPS H5",
+      "type": "vps",
+      "prices": [
+        {"tenure": 1, "price_gbp": 96.29},
+        {"tenure": 3, "price_gbp": 96.2867},
+        {"tenure": 6, "price_gbp": 96.2883},
+        {"tenure": 12, "price_gbp": 96.2883}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price_gbp": 96.29},
+        {"tenure": 3, "price_gbp": 96.2867},
+        {"tenure": 6, "price_gbp": 96.2883},
+        {"tenure": 12, "price_gbp": 96.2883}
+      ],
+      "features": {
+        "operating_system": "Windows Server 2022",
+        "cpu_cores": 6,
+        "ram_gb": 16,
+        "storage_gb": 200,
+        "storage_type": "NVMe",
+        "network_speed_mbps": 1000,
+        "backup": true,
+        "backup_type": "Daily snapshots",
+        "backup_retention_days": 3,
+        "managed": true,
+        "root_access": true,
+        "remote_access": "RDP",
+        "cpanel": "Plesk",
+        "data_center": "UK",
+        "free_migration": true,
+        "money_back_guarantee_days": 30
+      }
+    },
+    {
+      "plan_name": "Hyperslice VPS H6",
+      "type": "vps",
+      "prices": [
+        {"tenure": 1, "price_gbp": 136.34},
+        {"tenure": 3, "price_gbp": 136.3433},
+        {"tenure": 6, "price_gbp": 136.3433},
+        {"tenure": 12, "price_gbp": 136.3442}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price_gbp": 136.34},
+        {"tenure": 3, "price_gbp": 136.3433},
+        {"tenure": 6, "price_gbp": 136.3433},
+        {"tenure": 12, "price_gbp": 136.3442}
+      ],
+      "features": {
+        "operating_system": "Windows Server 2022",
+        "cpu_cores": 8,
+        "ram_gb": 24,
+        "storage_gb": 300,
+        "storage_type": "NVMe",
+        "network_speed_mbps": 1000,
+        "backup": true,
+        "backup_type": "Daily snapshots",
+        "backup_retention_days": 3,
+        "managed": true,
+        "root_access": true,
+        "remote_access": "RDP",
+        "cpanel": "Plesk",
+        "data_center": "UK",
+        "free_migration": true,
+        "money_back_guarantee_days": 30
+      }
+    }
+  ]
+
+}
+,
+
+{
+  "provider_name":"fastshosts",
+  "plans": [
+    {
+      "plan_name": "VPS 2",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 24.00
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 22.00
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 24.00
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 22.00
+        }
+      ],
+      "features": {
+        "cpu": 2,
+        "ram": 4,
+        "storage": 120,
+        "storage_type": "NVMe",
+        "bandwidth": 1,
+        "bandwidth_unit": "Gbps",
+        "bandwidth_unlimited": true,
+        "root_access": true,
+        "scalable": true,
+        "linux": true,
+        "windows": true,
+        "ram_optimized": false,
+        "storage_optimized": false,
+        "plesk": "optional",
+        "plesk_monthly_price": 5,
+        "cyber_protect": "optional",
+        "support": "24/7",
+        "data_center_location": "UK"
+      }
+    },
+    {
+      "plan_name": "VPS 4",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 46.40
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 42.00
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 46.40
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 42.00
+        }
+      ],
+      "features": {
+        "cpu": 4,
+        "ram": 8,
+        "storage": 240,
+        "storage_type": "NVMe",
+        "bandwidth": 1,
+        "bandwidth_unit": "Gbps",
+        "bandwidth_unlimited": true,
+        "root_access": true,
+        "scalable": true,
+        "linux": true,
+        "windows": true,
+        "ram_optimized": false,
+        "storage_optimized": false,
+        "plesk": "optional",
+        "plesk_monthly_price": 5,
+        "cyber_protect": "optional",
+        "support": "24/7",
+        "data_center_location": "UK"
+      }
+    },
+    {
+      "plan_name": "VPS 8",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 85.60
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 78.00
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 85.60
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 78.00
+        }
+      ],
+      "features": {
+        "cpu": 8,
+        "ram": 16,
+        "storage": 480,
+        "storage_type": "NVMe",
+        "bandwidth": 1,
+        "bandwidth_unit": "Gbps",
+        "bandwidth_unlimited": true,
+        "root_access": true,
+        "scalable": true,
+        "linux": true,
+        "windows": true,
+        "ram_optimized": false,
+        "storage_optimized": false,
+        "plesk": "optional",
+        "plesk_monthly_price": 5,
+        "cyber_protect": "optional",
+        "support": "24/7",
+        "data_center_location": "UK"
+      }
+    },
+    {
+      "plan_name": "VPS 12",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 129.60
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 118.00
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 129.60
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 118.00
+        }
+      ],
+      "features": {
+        "cpu": 12,
+        "ram": 24,
+        "storage": 720,
+        "storage_type": "NVMe",
+        "bandwidth": 1,
+        "bandwidth_unit": "Gbps",
+        "bandwidth_unlimited": true,
+        "root_access": true,
+        "scalable": true,
+        "linux": true,
+        "windows": true,
+        "ram_optimized": false,
+        "storage_optimized": false,
+        "plesk": "optional",
+        "plesk_monthly_price": 5,
+        "cyber_protect": "optional",
+        "support": "24/7",
+        "data_center_location": "UK"
+      }
+    },
+    {
+      "plan_name": "RAM VPS 2",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 30.40
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 27.00
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 30.40
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 27.00
+        }
+      ],
+      "features": {
+        "cpu": 2,
+        "ram": 8,
+        "storage": 120,
+        "storage_type": "NVMe",
+        "bandwidth": 1,
+        "bandwidth_unit": "Gbps",
+        "bandwidth_unlimited": true,
+        "root_access": true,
+        "scalable": true,
+        "linux": true,
+        "windows": true,
+        "ram_optimized": true,
+        "storage_optimized": false,
+        "plesk": "optional",
+        "plesk_monthly_price": 5,
+        "cyber_protect": "optional",
+        "support": "24/7",
+        "data_center_location": "UK"
+      }
+    },
+    {
+      "plan_name": "RAM VPS 4",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 48.80
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 44.00
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 48.80
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 44.00
+        }
+      ],
+      "features": {
+        "cpu": 4,
+        "ram": 16,
+        "storage": 240,
+        "storage_type": "NVMe",
+        "bandwidth": 1,
+        "bandwidth_unit": "Gbps",
+        "bandwidth_unlimited": true,
+        "root_access": true,
+        "scalable": true,
+        "linux": true,
+        "windows": true,
+        "ram_optimized": true,
+        "storage_optimized": false,
+        "plesk": "optional",
+        "plesk_monthly_price": 5,
+        "cyber_protect": "optional",
+        "support": "24/7",
+        "data_center_location": "UK"
+      }
+    },
+    {
+      "plan_name": "RAM VPS 8",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 94.00
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 85.00
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 94.00
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 85.00
+        }
+      ],
+      "features": {
+        "cpu": 8,
+        "ram": 32,
+        "storage": 480,
+        "storage_type": "NVMe",
+        "bandwidth": 1,
+        "bandwidth_unit": "Gbps",
+        "bandwidth_unlimited": true,
+        "root_access": true,
+        "scalable": true,
+        "linux": true,
+        "windows": true,
+        "ram_optimized": true,
+        "storage_optimized": false,
+        "plesk": "optional",
+        "plesk_monthly_price": 5,
+        "cyber_protect": "optional",
+        "support": "24/7",
+        "data_center_location": "UK"
+      }
+    },
+    {
+      "plan_name": "RAM VPS 16",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 196.40
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 177.00
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 196.40
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 177.00
+        }
+      ],
+      "features": {
+        "cpu": 16,
+        "ram": 64,
+        "storage": 960,
+        "storage_type": "NVMe",
+        "bandwidth": 1,
+        "bandwidth_unit": "Gbps",
+        "bandwidth_unlimited": true,
+        "root_access": true,
+        "scalable": true,
+        "linux": true,
+        "windows": true,
+        "ram_optimized": true,
+        "storage_optimized": false,
+        "plesk": "optional",
+        "plesk_monthly_price": 5,
+        "cyber_protect": "optional",
+        "support": "24/7",
+        "data_center_location": "UK"
+      }
+    }
+  ]
+}
+,
+
+
+{
+  "provider_name":"Heart Internet",
+  "plans": [
+    {
+      "plan_name": "Windows Advanced",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 49.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 47.00
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 49.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 47.00
+        }
+      ],
+      "features": {
+        "os": "Windows Server 2022",
+        "cpu_cores": 4,
+        "ram_gb": 8,
+        "storage_gb": 200,
+        "storage_type": "SSD",
+        "ssl": true,
+        "bandwidth": 5000
+      }
+    },
+    {
+      "plan_name": "Windows Premium",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 59.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 56.00
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 59.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 56.00
+        }
+      ],
+      "features": {
+        "os": "Windows Server 2022",
+        "cpu_cores": 6,
+        "ram_gb": 12,
+        "storage_gb": 250,
+        "storage_type": "SSD",
+        "ssl": true,
+        "free_domain": true,
+        "bandwidth":10000
+      }
+    },
+    {
+      "plan_name": "Windows Elite",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 79.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 74.00
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 79.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 74.00
+        }
+      ],
+      "features": {
+        "os": "Windows Server 2022",
+        "cpu_cores": 8,
+        "ram_gb": 16,
+        "storage_gb": 300,
+        "storage_type": "SSD",
+        "ssl": true,
+        "free_domain": true,
+        "bandwidth":15000
+      }
+    }
+  ]
 }
 
+,
+
+{
+  "provider_name":"SpidyHost",
+"plans": [
+  {
+    "plan_name": "D4",
+    "type": "windows_vps",
+    "prices": [
+      {"tenure": 1, "price_inr": 1804.05, "price": 19.13, "price_eur": 17.36, "price_gbp": 14.49},
+      {"tenure": 3, "price_inr": 1709.10, "price": 18.13, "price_eur": 16.45, "price_gbp": 13.72},
+      {"tenure": 6, "price_inr": 1345.13, "price": 14.27, "price_eur": 12.94, "price_gbp": 10.8},
+      {"tenure": 12, "price_inr": 1266.0, "price": 13.43, "price_eur": 12.18, "price_gbp": 10.16}
+    ],
+    "renewal_price": [
+      {"tenure": 1, "price_inr": 1899.0, "price": 20.14, "price_eur": 18.27, "price_gbp": 15.25},
+      {"tenure": 3, "price_inr": 1899.0, "price": 20.14, "price_eur": 18.27, "price_gbp": 15.25},
+      {"tenure": 6, "price_inr": 1582.5, "price": 16.79, "price_eur": 15.23, "price_gbp": 12.71},
+      {"tenure": 12, "price_inr": 1582.5, "price": 16.79, "price_eur": 15.23, "price_gbp": 12.70}
+    ],
+    "features": {
+      "cpu_cores": 2,
+      "cpu_model": "Intel Xeon Platinum",
+      "ram_gb": 4,
+      "storage_gb": 80,
+      "storage_type": "NVMe SSD",
+      "operating_system": "Windows Server 2022 Standard",
+      "windows_license": true,
+      "virtualization": true,
+      "administrator_access": true,
+      "full_admin_access": true,
+      "remote_desktop": true,
+      "rdp_access": true,
+      "rdp_protocol": true,
+      "rdp_port": true,
+      "dedicated_resources": true,
+      "dedicated_ipv4": true,
+      "ipv4_addresses": 1,
+      "bandwidth": true,
+      "unmetered_bandwidth": true,
+      "network_port_gbps": 1,
+      "azure_powered": true,
+      "enterprise_firewall": true,
+      "ddos_protection": true,
+      "network_encryption": true,
+      "isolated_environment": true,
+      "threat_monitoring": true,
+      "security_updates": true,
+      "automatic_security_patching": true,
+      "security_audits": true,
+      "ip_access_restrictions": true,
+      "two_factor_authentication_configuration": true,
+      "user_permission_management": true,
+      "login_monitoring": true,
+      "security_alerts": true,
+      "backup_recovery_options": true,
+      "instant_activation": true,
+      "setup_time_minutes": 5,
+      "managed_support": true,
+      "server_monitoring": true,
+      "performance_monitoring": true,
+      "network_monitoring": true,
+      "server_health_monitoring": true,
+      "support_24_7": true,
+      "support_365_days": true,
+      "support_channels": ["Live Chat", "Ticket", "Email", "Phone", "Remote Assistance"],
+      "initial_setup_assistance": true,
+      "security_configuration_assistance": true,
+      "software_installation_assistance": true,
+      "performance_optimization_assistance": true,
+      "server_upgrade_available": true,
+      "no_long_term_contract": true,
+      "uptime_guarantee": 99.99,
+      "server_os_updates": true,
+      "rdp_mobile_access": true,
+      "rdp_windows_client_access": true,
+      "clipboard_support": true,
+      "file_transfer": true,
+      "multiple_monitor_support": true,
+      "trading_platform_support": true,
+      "compatible_software": ["MetaTrader 4", "MetaTrader 5", "NinjaTrader", "TradingView", "Interactive Brokers TWS"]
+    }
+  },
+  {
+    "plan_name": "D8",
+    "type": "windows_vps",
+    "prices": [
+      {"tenure": 1, "price_inr": 3561.55, "price": 37.78, "price_eur": 34.28, "price_gbp": 28.60},
+      {"tenure": 3, "price_inr": 3374.10, "price": 107.38, "price_eur": 32.47, "price_gbp": 27.09},
+      {"tenure": 6, "price_inr": 2655.54, "price": 169.02, "price_eur": 25.55, "price_gbp": 21.32},
+      {"tenure": 12, "price_inr": 2499.33, "price": 318.15, "price_eur": 24.05, "price_gbp": 20.06}
+    ],
+    "renewal_price": [
+      {"tenure": 1, "price_inr": 3749.0, "price": 38.77, "price_eur": 36.08, "price_gbp": 30.10},
+      {"tenure": 3, "price_inr": 3749.0, "price": 39.77, "price_eur": 36.08, "price_gbp": 30.10},
+      {"tenure": 6, "price_inr": 3124.17, "price": 33.14, "price_eur": 30.06, "price_gbp": 25.08},
+      {"tenure": 12, "price_inr": 3124.17, "price": 33.14, "price_eur": 30.06, "price_gbp": 25.08}
+    ],
+    "features": {
+      "cpu_cores": 4,
+      "cpu_model": "Intel Xeon Platinum",
+      "ram_gb": 8,
+      "storage_gb": 160,
+      "storage_type": "NVMe SSD",
+      "operating_system": "Windows Server 2022 Standard",
+      "windows_license": true,
+      "virtualization": true,
+      "administrator_access": true,
+      "full_admin_access": true,
+      "remote_desktop": true,
+      "rdp_access": true,
+      "rdp_protocol": true,
+      "dedicated_resources": true,
+      "bandwidth": true,
+      "unmetered_bandwidth": true,
+      "network_port_gbps": 1,
+      "azure_powered": true,
+      "enterprise_firewall": true,
+      "ddos_protection": true,
+      "network_encryption": true,
+      "isolated_environment": true,
+      "threat_monitoring": true,
+      "security_updates": true,
+      "automatic_security_patching": true,
+      "security_audits": true,
+      "ip_access_restrictions": true,
+      "two_factor_authentication_configuration": true,
+      "user_permission_management": true,
+      "login_monitoring": true,
+      "security_alerts": true,
+      "backup_options": true,
+      "extended_backup_options": true,
+      "instant_activation": true,
+      "setup_time_minutes": 5,
+      "managed_support": true,
+      "server_monitoring": true,
+      "performance_monitoring": true,
+      "network_monitoring": true,
+      "server_health_monitoring": true,
+      "support_priority": "Premium",
+      "support_24_7": true,
+      "support_365_days": true,
+      "support_channels": ["Live Chat", "Ticket", "Email", "Phone", "Remote Assistance"],
+      "initial_setup_assistance": true,
+      "security_configuration_assistance": true,
+      "software_installation_assistance": true,
+      "performance_optimization_assistance": true,
+      "server_upgrade_available": true,
+      "no_long_term_contract": true,
+      "uptime_guarantee": 99.99,
+      "server_os_updates": true,
+      "rdp_mobile_access": true,
+      "rdp_windows_client_access": true,
+      "clipboard_support": true,
+      "file_transfer": true,
+      "multiple_monitor_support": true,
+      "trading_platform_support": true,
+      "compatible_software": ["MetaTrader 4", "MetaTrader 5", "NinjaTrader", "TradingView", "Interactive Brokers TWS"]
+    }
+  },
+  {
+    "plan_name": "D16",
+    "type": "windows_vps",
+    "prices": [
+      {"tenure": 1, "price_inr": 7045.20, "price": 74.74, "price_eur": 67.79, "price_gbp": 56.56},
+      {"tenure": 3, "price_inr": 6674.40, "price": 70.80, "price_eur": 64.23, "price_gbp": 53.58},
+      {"tenure": 6, "price_inr": 5253.0, "price": 55.72, "price_eur": 50.55, "price_gbp": 42.17},
+      {"tenure": 12, "price_inr": 4944.0, "price": 52.45, "price_eur": 47.58, "price_gbp": 39.69}
+    ],
+    "renewal_price": [
+      {"tenure": 1, "price_inr": 7416.0, "price": 78.67, "price_eur": 71.36, "price_gbp": 59.54},
+      {"tenure": 3, "price_inr": 7416.0, "price": 78.67, "price_eur": 71.36, "price_gbp": 59.54},
+      {"tenure": 6, "price_inr": 6180.0, "price": 65.56, "price_eur": 59.47, "price_gbp": 49.61},
+      {"tenure": 12, "price_inr": 6180.0, "price": 65.56, "price_eur": 59.47, "price_gbp": 49.61}
+    ],
+    "features": {
+      "cpu_cores": 8,
+      "cpu_model": "Intel Xeon Platinum",
+      "ram_gb": 16,
+      "storage_gb": 320,
+      "storage_type": "NVMe SSD",
+      "operating_system": "Windows Server 2022 Standard",
+      "windows_license": true,
+      "virtualization": true,
+      "administrator_access": true,
+      "full_admin_access": true,
+      "remote_desktop": true,
+      "rdp_access": true,
+      "rdp_protocol": true,
+      "dedicated_resources": true,
+      "bandwidth": true,
+      "unmetered_bandwidth": true,
+      "network_port_gbps": 1,
+      "azure_powered": true,
+      "enterprise_firewall": true,
+      "ddos_protection": true,
+      "network_encryption": true,
+      "isolated_environment": true,
+      "threat_monitoring": true,
+      "security_updates": true,
+      "automatic_security_patching": true,
+      "security_audits": true,
+      "ip_access_restrictions": true,
+      "two_factor_authentication_configuration": true,
+      "user_permission_management": true,
+      "login_monitoring": true,
+      "security_alerts": true,
+      "backup_options": true,
+      "extended_backup_options": true,
+      "instant_activation": true,
+      "setup_time_minutes": 5,
+      "managed_support": true,
+      "server_monitoring": true,
+      "performance_monitoring": true,
+      "network_monitoring": true,
+      "server_health_monitoring": true,
+      "support_priority": "Priority",
+      "advanced_monitoring": true,
+      "enhanced_security": true,
+      "expanded_user_access": true,
+      "support_24_7": true,
+      "support_365_days": true,
+      "support_channels": ["Live Chat", "Ticket", "Email", "Phone", "Remote Assistance"],
+      "initial_setup_assistance": true,
+      "security_configuration_assistance": true,
+      "software_installation_assistance": true,
+      "performance_optimization_assistance": true,
+      "server_upgrade_available": true,
+      "no_long_term_contract": true,
+      "uptime_guarantee": 99.99,
+      "server_os_updates": true,
+      "rdp_mobile_access": true,
+      "rdp_windows_client_access": true,
+      "clipboard_support": true,
+      "file_transfer": true,
+      "multiple_monitor_support": true,
+      "trading_platform_support": true,
+      "compatible_software": ["MetaTrader 4", "MetaTrader 5", "NinjaTrader", "TradingView", "Interactive Brokers TWS"]
+    }
+  },
+  {
+    "plan_name": "D32",
+    "type": "windows_vps",
+    "prices": [
+      {"tenure": 1, "price_inr": 14169.25, "price": 150.31, "price_eur": 136.35, "price_gbp": 113.75},
+      {"tenure": 3, "price_inr": 13423.50, "price": 142.40, "price_eur": 129.17, "price_gbp": 107.76},
+      {"tenure": 6, "price_inr": 10564.79, "price": 112.07, "price_eur": 101.67, "price_gbp": 84.81},
+      {"tenure": 12, "price_inr": 9943.33, "price": 105.48, "price_eur": 95.68, "price_gbp": 79.83}
+    ],
+    "renewal_price": [
+      {"tenure": 1, "price_inr": 14915.0, "price": 158.22, "price_eur": 143.53, "price_gbp": 119.74},
+      {"tenure": 3, "price_inr": 14915.0, "price": 158.22, "price_eur": 143.53, "price_gbp": 119.74},
+      {"tenure": 6, "price_inr": 12429.17, "price": 131.85, "price_eur": 119.61, "price_gbp": 99.78},
+      {"tenure": 12, "price_inr": 12429.17, "price": 131.85, "price_eur": 119.61, "price_gbp": 99.78}
+    ],
+    "features": {
+      "cpu_cores": 16,
+      "cpu_model": "Intel Xeon Platinum",
+      "ram_gb": 32,
+      "storage_gb": 640,
+      "storage_type": "NVMe SSD",
+      "operating_system": "Windows Server 2022 Standard",
+      "windows_license": true,
+      "virtualization": true,
+      "administrator_access": true,
+      "full_admin_access": true,
+      "remote_desktop": true,
+      "rdp_access": true,
+      "rdp_protocol": true,
+      "dedicated_resources": true,
+      "bandwidth": true,
+      "unmetered_bandwidth": true,
+      "network_port_gbps": 1,
+      "azure_powered": true,
+      "enterprise_firewall": true,
+      "ddos_protection": true,
+      "network_encryption": true,
+      "isolated_environment": true,
+      "threat_monitoring": true,
+      "security_updates": true,
+      "automatic_security_patching": true,
+      "security_audits": true,
+      "ip_access_restrictions": true,
+      "two_factor_authentication_configuration": true,
+      "user_permission_management": true,
+      "login_monitoring": true,
+      "security_alerts": true,
+      "backup_options": true,
+      "extended_backup_options": true,
+      "instant_activation": true,
+      "setup_time_minutes": 5,
+      "managed_support": true,
+      "server_monitoring": true,
+      "performance_monitoring": true,
+      "network_monitoring": true,
+      "server_health_monitoring": true,
+      "support_priority": "Highest",
+      "advanced_monitoring": true,
+      "enhanced_security": true,
+      "custom_security_configuration": true,
+      "advanced_performance_optimization": true,
+      "expanded_user_access": true,
+      "support_24_7": true,
+      "support_365_days": true,
+      "support_channels": ["Live Chat", "Ticket", "Email", "Phone", "Remote Assistance"],
+      "initial_setup_assistance": true,
+      "security_configuration_assistance": true,
+      "software_installation_assistance": true,
+      "performance_optimization_assistance": true,
+      "server_upgrade_available": true,
+      "no_long_term_contract": true,
+      "uptime_guarantee": 99.99,
+      "server_os_updates": true,
+      "rdp_mobile_access": true,
+      "rdp_windows_client_access": true,
+      "clipboard_support": true,
+      "file_transfer": true,
+      "multiple_monitor_support": true,
+      "trading_platform_support": true,
+      "compatible_software": ["MetaTrader 4", "MetaTrader 5", "NinjaTrader", "TradingView", "Interactive Brokers TWS"]
+    }
+  }
+]
+},
+
+{
+  "provider": "Liquid Web",
+  "plans": [
+    {
+      "plan_name": "4 GB RAM",
+      "type": "vps",
+      "prices": [
+        {"tenure": 1, "price": 55.0},
+        {"tenure": 12, "price": 49.50},
+        {"tenure": 24, "price": 46.75}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 55.0},
+        {"tenure": 12, "price": 55.0},
+        {"tenure": 24, "price": 55.0}
+      ],
+      "features": {
+        "managed": false,
+        "cpu": 2,
+        "ram": 4,
+        "storage": 80,
+        "storage_type": "SSD",
+        "bandwidth": 3000,
+        "unmetered_inbound_bandwidth": true,
+        "network_speed_gbps": 10,
+        "root_access": true,
+        "dedicated_ip": true,
+        "linux_available": true,
+        "windows_available": true,
+        "interworx_available": true,
+        "cpanel_available": true,
+        "plesk_available": true,
+        "cpanel_included": false,
+        "ddos_protection": true,
+        "api": true,
+        "fast_provisioning": true,
+        "scalable_resources": true,
+        "hardware_support": true,
+        "network_support": true,
+        "managed_os_updates": false,
+        "managed_security_patches": false,
+        "managed_firewall": false,
+        "managed_backups": false
+      }
+    },
+    {
+      "plan_name": "8 GB RAM",
+      "type": "vps",
+      "prices": [
+        {"tenure": 1, "price": 84.75},
+        {"tenure": 12, "price": 76.28},
+        {"tenure": 24, "price": 72.045}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 84.75},
+        {"tenure": 12, "price": 84.75},
+        {"tenure": 24, "price": 84.75}
+      ],
+      "features": {
+        "managed": false,
+        "cpu": 4,
+        "ram": 8,
+        "storage": 240,
+        "storage_type": "SSD",
+        "bandwidth": 5000,
+        "unmetered_inbound_bandwidth": true,
+        "network_speed_gbps": 10,
+        "root_access": true,
+        "dedicated_ip": true,
+        "linux_available": true,
+        "windows_available": true,
+        "interworx_available": true,
+        "cpanel_available": true,
+        "plesk_available": true,
+        "cpanel_included": false,
+        "ddos_protection": true,
+        "api": true,
+        "fast_provisioning": true,
+        "scalable_resources": true,
+        "hardware_support": true,
+        "network_support": true,
+        "managed_os_updates": false,
+        "managed_security_patches": false,
+        "managed_firewall": false,
+        "managed_backups": false
+      }
+    },
+    {
+      "plan_name": "16 GB RAM",
+      "type": "vps",
+      "prices": [
+        {"tenure": 1, "price": 132.5},
+        {"tenure": 12, "price": 119.25},
+        {"tenure": 24, "price": 112.63}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 132.5},
+        {"tenure": 12, "price": 132.5},
+        {"tenure": 24, "price": 132.5}
+      ],
+      "features": {
+        "managed": false,
+        "cpu": 6,
+        "ram": 16,
+        "storage": 440,
+        "storage_type": "SSD",
+        "bandwidth": 7000,
+        "unmetered_inbound_bandwidth": true,
+        "network_speed_gbps": 10,
+        "root_access": true,
+        "dedicated_ip": true,
+        "linux_available": true,
+        "windows_available": true,
+        "interworx_available": true,
+        "cpanel_available": true,
+        "plesk_available": true,
+        "cpanel_included": false,
+        "ddos_protection": true,
+        "api": true,
+        "fast_provisioning": true,
+        "scalable_resources": true,
+        "hardware_support": true,
+        "network_support": true,
+        "managed_os_updates": false,
+        "managed_security_patches": false,
+        "managed_firewall": false,
+        "managed_backups": false
+      }
+    }
+  ]
+}
+,
+{
+  "provider": "Hostycare",
+  "plans": [
+    {
+      "plan_name": "WVS-4",
+      "type": "vps",
+      "prices": [
+        {"tenure": 1, "price_inr": 1999.0, "price": 23.51, "price_eur": 21.05},
+        {"tenure": 2, "price_inr": 1899.0, "price": 22.33, "price_eur": 20.00},
+        {"tenure": 12, "price_inr": 1699.0, "price": 19.98, "price_eur": 17.89},
+        {"tenure": 24, "price_inr": 1499.0, "price": 17.63, "price_eur": 15.78}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price_inr": 1999.0, "price": 23.51, "price_eur": 21.05},
+        {"tenure": 2, "price_inr": 1899.0, "price": 22.33, "price_eur": 20.00},
+        {"tenure": 12, "price_inr": 1699.0, "price": 19.98, "price_eur": 17.89},
+        {"tenure": 24, "price_inr": 1499.0, "price": 17.63, "price_eur": 15.78}
+      ],
+      "features": {
+        "windows": true,
+        "linux": false,
+        "windows_license_included": null,
+        "managed": null,
+        "cpu_model": "AMD EPYC 9554",
+        "cpu": 2,
+        "cpu_turbo_frequency_ghz": 3.75,
+        "ram": 4,
+        "ram_type": "DDR5",
+        "storage": 60,
+        "storage_type": "NVMe",
+        "raid": "RAID 1",
+        "bandwidth": 8000,
+        "dedicated_ips": 1,
+        "server_location": "India",
+        "remote_desktop": true,
+        "administrator_access": true,
+        "firewall": true,
+        "free_migration": true,
+        "ssl": true,
+        "unlimited_ssl": true,
+        "daily_backups": true,
+        "one_click_restore": true,
+        "scalable_resources": true,
+        "fast_provisioning": true,
+        "support_24_7": true,
+        "uptime_guarantee_percent": null,
+        "money_back_guarantee_days": 7
+      }
+    },
+    {
+      "plan_name": "WVS-8",
+      "type": "vps",
+      "prices": [
+        {"tenure": 1, "price_inr": 2499.0, "price": 29.39, "price_eur": 26.31},
+        {"tenure": 3, "price_inr": 2399.0, "price": 28.21, "price_eur": 25.36},
+        {"tenure": 12, "price_inr": 2199.0, "price": 25.86, "price_eur": 23.16},
+        {"tenure": 24, "price_inr": 1999.0, "price": 23.51, "price_eur": 21.05}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price_inr": 2499.0, "price": 29.39, "price_eur": 26.31},
+        {"tenure": 3, "price_inr": 2399.0, "price": 28.21, "price_eur": 25.36},
+        {"tenure": 12, "price_inr": 2199.0, "price": 25.86, "price_eur": 23.16},
+        {"tenure": 24, "price_inr": 1999.0, "price": 23.51, "price_eur": 21.05}
+      ],
+      "features": {
+        "windows": true,
+        "linux": false,
+        "windows_license_included": null,
+        "managed": null,
+        "cpu_model": "AMD EPYC 9554",
+        "cpu": 4,
+        "cpu_turbo_frequency_ghz": 3.75,
+        "ram": 8,
+        "ram_type": "DDR5",
+        "storage": 120,
+        "storage_type": "NVMe",
+        "raid": "RAID 1",
+        "bandwidth": 16000,
+        "dedicated_ips": 1,
+        "server_location": "India",
+        "remote_desktop": true,
+        "administrator_access": true,
+        "firewall": true,
+        "free_migration": true,
+        "ssl": true,
+        "unlimited_ssl": true,
+        "daily_backups": true,
+        "one_click_restore": true,
+        "scalable_resources": true,
+        "fast_provisioning": true,
+        "support_24_7": true,
+        "uptime_guarantee_percent": null,
+        "money_back_guarantee_days": 7
+      }
+    },
+    {
+      "plan_name": "WVS-16",
+      "type": "vps",
+      "prices": [
+        {"tenure": 1, "price_inr": 3999.0, "price": 47.03, "price_eur": 42.11},
+        {"tenure": 3, "price_inr": 3399.0, "price": 39.97, "price_eur": 35.79},
+        {"tenure": 12, "price_inr": 3299.0, "price": 38.80, "price_eur": 34.74},
+        {"tenure": 24, "price_inr": 3099.0, "price": 36.44, "price_eur": 32.63}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price_inr": 3999.0, "price": 47.03, "price_eur": 42.11},
+        {"tenure": 3, "price_inr": 3399.0, "price": 39.97, "price_eur": 35.79},
+        {"tenure": 12, "price_inr": 3299.0, "price": 38.80, "price_eur": 34.74},
+        {"tenure": 24, "price_inr": 3099.0, "price": 36.44, "price_eur": 32.63}
+      ],
+      "features": {
+        "windows": true,
+        "linux": false,
+        "windows_license_included": null,
+        "managed": null,
+        "cpu_model": "AMD EPYC 9554",
+        "cpu": 8,
+        "cpu_turbo_frequency_ghz": 3.75,
+        "ram": 16,
+        "ram_type": "DDR5",
+        "storage": 240,
+        "storage_type": "NVMe",
+        "raid": "RAID 1",
+        "bandwidth": 32000,
+        "dedicated_ips": 1,
+        "server_location": "India",
+        "remote_desktop": true,
+        "administrator_access": true,
+        "firewall": true,
+        "free_migration": true,
+        "ssl": true,
+        "unlimited_ssl": true,
+        "daily_backups": true,
+        "one_click_restore": true,
+        "scalable_resources": true,
+        "fast_provisioning": true,
+        "support_24_7": true,
+        "uptime_guarantee_percent": null,
+        "money_back_guarantee_days": 7
+      }
+    },
+    {
+      "plan_name": "WVH-32",
+      "type": "vps",
+      "prices": [
+        {"tenure": 1, "price_inr": 5499.0, "price": 64.67, "price_eur": 57.90},
+        {"tenure": 3, "price_inr": 4099.0, "price": 48.20, "price_eur": 43.16},
+        {"tenure": 12, "price_inr": 3999.0, "price": 47.03, "price_eur": 42.11},
+        {"tenure": 24, "price_inr": 3799.0, "price": 44.68, "price_eur": 40.00}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price_inr": 5499.0, "price": 64.67, "price_eur": 57.90},
+        {"tenure": 3, "price_inr": 4099.0, "price": 48.20, "price_eur": 43.16},
+        {"tenure": 12, "price_inr": 3999.0, "price": 47.03, "price_eur": 42.11},
+        {"tenure": 24, "price_inr": 3799.0, "price": 44.68, "price_eur": 40.00}
+      ],
+      "features": {
+        "windows": true,
+        "linux": false,
+        "windows_license_included": null,
+        "managed": null,
+        "cpu_model": "AMD EPYC 9554",
+        "cpu": 8,
+        "cpu_turbo_frequency_ghz": 3.75,
+        "ram": 32,
+        "ram_type": "DDR5",
+        "storage": 480,
+        "storage_type": "NVMe",
+        "raid": "RAID 1",
+        "bandwidth": 48000,
+        "dedicated_ips": 1,
+        "server_location": "India",
+        "remote_desktop": true,
+        "administrator_access": true,
+        "firewall": true,
+        "free_migration": true,
+        "ssl": true,
+        "unlimited_ssl": true,
+        "daily_backups": true,
+        "one_click_restore": true,
+        "scalable_resources": true,
+        "fast_provisioning": true,
+        "support_24_7": true,
+        "uptime_guarantee_percent": null,
+        "money_back_guarantee_days": 7
+      }
+    }
+  ]
+},
+  {
+      "provider_name": "Webcentral",
+      "plans": [
+        {
+          "plan_name": "VPS Windows I",
+          "type": "vps",
+          "management_type": "unmanaged",
+          "operating_system_family": "Windows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 76.99,
+              "price_eur": 74.46,
+              "price_gbp": 62.15
+            },
+            {
+              "tenure": 12,
+              "price": 46.19,
+              "price_eur": 44.68,
+              "price_gbp": 37.29
+            },
+            {
+              "tenure": 24,
+              "price": 53.89,
+              "price_eur": 52.12,
+              "price_gbp": 43.5
+            },
+            {
+              "tenure": 36,
+              "price": 53.89,
+              "price_eur": 52.12,
+              "price_gbp": 43.5
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 76.99,
+              "price_eur": 74.46,
+              "price_gbp": 62.15
+            },
+            {
+              "tenure": 12,  
+              "price": 76.99,
+              "price_eur": 74.46,
+              "price_gbp": 62.15
+            },
+            {
+              "tenure": 24,
+              "price": 76.99,
+              "price_eur": 74.46,
+              "price_gbp": 62.15
+            },
+            {
+              "tenure": 36,
+              "price": 76.99,
+              "price_eur": 74.46,
+              "price_gbp": 62.15
+            }
+          ],
+          "features": {
+            "vcpus": 2,
+            "ram_gb": 4,
+            "storage_gb": 80,
+            "storage_type": "NVMe",
+            "bandwidth": "Unlimited",
+            "windows_version": "Windows Server 2022",
+            "root_access": true,
+            "weekly_backups": true,
+            "data_center_selection": true,
+            "supported_currencies": [
+              "USD",
+              "EUR",
+              "GBP",
+              "AUD",
+              "CAD"
+            ]
+          }
+        },
+        {
+          "plan_name": "VPS Windows II",
+          "type": "vps",
+          "management_type": "unmanaged",
+          "operating_system_family": "Windows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 115.0,
+              "price_eur": 102.73,
+              "price_gbp": 85.74
+            },
+            {
+              "tenure": 12,
+              "price": 69.0,
+              "price_eur": 61.64,
+              "price_gbp": 51.44
+            },
+            {
+              "tenure": 24,
+              "price": 80.5,
+              "price_eur": 71.91,
+              "price_gbp": 60.02
+            },
+            {
+              "tenure": 36,
+              "price": 80.5,
+              "price_eur": 71.91,
+              "price_gbp": 60.02
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 115.0,
+              "price_eur": 102.73,
+              "price_gbp": 85.74
+            },
+            {
+              "tenure": 12,
+              "price": 115.0,
+              "price_eur": 102.73,
+              "price_gbp": 85.74
+            },
+            {
+              "tenure": 24,
+              "price": 115.0,
+              "price_eur": 102.73,
+              "price_gbp": 85.74
+            },
+            {
+              "tenure": 36,
+              "price": 115.0,
+              "price_eur": 102.73,
+              "price_gbp": 85.74
+            }
+          ],
+          "features": {
+            "vcpus": 4,
+            "ram_gb": 8,
+            "storage_gb": 160,
+            "storage_type": "NVMe",
+            "bandwidth": "Unlimited",
+            "windows_version": "Windows Server 2022",
+            "root_access": true,
+            "weekly_backups": true,
+            "data_center_selection": true,
+            "supported_currencies": [
+              "USD",
+              "EUR",
+              "GBP",
+              "AUD",
+              "CAD"
+            ]
+          }
+        },
+        {
+          "plan_name": "VPS Windows III",
+          "type": "vps",
+          "management_type": "unmanaged",
+          "operating_system_family": "Windows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 159.0,
+              "price_eur": 154.12,
+              "price_gbp": 128.63
+            },
+            {
+              "tenure": 12,
+              "price": 95.4,
+              "price_eur": 92.47,
+              "price_gbp": 77.18
+            },
+            {
+              "tenure": 24,
+              "price": 111.3,
+              "price_eur": 107.88,
+              "price_gbp": 90.04
+            },
+            {
+              "tenure": 36,
+              "price": 111.3,
+              "price_eur": 107.88,
+              "price_gbp": 90.04
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 159.0,
+              "price_eur": 154.12,
+              "price_gbp": 128.63
+            },
+            {
+              "tenure": 12,
+              "price": 159.0,
+              "price_eur": 154.12,
+              "price_gbp": 128.63
+            },
+            {
+              "tenure": 24,
+              "price": 159.0,
+              "price_eur": 154.12,
+              "price_gbp": 128.63
+            },
+            {
+              "tenure": 36,
+              "price": 159.0,
+              "price_eur": 154.12,
+              "price_gbp": 128.63
+            }
+          ],
+          "features": {
+            "vcpus": 8,
+            "ram_gb": 16,
+            "storage_gb": 320,
+            "storage_type": "NVMe",
+            "bandwidth": "Unlimited",
+            "windows_version": "Windows Server 2022",
+            "root_access": true,
+            "weekly_backups": true,
+            "data_center_selection": true,
+            "supported_currencies": [
+              "USD",
+              "EUR",
+              "GBP",
+              "AUD",
+              "CAD"
+            ]
+          }
+        },
+        {
+          "plan_name": "VPS Windows IV",
+          "type": "vps",
+          "management_type": "unmanaged",
+          "operating_system_family": "Windows",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 277.0,
+              "price_eur": 263.96,
+              "price_gbp": 220.30
+            },
+            {
+              "tenure": 12,
+              "price": 166.2,
+              "price_eur": 158.38,
+              "price_gbp": 132.18
+            },
+            {
+              "tenure": 24,
+              "price": 193.9,
+              "price_eur": 184.77,
+              "price_gbp": 154.21
+            },
+            {
+              "tenure": 36,
+              "price": 193.9,
+              "price_eur": 184.77,
+              "price_gbp": 154.21
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 277.0,
+              "price_eur": 263.96,
+              "price_gbp": 220.30
+            },
+            {
+              "tenure": 12,
+              "price": 277.0,
+              "price_eur": 263.96,
+              "price_gbp": 220.30
+            },
+            {
+              "tenure": 24,
+              "price": 277.0,
+              "price_eur": 263.96,
+              "price_gbp": 220.30
+            },
+            {
+              "tenure": 36,
+              "price": 277.0,
+              "price_eur": 263.96,
+              "price_gbp": 220.30
+            }
+          ],
+          "features": {
+            "vcpus": 16,
+            "ram_gb": 32,
+            "storage_gb": 640,
+            "storage_type": "NVMe",
+            "bandwidth": "Unlimited",
+            "windows_version": "Windows Server 2022",
+            "root_access": true,
+            "weekly_backups": true,
+            "data_center_selection": true,
+            "supported_currencies": [
+              "USD",
+              "EUR",
+              "GBP",
+              "AUD",
+              "CAD"
+            ]
+          }
+          
+        }
+      ]
+    }
+    ,
+      {
+    "provider_name": "Host.co.in",
+    "plans": [
+  {
+    "plan_name": "SM-W1",
+    "type": "vps",
+    "management_type": "unmanaged",
+    "operating_system_family": "Windows",
+    "prices": [
+      {
+        "tenure": 1,
+        "price": 13.99,
+        "price_inr": 2399.0
+      },
+      {
+        "tenure": 6,
+        "price": 9.79,
+        "price_inr": 1679.0
+      },
+      {
+        "tenure": 12,
+        "price": 6.99,
+        "price_inr": 1199.0
+      }
+    ],
+    "renewal_price": [
+      {
+        "tenure": 1,
+        "price": 13.99,
+        "price_inr": 2399.0
+      },
+      {
+        "tenure": 6,
+        "price": 13.99,
+        "price_inr": 2399.0
+      },
+      {
+        "tenure": 12,
+        "price": 13.99,
+        "price_inr": 2399.0
+      }
+    ],
+    "features": {
+      "vcpus": 2,
+      "ram_gb": 4,
+      "ram_type": "DDR5",
+      "storage_gb": 75,
+      "storage_type": "NVMe SSD",
+      "bandwidth": 1000,
+      "network_speed_gbps": 1,
+      "moneyback": 7,
+      "processor": "4th Gen AMD EPYC",
+      "buy_and_renew_same_cost": true
+    }
+  },
+  {
+    "plan_name": "SM-W2",
+    "type": "vps",
+    "management_type": "unmanaged",
+    "operating_system_family": "Windows",
+    "prices": [
+      {
+        "tenure": 1,
+        "price": 27.99,
+        "price_inr": 3999.0
+      },
+      {
+        "tenure": 6,
+        "price": 19.59,
+        "price_inr": 2799.0
+      },
+      {
+        "tenure": 12,
+        "price": 13.99,
+        "price_inr": 1999.0
+      }
+    ],
+    "renewal_price": [
+      {
+        "tenure": 1,
+        "price": 27.99,
+        "price_inr": 3999.0
+      },
+      {
+        "tenure": 6,
+        "price": 27.99,
+        "price_inr": 3999.0
+      },
+      {
+        "tenure": 12,
+        "price": 27.99,
+        "price_inr": 3999.0
+      }
+    ],
+    "features": {
+      "vcpus": 3,
+      "ram_gb": 8,
+      "ram_type": "DDR5",
+      "storage_gb": 150,
+      "storage_type": "NVMe SSD",
+      "bandwidth": 2000,
+      "network_speed_gbps": 1,
+      "moneyback": 7,
+      "processor": "4th Gen AMD EPYC",
+      "buy_and_renew_same_cost": true
+    }
+  },
+  {
+    "plan_name": "SM-W3",
+    "type": "vps",
+    "management_type": "unmanaged",
+    "operating_system_family": "Windows",
+    "prices": [
+      {
+        "tenure": 1,
+        "price": 55.99,
+        "price_inr": 6499.0
+      },
+      {
+        "tenure": 6,
+        "price": 39.19,
+        "price_inr": 4549.0
+      },
+      {
+        "tenure": 12,
+        "price": 27.99,
+        "price_inr": 3249.0
+      }
+    ],
+    "renewal_price": [
+      {
+        "tenure": 1,
+        "price": 55.99,
+        "price_inr": 6499.0
+      },
+      {
+        "tenure": 6,
+        "price": 55.99,
+        "price_inr": 6499.0
+      },
+      {
+        "tenure": 12,
+        "price": 55.99,
+        "price_inr": 6499.0
+      }
+    ],
+    "features": {
+      "vcpus": 4,
+      "ram_gb": 16,
+      "ram_type": "DDR5",
+      "storage_gb": 250,
+      "storage_type": "NVMe SSD",
+      "bandwidth": 3000,
+      "network_speed_gbps": 1,
+      "moneyback": 7,
+      "processor": "4th Gen AMD EPYC",
+      "buy_and_renew_same_cost": true
+    }
+  },
+  {
+    "plan_name": "SM-W4",
+    "type": "vps",
+    "management_type": "unmanaged",
+    "operating_system_family": "Windows",
+    "prices": [
+      {
+        "tenure": 1,
+        "price": 125.99,
+        "price_inr": 1199.0
+      },
+      {
+        "tenure": 6,
+        "price": 88.19,
+        "price_inr": 8399.0
+      },
+      {
+        "tenure": 12,
+        "price": 62.99,
+        "price_inr": 5999.0
+      }
+    ],
+    "renewal_price": [
+      {
+        "tenure": 1,
+        "price": 125.99,
+        "price_inr": 1199.0
+      },
+      {
+        "tenure": 6,
+        "price": 125.99,
+        "price_inr": 1199.0
+      },
+      {
+        "tenure": 12,
+        "price": 125.99,
+        "price_inr": 1199.0
+      }
+    ],
+    "features": {
+      "vcpus": 8,
+      "ram_gb": 32,
+      "ram_type": "DDR5",
+      "storage_gb": 400,
+      "storage_type": "NVMe SSD",
+      "bandwidth": 4000,
+      "network_speed_gbps": 1,
+      "moneyback": 7,
+      "processor": "4th Gen AMD EPYC",
+      "buy_and_renew_same_cost": true
+    }
+  }
+]
+  }
+  ,
+    {
+    "provider_name": "MilesWeb",
+    "plans": [
+      {
+        "plan_name": "SM-W1",
+        "type": "vps",
+        "source_url": "https://www.milesweb.in/hosting/vps-hosting/",
+        "management_type": "unmanaged",
+        "operating_system_family": "Windows",
+        "prices": [
+          {
+            "tenure": 1,
+            "price_inr": 2499
+          },
+          {
+            "tenure": 12,
+            "price_inr": 1299
+          },
+          {
+            "tenure": 24,
+            "price_inr": 899
+          }
+        ],
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price_inr": 2499
+          },
+          {
+            "tenure": 12,
+            "price_inr": 2149
+          },
+          {
+            "tenure": 24,
+            "price_inr": 1849
+          }
+        ],
+        "features": {
+          "vcpus": 2,
+          "ram_gb": 4,
+          "storage_gb": 50,
+          "storage_type": "NVMe",
+          "bandwidth": 4000,
+          "network_speed_gbps": 1,
+          "dedicated_ips": 1,
+          "remote_desktop_access": true,
+          "moneyback": 30
+        },
+        "notes": "Displayed promotional monthly price and monthly renewal rate. Billing term was not specified in captured text."
+      },
+      {
+        "plan_name": "SM-W2",
+        "type": "vps",
+        "source_url": "https://www.milesweb.in/hosting/vps-hosting/",
+        "management_type": "unmanaged",
+        "operating_system_family": "Windows",
+        "prices": [
+          {
+            "tenure": 1,
+            "price_inr": 3499
+          },
+          {
+            "tenure": 12,
+            "price_inr": 1999
+          },
+          {
+            "tenure": 24,
+            "price_inr": 1099
+          }
+        ],
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price_inr": 3499
+          },
+          {
+            "tenure": 12,
+            "price_inr": 3249
+          },
+          {
+            "tenure": 24,
+            "price_inr": 2549
+          }
+        ],
+        "features": {
+          "vcpus": 2,
+          "ram_gb": 8,
+          "storage_gb": 100,
+          "storage_type": "NVMe",
+          "bandwidth": 8000,
+          "network_speed_gbps": 1,
+          "dedicated_ips": 1,
+          "remote_desktop_access": true,
+          "moneyback": 30
+        },
+        "notes": "Displayed promotional monthly price and monthly renewal rate. Billing term was not specified in captured text."
+      },
+      {
+        "plan_name": "SM-W3",
+        "type": "vps",
+        "source_url": "https://www.milesweb.in/hosting/vps-hosting/",
+        "management_type": "unmanaged",
+        "operating_system_family": "Windows",
+        "prices": [
+          {
+            "tenure": 1,
+            "price_inr": 5499
+          },
+          {
+            "tenure": 12,
+            "price_inr": 2999
+          },
+          {
+            "tenure": 24,
+            "price_inr": 1699
+          }
+        ],
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price_inr": 5499
+          },
+          {
+            "tenure": 12,
+            "price_inr": 4249
+          },
+          {
+            "tenure": 24,
+            "price_inr": 3949
+          } 
+        ],
+        "features": {
+          "vcpus": 4,
+          "ram_gb": 16,
+          "storage_gb": 200,
+          "storage_type": "NVMe",
+          "bandwidth": 16000,
+          "network_speed_gbps": 1,
+          "dedicated_ips": 1,
+          "remote_desktop_access": true,
+          "moneyback": 30
+        },
+        "notes": "Displayed promotional monthly price and monthly renewal rate. Billing term was not specified in captured text."
+      },
+      {
+        "plan_name": "SM-W4",
+        "type": "vps",
+        "source_url": "https://www.milesweb.in/hosting/vps-hosting/",
+        "management_type": "unmanaged",
+        "operating_system_family": "Windows",
+        "prices": [
+          {
+            "tenure": 1,
+            "price_inr": 8499
+          },
+          {
+            "tenure": 12,
+            "price_inr": 4999
+          },
+          {
+            "tenure": 24,
+            "price_inr": 2999
+          }
+        ],
+        "renewal_price": [
+          {
+            "tenure": 1,
+            "price_inr": 8499
+          },
+          {
+            "tenure": 12,
+            "price_inr": 7249
+          },
+          {
+            "tenure": 24,
+            "price_inr": 6949
+          }
+        ],
+        "features": {
+          "vcpus": 8,
+          "ram_gb": 32,
+          "storage_gb": 400,
+          "storage_type": "NVMe",
+          "bandwidth": 32000,
+          "network_speed_gbps": 1,
+          "dedicated_ips": 1,
+          "remote_desktop_access": true,
+          "moneyback": 30
+        },
+        "notes": "Displayed promotional monthly price and monthly renewal rate. Billing term was not specified in captured text."
+      }
+    ]
+  },
+      {
+  "provider_name": "Doteasy",
+  "plans": [
+    {
+      "plan_name": "4GB Optimized",
+      "management_type": "unmanaged",
+      "operating_system_family": "Windows",
+      "prices": [
+        {"tenure": 1, "price": 41.67, "price_eur": 37.98, "price_gbp": 31.70, "price_inr": 3894.79},
+        {"tenure": 12, "price": 35.72, "price_eur": 32.55, "price_gbp": 27.17, "price_inr": 3338.39},
+        {"tenure": 24, "price": 35.72, "price_eur": 32.55, "price_gbp": 27.17, "price_inr": 3338.39},
+        {"tenure": 36, "price": 41.67, "price_eur": 37.98, "price_gbp": 31.70, "price_inr": 3894.79}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 59.53, "price_eur": 54.26, "price_gbp": 45.28, "price_inr": 5563.98},
+        {"tenure": 12, "price": 59.53, "price_eur": 54.26, "price_gbp": 45.28, "price_inr": 5563.98},
+        {"tenure": 24, "price": 59.53, "price_eur": 54.26, "price_gbp": 45.28, "price_inr": 5563.98},
+        {"tenure": 36, "price": 59.53, "price_eur": 54.26, "price_gbp": 45.28, "price_inr": 5563.98}
+      ],
+      "features": {
+        "cpu_cores": 2,
+        "ram": "4GB",
+        "drives": "80GB NVMe",
+        "operating_system": "Windows 2022"
+      }
+    },
+    {
+      "plan_name": "8GB Optimized",
+      "management_type": "unmanaged",
+      "operating_system_family": "Windows",
+      "prices": [
+        {"tenure": 1, "price": 80.14, "price_eur": 73.04, "price_gbp": 60.96, "price_inr": 7489.97},
+        {"tenure": 12, "price": 68.69, "price_eur": 62.60, "price_gbp": 52.25, "price_inr": 6419.98},
+        {"tenure": 24, "price": 68.69, "price_eur": 62.60, "price_gbp": 52.25, "price_inr": 6419.98},
+        {"tenure": 36, "price": 80.13, "price_eur": 73.04, "price_gbp": 60.96, "price_inr":7489.97 }
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 114.48, "price_eur": 104.34, "price_gbp": 87.08, "price_inr": 10699.96},
+        {"tenure": 12, "price": 114.48, "price_eur": 104.34, "price_gbp": 87.08, "price_inr": 10699.96},
+        {"tenure": 24, "price": 114.48, "price_eur": 104.34, "price_gbp": 87.08, "price_inr": 10699.96},
+        {"tenure": 36, "price": 114.48, "price_eur": 104.34, "price_gbp": 87.08, "price_inr": 10699.96}
+      ],
+      "features": {
+        "cpu_cores": 4,
+        "ram": "8GB",
+        "drives": "160GB NVMe",
+        "operating_system": "Windows 2022"
+      }
+    },
+    {
+      "plan_name": "16GB Optimized",
+      "management_type": "unmanaged",
+      "operating_system_family": "Windows",
+      "prices": [
+        {"tenure": 1, "price": 144.24, "price_eur": 131.47, "price_gbp": 109.72, "price_inr": 13481.95},
+        {"tenure": 12, "price": 123.64, "price_eur": 112.68, "price_gbp": 94.05, "price_inr": 11555.96},
+        {"tenure": 24, "price": 123.64, "price_eur": 112.68, "price_gbp": 94.05, "price_inr": 11555.96},
+        {"tenure": 36, "price": 144.24, "price_eur": 131.46, "price_gbp": 109.72, "price_inr": 13481.95}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 206.06, "price_eur": 187.81, "price_gbp": 156.74, "price_inr": 19259.93},
+        {"tenure": 12, "price": 206.06, "price_eur": 187.81, "price_gbp": 156.74, "price_inr": 19259.93},
+        {"tenure": 24, "price": 206.06, "price_eur": 187.81, "price_gbp": 156.74, "price_inr": 19259.93},
+        {"tenure": 36, "price": 206.06, "price_eur": 187.81, "price_gbp": 156.74, "price_inr": 19259.93}
+      ],
+      "features": {
+        "cpu_cores": 8,
+        "ram": "16GB",
+        "drives": "320GB NVMe",
+        "operating_system": "Windows 2022"
+      }
+    },
+    {
+      "plan_name": "32GB Optimized",
+      "management_type": "unmanaged",
+      "operating_system_family": "Windows",
+      "prices": [
+        {"tenure": 1, "price": 240.40, "price_eur": 219.11, "price_gbp": 182.87, "price_inr": 22469.92},
+        {"tenure": 12, "price": 206.06, "price_eur": 187.81, "price_gbp": 156.74, "price_inr": 19259.93},
+        {"tenure": 24, "price": 206.06, "price_eur": 187.81, "price_gbp": 156.74, "price_inr": 19259.93},
+        {"tenure": 36, "price": 240.40, "price_eur": 219.11, "price_gbp": 182.87, "price_inr": 22469.92}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 343.43, "price_eur": 313.01, "price_gbp": 261.24, "price_inr": 32099.88},
+        {"tenure": 12, "price": 343.43, "price_eur": 313.01, "price_gbp": 261.24, "price_inr": 32099.88},
+        {"tenure": 24, "price": 343.43, "price_eur": 313.01, "price_gbp": 261.24, "price_inr": 32099.88},
+        {"tenure": 36, "price": 343.43, "price_eur": 313.01, "price_gbp": 261.24, "price_inr": 32099.88}
+      ],
+      "features": {
+        "cpu_cores": 16,
+        "ram": "32GB",
+        "drives": "640GB NVMe",
+        "operating_system": "Windows 2022"
+      }
+    }
+  ]
+},
+ {
+  "provider_name": "Zomro",
+  "plans": [
+        {
+      "plan_name": "Essential Intel",
+      "type": "vps",
+      "management_type": "unmanaged",
+      "operating_system_family": "Windows",
+      "prices": [
+        {"tenure": 1, "price": 9.18, "price_eur": 7.95, "price_gbp": 6.93},
+        {"tenure": 3, "price": 9.18, "price_eur": 7.95, "price_gbp": 6.93},
+        {"tenure": 6, "price": 9.18, "price_eur": 7.95, "price_gbp": 6.93},
+        {"tenure": 12, "price": 9.18, "price_eur": 7.95, "price_gbp": 6.93}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 9.18, "price_eur": 7.95, "price_gbp": 6.93},
+        {"tenure": 3, "price": 9.18, "price_eur": 7.95, "price_gbp": 6.93},
+        {"tenure": 6, "price": 9.18, "price_eur": 7.95, "price_gbp": 6.93},
+        {"tenure": 12, "price": 9.18, "price_eur": 7.95, "price_gbp": 6.93}
+      ],
+      "features": {
+        "processor": "Intel Xeon Gold (3.7 GHz)",
+        "cpu_cores": 1,
+        "ram": "2.5GB",
+        "drives": "15GB NVMe",
+        "monthly_traffic": "1TB",
+        "datacenter_location": "USA"
+      }
+    },
+    {
+      "plan_name": "Standard Intel",
+      "type": "vps",
+      "management_type": "unmanaged",
+      "operating_system_family": "Windows",
+      "prices": [
+        {"tenure": 1, "price": 16.11, "price_eur": 13.95, "price_gbp": 12.16},
+        {"tenure": 3, "price": 16.11, "price_eur": 13.95, "price_gbp": 12.16},
+        {"tenure": 6, "price": 16.11, "price_eur": 13.95, "price_gbp": 12.16},
+        {"tenure": 12, "price": 16.11, "price_eur": 13.95, "price_gbp": 12.16}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 16.11, "price_eur": 13.95, "price_gbp": 12.16},
+        {"tenure": 3, "price": 16.11, "price_eur": 13.95, "price_gbp": 12.16},
+        {"tenure": 6, "price": 16.11, "price_eur": 13.95, "price_gbp": 12.16},
+        {"tenure": 12, "price": 16.11, "price_eur": 13.95, "price_gbp": 12.16}
+      ],
+      "features": {
+        "processor": "Intel Xeon Gold (3.7 GHz)",
+        "cpu_cores": 2,
+        "ram": "5GB",
+        "drives": "35GB NVMe",
+        "monthly_traffic": "2TB",
+        "datacenter_location": "USA",
+        "supported_operating_systems": ["Linux", "Windows"],
+        "free_trial_days": 3
+      }
+    },
+    {
+      "plan_name": "Exclusive Intel",
+      "type": "vps",
+      "management_type": "unmanaged",
+      "operating_system_family": "Windows",
+      "prices": [
+        {"tenure": 1, "price": 29.97, "price_eur": 25.95, "price_gbp": 22.62},
+        {"tenure": 3, "price": 29.97, "price_eur": 25.95, "price_gbp": 22.62},
+        {"tenure": 6, "price": 29.97, "price_eur": 25.95, "price_gbp": 22.62},
+        {"tenure": 12, "price": 29.97, "price_eur": 25.95, "price_gbp": 22.62}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 29.97, "price_eur": 25.95, "price_gbp": 22.62},
+        {"tenure": 3, "price": 29.97, "price_eur": 25.95, "price_gbp": 22.62},
+        {"tenure": 6, "price": 29.97, "price_eur": 25.95, "price_gbp": 22.62},
+        {"tenure": 12, "price": 29.97, "price_eur": 25.95, "price_gbp": 22.62}
+      ],
+      "features": {
+        "processor": "Intel Xeon Gold (3.7 GHz)",
+        "cpu_cores": 4,
+        "ram": "10GB",
+        "drives": "70GB NVMe",
+        "monthly_traffic": "4TB",
+        "datacenter_location": "USA",
+        "supported_operating_systems": ["Linux", "Windows"],
+        "free_trial_days": 3
+      }
+    },
+    {
+      "plan_name": "Prime Intel",
+      "type": "vps",
+      "management_type": "unmanaged",
+      "operating_system_family": "Windows",
+      "prices": [
+        {"tenure": 1, "price": 43.82, "price_eur": 37.95, "price_gbp": 33.09},
+        {"tenure": 3, "price": 43.82, "price_eur": 37.95, "price_gbp": 33.09},
+        {"tenure": 6, "price": 43.82, "price_eur": 37.95, "price_gbp": 33.09},
+        {"tenure": 12, "price": 43.82, "price_eur": 37.95, "price_gbp": 33.09}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 43.82, "price_eur": 37.95, "price_gbp": 33.09},
+        {"tenure": 3, "price": 43.82, "price_eur": 37.95, "price_gbp": 33.09},
+        {"tenure": 6, "price": 43.82, "price_eur": 37.95, "price_gbp": 33.09},
+        {"tenure": 12, "price": 43.82, "price_eur": 37.95, "price_gbp": 33.09}
+      ],
+      "features": {
+        "processor": "Intel Xeon Gold (3.7 GHz)",
+        "cpu_cores": 6,
+        "ram": "15GB",
+        "drives": "100GB NVMe",
+        "monthly_traffic": "6TB",
+        "datacenter_location": "USA",
+        "supported_operating_systems": ["Linux", "Windows"],
+        "free_trial_days": 3
+      }
+    },
+    {
+      "plan_name": "Platinum Intel",
+      "type": "vps",
+      "management_type": "unmanaged",
+      "operating_system_family": "Windows",
+      "prices": [
+        {"tenure": 1, "price": 57.68, "price_eur": 49.95, "price_gbp": 43.55},
+        {"tenure": 3, "price": 57.68, "price_eur": 49.95, "price_gbp": 43.55},
+        {"tenure": 6, "price": 57.68, "price_eur": 49.95, "price_gbp": 43.55},
+        {"tenure": 12, "price": 57.68, "price_eur": 49.95, "price_gbp": 43.55}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 57.68, "price_eur": 49.95, "price_gbp": 43.55},
+        {"tenure": 3, "price": 57.68, "price_eur": 49.95, "price_gbp": 43.55},
+        {"tenure": 6, "price": 57.68, "price_eur": 49.95, "price_gbp": 43.55},
+        {"tenure": 12, "price": 57.68, "price_eur": 49.95, "price_gbp": 43.55}
+      ],
+      "features": {
+        "processor": "Intel Xeon Gold (3.7 GHz)",
+        "cpu_cores": 8,
+        "ram": "20GB",
+        "drives": "140GB NVMe",
+        "monthly_traffic": "8TB",
+        "datacenter_location": "USA",
+        "supported_operating_systems": ["Linux", "Windows"]
+      }
+    },
+    {
+      "plan_name": "Enterprise Intel",
+      "type": "vps",
+      "management_type": "unmanaged",
+      "operating_system_family": "Windows",
+      "prices": [
+        {"tenure": 1, "price": 86.55, "price_eur": 74.95, "price_gbp": 65.64},
+        {"tenure": 3, "price": 86.55, "price_eur": 74.95, "price_gbp": 65.64},
+        {"tenure": 6, "price": 86.55, "price_eur": 74.95, "price_gbp": 65.64},
+        {"tenure": 12, "price": 86.55, "price_eur": 74.95, "price_gbp": 65.64}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 86.55, "price_eur": 74.95, "price_gbp": 65.64},
+        {"tenure": 3, "price": 86.55, "price_eur": 74.95, "price_gbp": 65.64},
+        {"tenure": 6, "price": 86.55, "price_eur": 74.95, "price_gbp": 65.64},
+        {"tenure": 12, "price": 86.55, "price_eur": 74.95, "price_gbp": 65.64}
+      ],
+      "features": {
+        "processor": "Intel Xeon Gold (3.7 GHz)",
+        "cpu_cores": 12,
+        "ram": "30GB",
+        "drives": "210GB NVMe",
+        "monthly_traffic": "12TB",
+        "datacenter_location": "USA",
+        "supported_operating_systems": ["Linux", "Windows"]
+      }
+    },
+    {
+      "plan_name": "Ultimate Intel",
+      "type": "vps",
+      "management_type": "unmanaged",
+      "operating_system_family": "Windows",
+      "prices": [
+        {"tenure": 1, "price": 114.27, "price_eur": 98.95, "price_gbp": 86.27},
+        {"tenure": 3, "price": 114.27, "price_eur": 98.95, "price_gbp": 86.27},
+        {"tenure": 6, "price": 114.27, "price_eur": 98.95, "price_gbp": 86.27},
+        {"tenure": 12, "price": 114.27, "price_eur": 98.95, "price_gbp": 86.27}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 114.27, "price_eur": 98.95, "price_gbp": 86.27},
+        {"tenure": 3, "price": 114.27, "price_eur": 98.95, "price_gbp": 86.27},
+        {"tenure": 6, "price": 114.27, "price_eur": 98.95, "price_gbp": 86.27},
+        {"tenure": 12, "price": 114.27, "price_eur": 98.95, "price_gbp": 86.27}
+      ],
+      "features": {
+        "processor": "Intel Xeon Gold (3.7 GHz)",
+        "cpu_cores": 16,
+        "ram": "40GB",
+        "drives": "280GB NVMe",
+        "monthly_traffic": "16TB",
+        "datacenter_location": "USA",
+        "supported_operating_systems": ["Linux", "Windows"]
+      }
+    },
+    {
+      "plan_name": "Supreme Intel",
+      "type": "vps",
+      "management_type": "unmanaged",
+      "operating_system_family": "Windows",
+      "prices": [
+        {"tenure": 1, "price": 161.38, "price_eur": 146.95, "price_gbp": 128.12},
+        {"tenure": 3, "price": 161.38, "price_eur": 146.95, "price_gbp": 128.12},
+        {"tenure": 6, "price": 161.38, "price_eur": 146.95, "price_gbp": 128.12},
+        {"tenure": 12, "price": 161.38, "price_eur": 146.95, "price_gbp": 128.12}
+      ],
+      "renewal_price": [
+        {"tenure": 1, "price": 161.38, "price_eur": 146.95, "price_gbp": 128.12},
+        {"tenure": 3, "price": 161.38, "price_eur": 146.95, "price_gbp": 128.12},
+        {"tenure": 6, "price": 161.38, "price_eur": 146.95, "price_gbp": 128.12},
+        {"tenure": 12, "price": 161.38, "price_eur": 146.95, "price_gbp": 128.12}
+      ],
+      "features": {
+        "processor": "Intel Xeon Gold (3.7 GHz)",
+        "cpu_cores": 24,
+        "ram": "60GB",
+        "drives": "420GB NVMe",
+        "monthly_traffic": "24TB",
+        "datacenter_location": "USA",
+        "supported_operating_systems": ["Linux", "Windows"]
+      }
+    }
+  ]
+}
 ]

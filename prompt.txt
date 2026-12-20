@@ -1,0 +1,126 @@
+this is a example of plan in the provider.json :-
+
+      {
+        "provider_name": "Verpex",
+        "plans": [
+          {
+            "plan_name": "Unmanaged Windows Server - D4",
+            "type": "vps",
+            "prices": [
+              {
+                "tenure": 1,
+                "price": 18.0,
+                "price_inr": 1713.8,
+                "price_eur": 16.13,
+                "price_gbp": 13.51
+              },
+              {
+                "tenure": 12,
+                "price": 15.0,
+                "price_inr": 1428.16,
+                "price_eur": 13.45,
+                "price_gbp": 11.26
+              },
+              {
+                "tenure": 24,
+                "price": 15.0,
+                "price_inr": 1428.16,
+                "price_eur": 13.45,
+                "price_gbp": 11.26
+              }
+            ],
+            "renewal_price": [
+              {
+                "tenure": 1,
+                "price": 30.0,
+                "price_inr": 2856.33,
+                "price_eur": 26.89,
+                "price_gbp": 22.51
+              },
+              {
+                "tenure": 12,
+                "price": 30.0,
+                "price_inr": 2856.33,
+                "price_eur": 26.89,
+                "price_gbp": 22.51
+              },
+              {
+                "tenure": 24,
+                "price": 30.0,
+                "price_inr": 2856.33,
+                "price_eur": 26.89,
+                "price_gbp": 22.51
+              }
+            ],
+            "features": {
+              "cpu_cores": 2,
+              "ram": 4,
+              "storage": 80,
+              "storage_type": "NVMe",
+              "bandwidth": true,
+              "remote_desktop_access": true,
+              "control_panel": [
+                "Plesk",
+                "cPanel",
+                "DirectAdmin"
+              ],
+              "unlimited_websites": true,
+              "unlimited_email_accounts": true,
+              "dedicated_resources": true,
+              "free_ssl": true
+            }
+          }
+        ]
+      }
+
+
+this is the parameter input :- 
+
+let input = {
+    type: "webhosting",
+    ram : 2,
+    storage: 250,
+    cpu_core: 4,
+    website: 2,
+    currency: "usd",
+    priority: "cost",
+    include_domain : true,
+    traffic: 5000,
+    frustration: "poor customer support",
+    cdn: false,
+    experience: "beginner",
+    backup: 7,
+    security: true,
+    free_ssl: true,
+}
+
+
+the features field may have or may not have any of the features in the paramters, it is a not a fixed, schema, 
+also if a parementer like ram, storage and bandwith is true that mean it is unlimited or unmetered so keeep it maximum proiority
+
+score each plan out of 10.00, start with 10.00 and give negative marking for any requirement that is not fulfilled, with following paramter:-
+if fully fulfilled, not deduction
+if not fulfilled, ram , storage, cpu_core not fulfilled discard the plan
+if partially fulfilled or near close deduct 0.5 point
+
+in the end return top 10 of such plans and print it in the consoll
+
+i want a rust recommendation that does the following thing, first based on the type decide which json file to use like just give me the boiler plate code i will add the url of he json myself, 
+
+next after deciding which file to choose from choose some of he basic paramter like ram storage and cpu_cores  website according to the input , if plann doesn't have website feature assume website 1 as default for the plan
+
+next is price, if currecy is usd than choose price for comparison, similary price_inr, price_eur and price_gbp for inr, eur, gbp respectively, if a plan doesnt have the price in the currency choosen the skip it.
+
+priority there are multiple priority, 
+if priority is cost stick closely to the price feature of the input, 
+if support than pass for now we will put that functionatlity later
+if future growth than check the current price to pay and renewal price should be close to each other, give more credits to such plan
+
+if include domain is yes, than try the plans wih features like free_domain more
+
+now for the feature what frustrate you most:-
+for "value slow website", discard the plan with ram type ddr4 or storage_type not NVMe,
+for "high renewal close" discard plans whose renewal price is more than 1.5x of its current price
+for "poor customer support" discard plans pass for now we will add that functionaality later
+
+for feature backups: chose plans with value below or upto the given integer or if the backups is true, just pass it.

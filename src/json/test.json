@@ -1,263 +1,327 @@
-
 {
   "plans": [
     {
-      "plan_name": "Bronze",
-"prices": [
-  {
-    "tenure": 1,
-    "price": 0.60,
-    "price_inr":57.13,
-    "price_eur": 0.54,
-    "price_gbp": 0.45
-  },
-  {
-    "tenure": 12,
-    "price": 3.00,
-    "price_inr": 286.63,
-    "price_eur": 2.69,
-    "price_gbp": 2.25
-  },
-  {
-    "tenure": 36,
-    "price": 2.69,
-    "price_inr": 256.63,
-    "price_eur": 2.42,
-    "price_gbp": 2.02
-  }
-],
-      "type": "webhosting",
+      "plan_name": "Reseller 15",
+      "type": "reseller",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 19.80,
+          "price_inr": 1872.00,
+          "price_eur": 16.20,
+          "price_gbp": 14.40
+        },
+        {
+          "tenure": 12,
+          "price": 17.16,
+          "price_inr": 1622.40,
+          "price_eur": 14.04,
+          "price_gbp": 12.48
+        },
+        {
+          "tenure": 36,
+          "price": 14.74,
+          "price_inr": 1393.60,
+          "price_eur": 12.06,
+          "price_gbp": 10.72
+        }
+      ],
       "renewal_price": [
         {
           "tenure": 1,
-          "price": 6.00,
-          "price_inr": 571.27,
-    "price_eur": 5.38,
-    "price_gbp": 4.50
+          "price": 22.00,
+          "price_inr": 2080.00,
+          "price_eur": 18.00,
+          "price_gbp": 16.00
         },
         {
-    "tenure": 12,
-    "price": 6.00,
-    "price_inr": 571.27,
-    "price_eur": 5.38,
-    "price_gbp": 4.50
-  },
-  {
-    "tenure": 36,
-    "price": 5.99,
-    "price_inr": 570.08,
-    "price_eur": 5.37,
-    "price_gbp": 4.49
-  }
-      ],
-      "features": {
-        "websites": 1,
-        "storage_gb": 30,
-        "storage_type": "NVMe SSD",
-        "ram_gb": 1,
-        "cpu_cores": 1,
-        "email_accounts": true,
-        "databases": true,
-        "bandwidth": true,
-        "domain_aliases": true,
-        "backups": "daily",
-        "ssl": true,
-        "free_domain": true,
-        "free_domain_billing_restriction": "Not included with monthly billing; premium domains excluded",
-        "uptime_guarantee": 99.5,
-        "money_back_guarantee_days": 30,
-        "control_panel": "cPanel",
-        "web_server": "LiteSpeed",
-        "operating_environment": "CloudLinux",
-        "account_isolation": "CageFS",
-        "malware_scanning": true,
-        "free_migration": true,
-        "instant_setup": true,
-        "entry_processes": 30,
-        "inodes": true,
-        "iops": 1024,
-        "io_limit_mb_s": 50,
-        "mailbox_size_limit": true,
-        "imap_pop3": false,
-        "email_attachment_limit_mb": 100,
-        "hourly_email_sending_limit": 100,
-        "database_size_gb": 5,
-        "php_versions": "4.4 to 8.3",
-        "email_ticket_support": "24/7",
-        "live_chat_support": "24/7",
-        "phone_support": "24/7"
-      }
-    },
-    {
-      "plan_name": "Silver",
-"prices": [
-  {
-    "tenure": 1,
-    "price": 1.00,
-    "price_inr": 95.12,
-    "price_eur": 0.90,
-    "price_gbp": 0.75
-  },
-  {
-    "tenure": 12,
-    "price": 5.00,
-    "price_inr": 476.05,
-    "price_eur": 4.48,
-    "price_gbp": 3.75
-  },
-  {
-    "tenure": 36,
-    "price": 4.50,
-    "price_inr": 428.45,
-    "price_eur": 4.03,
-    "price_gbp": 3.38
-  }
-],      "type": "webhosting",
-      "renewal_price": [
-        {
-          "tenure": 1,
-          "price": 9.99,
-          "price_inr": 951.16,
-    "price_eur": 8.96,
-    "price_gbp":7.50
+          "tenure": 12,
+          "price": 22.00,
+          "price_inr": 2080.00,
+          "price_eur": 18.00,
+          "price_gbp": 16.00
         },
         {
-    "tenure": 12,
-    "price": 10.00,
-    "price_inr": 952.11,
-    "price_eur": 8.96,
-    "price_gbp":7.50
-  },
-  {
-    "tenure": 36,
-    "price": 10.00,
-    "price_inr": 952.11,
-    "price_eur": 8.96,
-    "price_gbp":7.50
-  }
+          "tenure": 36,
+          "price": 22.00,
+          "price_inr": 2080.00,
+          "price_eur": 18.00,
+          "price_gbp": 16.00
+        }
       ],
       "features": {
-        "websites": 100,
+        "cpanel_accounts": 15,
         "storage_gb": 50,
         "storage_type": "NVMe SSD",
-        "ram_gb": 2,
-        "cpu_cores": 2,
+        "ram_per_cpanel_gb": 2,
+        "cpu_cores_per_cpanel": 2,
+        "bandwidth": true,
         "email_accounts": true,
         "databases": true,
-        "bandwidth": true,
-        "domain_aliases": true,
-        "backups": "daily",
-        "ssl": true,
-        "free_domain": true,
-        "free_domain_billing_restriction": "Not included with monthly billing; premium domains excluded",
-        "uptime_guarantee": 99.99,
-        "money_back_guarantee_days": 30,
         "control_panel": "cPanel",
+        "reseller_management": "WHM",
+        "white_label_hosting": true,
+        "white_label_nameservers": true,
+        "free_domain": true,
+        "free_ssl": true,
+        "free_migrations": true,
+        "daily_backups": true,
+        "backup_software": "Backuply",
         "web_server": "LiteSpeed",
-        "operating_environment": "CloudLinux",
-        "account_isolation": "CageFS",
-        "malware_scanning": true,
-        "free_migration": true,
-        "instant_setup": true,
-        "entry_processes": 30,
-        "inodes": true,
-        "iops": 1024,
-        "io_limit_mb_s": 50,
-        "mailbox_size_limit": true,
-        "imap_pop3": false,
-        "email_attachment_limit_mb": 100,
-        "hourly_email_sending_limit": 100,
-        "database_size_gb": 5,
-        "php_versions": "4.4 to 8.3",
-        "email_ticket_support": "24/7",
-        "live_chat_support": "24/7",
-        "phone_support": "24/7"
+        "cloudlinux": true,
+        "cagefs": true,
+        "softaculous": true,
+        "wp_cli": true,
+        "monarx_security": true,
+        "ddos_protection": true,
+        "site_monitoring_24_7": true,
+        "support_24_7": true,
+        "uptime_guarantee": "99.99%",
+        "money_back_guarantee_days": 30,
+        "whmcs": "Compatible; license not included"
       }
     },
     {
-      "plan_name": "Gold",
-"prices": [
-  {
-    "tenure": 1,
-    "price": 1.49,
-    "price_inr": 141.86,
-    "price_eur": 1.34,
-    "price_gbp": 1.12
-  },
-  {
-    "tenure": 12,
-    "price": 9.00,
-    "price_inr": 856.90,
-    "price_eur": 8.07,
-    "price_gbp": 6.75
-  },
-  {
-    "tenure": 36,
-    "price": 7.50,
-    "price_inr": 714.08,
-    "price_eur": 6.72,
-    "price_gbp": 5.63
-  }
-],      "type": "webhosting",
+      "plan_name": "Reseller 30",
+      "type": "reseller",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 24.50,
+          "price_inr": 2249.50,
+          "price_eur": 21.00,
+          "price_gbp": 18.50
+        },
+        {
+          "tenure": 12,
+          "price": 20.58,
+          "price_inr": 1889.58,
+          "price_eur": 17.64,
+          "price_gbp": 15.54
+        },
+        {
+          "tenure": 36,
+          "price": 32.83,
+          "price_inr": 3014.33,
+          "price_eur": 28.14,
+          "price_gbp": 24.79  
+        }
+      ],
       "renewal_price": [
         {
           "tenure": 1,
-          "price": 14.90,
-    "price_inr": 1418.64,
-    "price_eur": 13.36,
-    "price_gbp": 11.18
+          "price": 49.00,
+          "price_inr": 4499.00,
+          "price_eur": 42.00,
+          "price_gbp": 37.00
         },
         {
-    "tenure": 12,
-    "price": 15.00,
-    "price_inr": 1428.16,
-    "price_eur": 13.45,
-    "price_gbp": 11.26
-  },
-  {
-    "tenure": 36,
-    "price": 15.00,
-    "price_inr": 1428.16,
-    "price_eur": 13.45,
-    "price_gbp": 11.26
-  }
+          "tenure": 12,
+          "price": 49.00,
+          "price_inr": 4499.00,
+          "price_eur": 42.00,
+          "price_gbp": 37.00
+        },
+        {
+          "tenure": 36,
+          "price": 49.00,
+          "price_inr": 4499.00,
+          "price_eur": 42.00,
+          "price_gbp": 37.00
+        }
       ],
       "features": {
-        "websites": true,
+        "cpanel_accounts": 30,
         "storage_gb": 100,
         "storage_type": "NVMe SSD",
-        "ram_gb": 2,
-        "cpu_cores": 2,
+        "ram_per_cpanel_gb": 2,
+        "cpu_cores_per_cpanel": 2,
+        "bandwidth": true,
         "email_accounts": true,
         "databases": true,
-        "bandwidth": true,
-        "domain_aliases": true,
-        "backups": "daily",
-        "ssl": true,
-        "free_domain": true,
-        "free_domain_billing_restriction": "Not included with monthly billing; premium domains excluded",
-        "uptime_guarantee": 99.99,
-        "money_back_guarantee_days": 30,
         "control_panel": "cPanel",
+        "reseller_management": "WHM",
+        "white_label_hosting": true,
+        "white_label_nameservers": true,
+        "free_domain": true,
+        "free_ssl": true,
+        "free_migrations": true,
+        "daily_backups": true,
+        "backup_software": "Backuply",
         "web_server": "LiteSpeed",
-        "operating_environment": "CloudLinux",
-        "account_isolation": "CageFS",
-        "malware_scanning": true,
-        "free_migration": true,
-        "instant_setup": true,
-        "entry_processes": 35,
-        "inodes": true,
-        "iops": 1024,
-        "io_limit_mb_s": 50,
-        "mailbox_size_limit": true,
-        "imap_pop3": false,
-        "email_attachment_limit_mb": 100,
-        "hourly_email_sending_limit": 100,
-        "database_size_gb": 5,
-        "php_versions": "4.4 to 8.3",
-        "email_ticket_support": "24/7",
-        "live_chat_support": "24/7",
-        "phone_support": "24/7"
+        "cloudlinux": true,
+        "cagefs": true,
+        "softaculous": true,
+        "wp_cli": true,
+        "monarx_security": true,
+        "ddos_protection": true,
+        "site_monitoring_24_7": true,
+        "support_24_7": true,
+        "uptime_guarantee": "99.99%",
+        "money_back_guarantee_days": 30,
+        "whmcs": "Compatible; license not included"
+      }
+    },
+    {
+      "plan_name": "Reseller 60",
+      "type": "reseller",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 39.24,
+          "price_inr": 3755.88,
+          "price_eur": 33.84,
+          "price_gbp": 28.80
+        },
+        {
+          "tenure": 12,
+          "price": 71.94,
+          "price_inr": 6885.95,
+          "price_eur": 62.10,
+          "price_gbp": 53.08
+        },
+        {
+          "tenure": 36,
+          "price": 71.94,
+          "price_inr": 6885.95,
+          "price_eur": 62.10,
+          "price_gbp": 53.11
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 109.00,
+          "price_inr": 10433.00,
+          "price_eur": 94.00,
+          "price_gbp": 80.00
+        },
+        {
+          "tenure": 12,
+          "price": 109.00,
+          "price_inr": 10433.00,
+          "price_eur": 94.00,
+          "price_gbp": 80.42
+        },
+        {
+          "tenure": 36,
+          "price": 109.00,
+          "price_inr": 10433.00,
+          "price_eur": 94.00,
+          "price_gbp": 80.47
+        }
+      ],
+      "features": {
+        "cpanel_accounts": 60,
+        "storage_gb": 180,
+        "storage_type": "NVMe SSD",
+        "ram_per_cpanel_gb": 2,
+        "cpu_cores_per_cpanel": 2,
+        "bandwidth": true,
+        "email_accounts": true,
+        "databases": true,
+        "control_panel": "cPanel",
+        "reseller_management": "WHM",
+        "white_label_hosting": true,
+        "white_label_nameservers": true,
+        "free_domain": true,
+        "free_ssl": true,
+        "free_migrations": true,
+        "daily_backups": true,
+        "backup_software": "Backuply",
+        "web_server": "LiteSpeed",
+        "cloudlinux": true,
+        "cagefs": true,
+        "softaculous": true,
+        "wp_cli": true,
+        "monarx_security": true,
+        "ddos_protection": true,
+        "site_monitoring_24_7": true,
+        "support_24_7": true,
+        "uptime_guarantee": "99.99%",
+        "money_back_guarantee_days": 30,
+        "whmcs": "Compatible; license not included"
+      }
+    },
+    {
+      "plan_name": "Reseller 100",
+      "type": "reseller",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 39.24,
+          "price_inr": null,
+          "price_eur": null,
+          "price_gbp": null
+        },
+        {
+          "tenure": 12,
+          "price": 71.94,
+          "price_inr": null,
+          "price_eur": null,
+          "price_gbp": null
+        },
+        {
+          "tenure": 36,
+          "price": null,
+          "price_inr": null,
+          "price_eur": null,
+          "price_gbp": null
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 109.00,
+          "price_inr": null,
+          "price_eur": null,
+          "price_gbp": null
+        },
+        {
+          "tenure": 12,
+          "price": 109.00,
+          "price_inr": null,
+          "price_eur": null,
+          "price_gbp": null
+        },
+        {
+          "tenure": 36,
+          "price": null,
+          "price_inr": null,
+          "price_eur": null,
+          "price_gbp": null
+        }
+      ],
+      "features": {
+        "cpanel_accounts": 100,
+        "storage_gb": 300,
+        "storage_type": "NVMe SSD",
+        "ram_per_cpanel_gb": 2,
+        "cpu_cores_per_cpanel": 2,
+        "bandwidth": true,
+        "email_accounts": true,
+        "databases": true,
+        "control_panel": "cPanel",
+        "reseller_management": "WHM",
+        "white_label_hosting": true,
+        "white_label_nameservers": true,
+        "free_domain": true,
+        "free_ssl": true,
+        "free_migrations": true,
+        "daily_backups": true,
+        "backup_software": "Backuply",
+        "web_server": "LiteSpeed",
+        "cloudlinux": true,
+        "cagefs": true,
+        "softaculous": true,
+        "wp_cli": true,
+        "monarx_security": true,
+        "ddos_protection": true,
+        "site_monitoring_24_7": true,
+        "support_24_7": true,
+        "uptime_guarantee": "99.99%",
+        "money_back_guarantee_days": 30,
+        "whmcs": "Compatible; license not included"
       }
     }
   ]

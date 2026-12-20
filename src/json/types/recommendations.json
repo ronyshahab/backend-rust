@@ -1,0 +1,4883 @@
+[
+  {
+    "rank": 1,
+    "provider_name": "Ceohost",
+    "plan": {
+      "plan_name": "Cloud Start",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 249.0,
+          "price": 2.59
+        },
+        {
+          "tenure": 3,
+          "price_inr": 229.0,
+          "price": 2.39
+        },
+        {
+          "tenure": 6,
+          "price_inr": 219.0,
+          "price": 2.29
+        },
+        {
+          "tenure": 12,
+          "price_inr": 199.0,
+          "price": 1.99
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 249.0,
+          "price": 2.59
+        },
+        {
+          "tenure": 3,
+          "price_inr": 229.0,
+          "price": 2.39
+        },
+        {
+          "tenure": 6,
+          "price_inr": 219.0,
+          "price": 2.29
+        },
+        {
+          "tenure": 12,
+          "price_inr": 199.0,
+          "price": 1.99
+        }
+      ],
+      "features": {
+        "website": 1,
+        "storage": 30,
+        "storage_type": "NVMe",
+        "cpu_core": 1,
+        "ram": 2,
+        "bandwidth": true,
+        "free_domain": false,
+        "cdn": true,
+        "free_ssl": true,
+        "website_builder": true,
+        "backup": true,
+        "daily_malware_scan": true,
+        "web_application_firewall": true,
+        "cpanel": true,
+        "git": false,
+        "money_back_hours": 48
+      }
+    },
+    "score": 10.0,
+    "bonus_points": 0,
+    "ranking_score": 10.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 1.99,
+    "monthly_renewal_price": 1.99
+  },
+  {
+    "rank": 2,
+    "provider_name": "Ceohost",
+    "plan": {
+      "plan_name": "Cloud Advance",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 299.0,
+          "price": 3.19
+        },
+        {
+          "tenure": 3,
+          "price_inr": 279.0,
+          "price": 2.99
+        },
+        {
+          "tenure": 6,
+          "price_inr": 269.0,
+          "price": 2.79
+        },
+        {
+          "tenure": 12,
+          "price_inr": 259.0,
+          "price": 2.69
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 299.0,
+          "price": 3.19
+        },
+        {
+          "tenure": 3,
+          "price_inr": 279.0,
+          "price": 2.99
+        },
+        {
+          "tenure": 6,
+          "price_inr": 269.0,
+          "price": 2.79
+        },
+        {
+          "tenure": 12,
+          "price_inr": 259.0,
+          "price": 2.69
+        }
+      ],
+      "features": {
+        "website": 30,
+        "storage": 80,
+        "storage_type": "NVMe",
+        "cpu_core": 2,
+        "ram": 4,
+        "bandwidth": true,
+        "free_domain": false,
+        "cdn": true,
+        "free_ssl": true,
+        "website_builder": true,
+        "backup": true,
+        "daily_malware_scan": true,
+        "web_application_firewall": true,
+        "cpanel": true,
+        "git": true,
+        "money_back_hours": 48
+      }
+    },
+    "score": 10.0,
+    "bonus_points": 0,
+    "ranking_score": 10.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 2.69,
+    "monthly_renewal_price": 2.69
+  },
+  {
+    "rank": 3,
+    "provider_name": "Ceohost",
+    "plan": {
+      "plan_name": "Cloud Ultimate",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 399.0,
+          "price": 4.39
+        },
+        {
+          "tenure": 3,
+          "price_inr": 379.0,
+          "price": 4.19
+        },
+        {
+          "tenure": 6,
+          "price_inr": 369.0,
+          "price": 3.99
+        },
+        {
+          "tenure": 12,
+          "price_inr": 349.0,
+          "price": 3.87
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 399.0,
+          "price": 4.39
+        },
+        {
+          "tenure": 3,
+          "price_inr": 379.0,
+          "price": 4.19
+        },
+        {
+          "tenure": 6,
+          "price_inr": 369.0,
+          "price": 3.99
+        },
+        {
+          "tenure": 12,
+          "price_inr": 349.0,
+          "price": 3.87
+        }
+      ],
+      "features": {
+        "website": 100,
+        "storage": 150,
+        "storage_type": "NVMe",
+        "cpu_core": 4,
+        "ram": 8,
+        "bandwidth": true,
+        "free_domain_minimum_tenure": 12,
+        "cdn": true,
+        "free_ssl": true,
+        "website_builder": true,
+        "backup": true,
+        "daily_malware_scan": true,
+        "web_application_firewall": true,
+        "cpanel": true,
+        "git": true,
+        "money_back_hours": 48
+      }
+    },
+    "score": 10.0,
+    "bonus_points": 0,
+    "ranking_score": 10.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 3.87,
+    "monthly_renewal_price": 3.87
+  },
+  {
+    "rank": 4,
+    "provider_name": "Hostycare",
+    "plan": {
+      "plan_name": "Cloud Hosting Basic",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 1499.0,
+          "price": 17.63,
+          "price_eur": 15.78
+        },
+        {
+          "tenure": 12,
+          "price_inr": 799.0,
+          "price": 9.4,
+          "price_eur": 8.41
+        },
+        {
+          "tenure": 36,
+          "price_inr": 599.0,
+          "price": 7.04,
+          "price_eur": 6.31
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 1499.0,
+          "price": 17.63,
+          "price_eur": 15.78
+        },
+        {
+          "tenure": 12,
+          "price_inr": 799.0,
+          "price": 9.4,
+          "price_eur": 8.41
+        },
+        {
+          "tenure": 36,
+          "price_inr": 599.0,
+          "price": 7.04,
+          "price_eur": 6.31
+        }
+      ],
+      "features": {
+        "website": 120,
+        "cpu_core": 4,
+        "ram": 8,
+        "storage": 250,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "free_domain": true,
+        "cpanel": true,
+        "cdn": true,
+        "free_ssl": true,
+        "unlimited_ssl": true,
+        "backup": true,
+        "daily_malware_scan": true,
+        "git": true,
+        "moneyback": 7
+      }
+    },
+    "score": 9.657142857142857,
+    "bonus_points": 0,
+    "ranking_score": 9.657142857142857,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 9.4,
+    "monthly_renewal_price": 9.4
+  },
+  {
+    "rank": 5,
+    "provider_name": "Hostycare",
+    "plan": {
+      "plan_name": "Cloud Hosting Starter",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 2799.0,
+          "price": 32.92,
+          "price_eur": 29.47
+        },
+        {
+          "tenure": 12,
+          "price_inr": 999.0,
+          "price": 11.75,
+          "price_eur": 10.52
+        },
+        {
+          "tenure": 36,
+          "price_inr": 799.0,
+          "price": 9.4,
+          "price_eur": 8.41
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 2799.0,
+          "price": 32.92,
+          "price_eur": 29.47
+        },
+        {
+          "tenure": 12,
+          "price_inr": 999.0,
+          "price": 11.75,
+          "price_eur": 10.52
+        },
+        {
+          "tenure": 36,
+          "price_inr": 799.0,
+          "price": 9.4,
+          "price_eur": 8.41
+        }
+      ],
+      "features": {
+        "website": 150,
+        "cpu_core": 6,
+        "ram": 12,
+        "storage": 300,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "free_domain": true,
+        "cpanel": true,
+        "cdn": true,
+        "free_ssl": true,
+        "unlimited_ssl": true,
+        "backup": true,
+        "daily_malware_scan": true,
+        "git": true,
+        "moneyback": 7
+      }
+    },
+    "score": 9.321428571428571,
+    "bonus_points": 0,
+    "ranking_score": 9.321428571428571,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 11.75,
+    "monthly_renewal_price": 11.75
+  },
+  {
+    "rank": 6,
+    "provider_name": "KnownHost",
+    "plan": {
+      "plan_name": "Entry Plus Cloud",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 15.0
+        },
+        {
+          "tenure": 3,
+          "price": 14.25
+        },
+        {
+          "tenure": 6,
+          "price": 13.5
+        },
+        {
+          "tenure": 12,
+          "price": 12.75
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 15.0
+        },
+        {
+          "tenure": 3,
+          "price": 14.25
+        },
+        {
+          "tenure": 6,
+          "price": 13.5
+        },
+        {
+          "tenure": 12,
+          "price": 12.75
+        }
+      ],
+      "features": {
+        "cpu_core": 1,
+        "cpu_type": "KVM cpu_core",
+        "ram": 2,
+        "storage": 40,
+        "storage_type": "NVMe",
+        "bandwidth": 2048,
+        "dedicated_ipv4": 2,
+        "ipv6_subnet": "/64",
+        "cpanel": false,
+        "cpanel_options": [
+          "DirectAdmin",
+          "cPanel/WHM"
+        ],
+        "white_label": true,
+        "balanced_servers": true,
+        "moneyback": 30
+      }
+    },
+    "score": 9.178571428571429,
+    "bonus_points": 0,
+    "ranking_score": 9.178571428571429,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 12.75,
+    "monthly_renewal_price": 12.75
+  },
+  {
+    "rank": 7,
+    "provider_name": "KnownHost",
+    "plan": {
+      "plan_name": "Entry Cloud",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 8.0
+        },
+        {
+          "tenure": 3,
+          "price": 7.6
+        },
+        {
+          "tenure": 6,
+          "price": 7.2
+        },
+        {
+          "tenure": 12,
+          "price": 6.8
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 8.0
+        },
+        {
+          "tenure": 3,
+          "price": 7.6
+        },
+        {
+          "tenure": 6,
+          "price": 7.2
+        },
+        {
+          "tenure": 12,
+          "price": 6.8
+        }
+      ],
+      "features": {
+        "cpu_core": 1,
+        "cpu_type": "KVM cpu_core",
+        "ram": 1,
+        "storage": 20,
+        "storage_type": "NVMe",
+        "bandwidth": 2048,
+        "dedicated_ipv4": 2,
+        "ipv6_subnet": "/64",
+        "cpanel": false,
+        "cpanel_options": [
+          "DirectAdmin",
+          "cPanel/WHM"
+        ],
+        "white_label": true,
+        "balanced_servers": true,
+        "moneyback": 30
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 6.8,
+    "monthly_renewal_price": 6.8
+  },
+  {
+    "rank": 8,
+    "provider_name": "Hostingial",
+    "plan": {
+      "plan_name": "Deluxe",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 749.0,
+          "price": null
+        },
+        {
+          "tenure": 3,
+          "price_inr": 609.0,
+          "price": null
+        },
+        {
+          "tenure": 6,
+          "price_inr": 519.0,
+          "price": null
+        },
+        {
+          "tenure": 12,
+          "price_inr": 429.0,
+          "price": null
+        },
+        {
+          "tenure": 24,
+          "price_inr": 339.0,
+          "price": null
+        },
+        {
+          "tenure": 36,
+          "price_inr": 249.0,
+          "price": null
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 749.0,
+          "price": null
+        },
+        {
+          "tenure": 3,
+          "price_inr": 749.0,
+          "price": null
+        },
+        {
+          "tenure": 6,
+          "price_inr": 749.0,
+          "price": null
+        },
+        {
+          "tenure": 12,
+          "price_inr": 749.0,
+          "price": null
+        },
+        {
+          "tenure": 24,
+          "price_inr": 749.0,
+          "price": null
+        },
+        {
+          "tenure": 36,
+          "price_inr": 749.0,
+          "price": null
+        }
+      ],
+      "features": {
+        "website": true,
+        "storage": true,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "ram": 4,
+        "cpu_core": 2,
+        "free_domain": true,
+        "free_domain_months": 12,
+        "free_domain_min_tenure": 12,
+        "backup": true,
+        "weekly_backups": true,
+        "cpanel": true,
+        "free_ssl": true,
+        "moneyback": 7
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 9,
+    "provider_name": "Hostinger",
+    "plan": {
+      "plan_name": "Cloud Enterprise",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 48,
+          "price": 29.99,
+          "price_inr": 1899,
+          "price_eur": 29.99,
+          "price_gbp": 24.99
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 48,
+          "price": 69.99,
+          "price_inr": 5499,
+          "price_eur": 64.99,
+          "price_gbp": 59.99
+        }
+      ],
+      "features": {
+        "website": true,
+        "cpu_core": 6,
+        "ram": 12,
+        "storage": 300,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "dedicated_ip": true,
+        "web_app_hosting": true,
+        "cpanel": "hPanel",
+        "free_domain": true,
+        "free_domain_duration_months": 12,
+        "free_ssl": true,
+        "unlimited_ssl": true,
+        "free_email": true,
+        "cdn": true,
+        "backup": true,
+        "dedicated_resources": true,
+        "moneyback": 30
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 10,
+    "provider_name": "Hostinger",
+    "plan": {
+      "plan_name": "Cloud Professional",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 48,
+          "price": 15.99,
+          "price_inr": 899,
+          "price_eur": 14.99,
+          "price_gbp": 13.99
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 48,
+          "price": 47.99,
+          "price_inr": 3499,
+          "price_eur": 45.99,
+          "price_gbp": 39.99
+        }
+      ],
+      "features": {
+        "website": true,
+        "cpu_core": 5,
+        "ram": 6,
+        "storage": 200,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "dedicated_ip": true,
+        "web_app_hosting": true,
+        "cpanel": "hPanel",
+        "free_domain": true,
+        "free_domain_duration_months": 12,
+        "free_ssl": true,
+        "unlimited_ssl": true,
+        "free_email": true,
+        "cdn": true,
+        "backup": true,
+        "dedicated_resources": true,
+        "moneyback": 30
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 11,
+    "provider_name": "Hostinger",
+    "plan": {
+      "plan_name": "Cloud Startup",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 48,
+          "price": 7.99,
+          "price_inr": 599,
+          "price_eur": 7.99,
+          "price_gbp": 7.99
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 48,
+          "price": 25.99,
+          "price_inr": 1599,
+          "price_eur": 25.99,
+          "price_gbp": 22.99
+        }
+      ],
+      "features": {
+        "website": true,
+        "web_apps": 10,
+        "cpu_core": 4,
+        "ram": 4,
+        "storage": 100,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "dedicated_ip": true,
+        "web_app_hosting": true,
+        "cpanel": "hPanel",
+        "free_domain": true,
+        "free_domain_duration_months": 12,
+        "free_ssl": true,
+        "unlimited_ssl": true,
+        "free_email": true,
+        "cdn": true,
+        "backup": true,
+        "dedicated_resources": true,
+        "moneyback": 30
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 12,
+    "provider_name": "Hostingial",
+    "plan": {
+      "plan_name": "Plus",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 449.0,
+          "price": null
+        },
+        {
+          "tenure": 3,
+          "price_inr": 349.0,
+          "price": null
+        },
+        {
+          "tenure": 6,
+          "price_inr": 299.0,
+          "price": null
+        },
+        {
+          "tenure": 12,
+          "price_inr": 249.0,
+          "price": null
+        },
+        {
+          "tenure": 24,
+          "price_inr": 199.0,
+          "price": null
+        },
+        {
+          "tenure": 36,
+          "price_inr": 149.0,
+          "price": null
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 449.0,
+          "price": null
+        },
+        {
+          "tenure": 3,
+          "price_inr": 449.0,
+          "price": null
+        },
+        {
+          "tenure": 6,
+          "price_inr": 449.0,
+          "price": null
+        },
+        {
+          "tenure": 12,
+          "price_inr": 449.0,
+          "price": null
+        },
+        {
+          "tenure": 24,
+          "price_inr": 449.0,
+          "price": null
+        },
+        {
+          "tenure": 36,
+          "price_inr": 449.0,
+          "price": null
+        }
+      ],
+      "features": {
+        "website": 10,
+        "storage": 100,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "ram": 2,
+        "cpu_core": 2,
+        "free_domain": true,
+        "free_domain_months": 12,
+        "free_domain_min_tenure": 12,
+        "backup": true,
+        "weekly_backups": true,
+        "cpanel": true,
+        "free_ssl": true,
+        "moneyback": 7
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 13,
+    "provider_name": "Hostingial",
+    "plan": {
+      "plan_name": "Starter",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 239.0,
+          "price": null
+        },
+        {
+          "tenure": 3,
+          "price_inr": 179.0,
+          "price": null
+        },
+        {
+          "tenure": 6,
+          "price_inr": 159.0,
+          "price": null
+        },
+        {
+          "tenure": 12,
+          "price_inr": 129.0,
+          "price": null
+        },
+        {
+          "tenure": 24,
+          "price_inr": 109.0,
+          "price": null
+        },
+        {
+          "tenure": 36,
+          "price_inr": 79.0,
+          "price": null
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 239.0,
+          "price": null
+        },
+        {
+          "tenure": 3,
+          "price_inr": 239.0,
+          "price": null
+        },
+        {
+          "tenure": 6,
+          "price_inr": 239.0,
+          "price": null
+        },
+        {
+          "tenure": 12,
+          "price_inr": 239.0,
+          "price": null
+        },
+        {
+          "tenure": 24,
+          "price_inr": 239.0,
+          "price": null
+        },
+        {
+          "tenure": 36,
+          "price_inr": 239.0,
+          "price": null
+        }
+      ],
+      "features": {
+        "website": 5,
+        "storage": 50,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "ram": 2,
+        "cpu_core": 1,
+        "free_domain": false,
+        "backup": true,
+        "weekly_backups": true,
+        "cpanel": true,
+        "free_ssl": true,
+        "moneyback": 7
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 14,
+    "provider_name": "MilesWeb",
+    "plan": {
+      "plan_name": "Cloud Enterprise",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 4999.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 2299.0
+        },
+        {
+          "tenure": 36,
+          "price_inr": 1699.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 4999.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 3499.0
+        },
+        {
+          "tenure": 36,
+          "price_inr": 2999.0
+        }
+      ],
+      "features": {
+        "website": true,
+        "storage": 300,
+        "storage_type": "NVMe",
+        "ram": 14,
+        "cpu_core": 8,
+        "backup": true,
+        "cdn": true,
+        "free_domain_first_year": true,
+        "ssl": "for every website",
+        "estimated_monthly_visits": 425000,
+        "cronjobs": true,
+        "bandwidth": true,
+        "moneyback": 30
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 15,
+    "provider_name": "MilesWeb",
+    "plan": {
+      "plan_name": "Cloud Professional",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 2999.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 1099.0
+        },
+        {
+          "tenure": 36,
+          "price_inr": 799.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 2999.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 2199.0
+        },
+        {
+          "tenure": 36,
+          "price_inr": 1999.0
+        }
+      ],
+      "features": {
+        "website": true,
+        "storage": 200,
+        "storage_type": "NVMe",
+        "ram": 8,
+        "cpu_core": 6,
+        "backup": true,
+        "cdn": true,
+        "free_domain_first_year": true,
+        "ssl": "for every website",
+        "estimated_monthly_visits": 325000,
+        "cronjobs": true,
+        "bandwidth": true,
+        "moneyback": 30
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 16,
+    "provider_name": "MilesWeb",
+    "plan": {
+      "plan_name": "Cloud Startup",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 1499.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 749.0
+        },
+        {
+          "tenure": 36,
+          "price_inr": 299.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 1499.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 1199.0
+        },
+        {
+          "tenure": 36,
+          "price_inr": 799.0
+        }
+      ],
+      "features": {
+        "website": true,
+        "storage": 100,
+        "storage_type": "NVMe",
+        "ram": 5,
+        "cpu_core": 5,
+        "backup": true,
+        "cdn": true,
+        "free_domain_first_year": true,
+        "ssl": "for every website",
+        "estimated_monthly_visits": 225000,
+        "cronjobs": true,
+        "bandwidth": true,
+        "moneyback": 30
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 17,
+    "provider_name": "Host.co.in",
+    "plan": {
+      "plan_name": "Cloud V1",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 3599.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 2879.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 2519.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 3599.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 2879.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 2519.0
+        }
+      ],
+      "features": {
+        "cpu_core": 2,
+        "ram": 4,
+        "storage": 100,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 1000,
+        "dedicated_ips": 1,
+        "cpanel_default": "none",
+        "cpanel_is_paid_addon": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 18,
+    "provider_name": "Host.co.in",
+    "plan": {
+      "plan_name": "Cloud V2",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 5399.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 4319.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 3779.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 5399.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 4319.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 3779.0
+        }
+      ],
+      "features": {
+        "cpu_core": 4,
+        "ram": 8,
+        "storage": 200,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 2000,
+        "dedicated_ips": 1,
+        "cpanel_default": "none",
+        "cpanel_is_paid_addon": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 19,
+    "provider_name": "Host.co.in",
+    "plan": {
+      "plan_name": "Cloud V3",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 8499.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 6799.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 5949.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 8499.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 6799.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 5949.0
+        }
+      ],
+      "features": {
+        "cpu_core": 6,
+        "ram": 12,
+        "storage": 300,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 3000,
+        "dedicated_ips": 1,
+        "cpanel_default": "none",
+        "cpanel_is_paid_addon": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 20,
+    "provider_name": "Host.co.in",
+    "plan": {
+      "plan_name": "Cloud V4",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 9499.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 7599.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 6649.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 9499.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 7599.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 6649.0
+        }
+      ],
+      "features": {
+        "cpu_core": 8,
+        "ram": 16,
+        "storage": 400,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 4000,
+        "dedicated_ips": 1,
+        "cpanel_default": "none",
+        "cpanel_is_paid_addon": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 21,
+    "provider_name": "Host.co.in",
+    "plan": {
+      "plan_name": "Cloud V5",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 11499.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 9199.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 8049.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 11499.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 9199.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 8049.0
+        }
+      ],
+      "features": {
+        "cpu_core": 12,
+        "ram": 24,
+        "storage": 500,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 5000,
+        "dedicated_ips": 1,
+        "cpanel_default": "none",
+        "cpanel_is_paid_addon": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 22,
+    "provider_name": "Host.co.in",
+    "plan": {
+      "plan_name": "Cloud V6",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 14699.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 11759.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 10289.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 14699.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 11759.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 10289.0
+        }
+      ],
+      "features": {
+        "cpu_core": 16,
+        "ram": 32,
+        "storage": 600,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 5000,
+        "dedicated_ips": 1,
+        "cpanel_default": "none",
+        "cpanel_is_paid_addon": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 23,
+    "provider_name": "Host.co.in",
+    "plan": {
+      "plan_name": "Cloud W1",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 5499.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 4399.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 3849.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 5499.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 4399.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 3849.0
+        }
+      ],
+      "features": {
+        "cpu_core": 2,
+        "ram": 4,
+        "storage": 100,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 1000,
+        "dedicated_ips": 1,
+        "cpanel_default": "none",
+        "cpanel_is_paid_addon": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 24,
+    "provider_name": "Host.co.in",
+    "plan": {
+      "plan_name": "Cloud W2",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 8399.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 6719.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 5879.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 8399.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 6719.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 5879.0
+        }
+      ],
+      "features": {
+        "cpu_core": 4,
+        "ram": 8,
+        "storage": 200,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 2000,
+        "dedicated_ips": 1,
+        "cpanel_default": "none",
+        "cpanel_is_paid_addon": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 25,
+    "provider_name": "Host.co.in",
+    "plan": {
+      "plan_name": "Cloud W3",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 11699.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 9359.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 8189.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 11699.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 9359.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 8189.0
+        }
+      ],
+      "features": {
+        "cpu_core": 6,
+        "ram": 12,
+        "storage": 300,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 3000,
+        "dedicated_ips": 1,
+        "cpanel_default": "none",
+        "cpanel_is_paid_addon": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 26,
+    "provider_name": "Host.co.in",
+    "plan": {
+      "plan_name": "Cloud W4",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 13699.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 10959.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 9589.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 13699.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 10959.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 9589.0
+        }
+      ],
+      "features": {
+        "cpu_core": 8,
+        "ram": 16,
+        "storage": 400,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 4000,
+        "dedicated_ips": 1,
+        "cpanel_default": "none",
+        "cpanel_is_paid_addon": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 27,
+    "provider_name": "Host.co.in",
+    "plan": {
+      "plan_name": "Cloud W5",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 16599.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 13279.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 11619.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 16599.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 13279.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 11619.0
+        }
+      ],
+      "features": {
+        "cpu_core": 12,
+        "ram": 24,
+        "storage": 500,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 5000,
+        "dedicated_ips": 1,
+        "cpanel_default": "none",
+        "cpanel_is_paid_addon": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 28,
+    "provider_name": "Host.co.in",
+    "plan": {
+      "plan_name": "Cloud W6",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 18599.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 14879.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 13019.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 18599.0
+        },
+        {
+          "tenure": 6,
+          "price_inr": 14879.0
+        },
+        {
+          "tenure": 12,
+          "price_inr": 13019.0
+        }
+      ],
+      "features": {
+        "cpu_core": 16,
+        "ram": 32,
+        "storage": 600,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 5000,
+        "dedicated_ips": 1,
+        "cpanel_default": "none",
+        "cpanel_is_paid_addon": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 29,
+    "provider_name": "HostArmada",
+    "plan": {
+      "plan_name": "Site Carrier",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 74.23
+        },
+        {
+          "tenure": 3,
+          "price": 96.49
+        }
+      ],
+      "type": "cloudhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 148.45
+        },
+        {
+          "tenure": 3,
+          "price": 148.45
+        }
+      ],
+      "features": {
+        "website": true,
+        "cpanel": "cPanel & WHM",
+        "free_ssl": true,
+        "storage": 320,
+        "bandwidth": 8000,
+        "cpu_core": 6,
+        "ram": 16,
+        "account": 5,
+        "moneyback": 7,
+        "dedicated_ip": true,
+        "security": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 30,
+    "provider_name": "HostArmada",
+    "plan": {
+      "plan_name": "Web Raider",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 46.73
+        },
+        {
+          "tenure": 3,
+          "price": 60.74
+        }
+      ],
+      "type": "cloudhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 93.45
+        },
+        {
+          "tenure": 3,
+          "price": 93.45
+        }
+      ],
+      "features": {
+        "cpanel": "cPanel & WHM",
+        "website": true,
+        "free_ssl": true,
+        "storage": 160,
+        "bandwidth": 5000,
+        "cpu_core": 4,
+        "ram": 8,
+        "account": 5,
+        "moneyback": 7,
+        "dedicated_ip": true,
+        "security": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 31,
+    "provider_name": "HostArmada",
+    "plan": {
+      "plan_name": "Web Shuttle",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 29.95
+        },
+        {
+          "tenure": 3,
+          "price": 38.94
+        }
+      ],
+      "type": "cloudhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 59.9
+        },
+        {
+          "tenure": 3,
+          "price": 59.9
+        }
+      ],
+      "features": {
+        "website": true,
+        "free_ssl": true,
+        "storage": 50,
+        "bandwidth": 2000,
+        "cpu_core": 1,
+        "ram": 2,
+        "account": 5,
+        "moneyback": 7,
+        "dedicated_ip": true,
+        "security": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 32,
+    "provider_name": "HostArmada",
+    "plan": {
+      "plan_name": "Web Voyager",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 35.73
+        },
+        {
+          "tenure": 3,
+          "price": 46.44
+        }
+      ],
+      "type": "cloudhosting",
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 71.45
+        },
+        {
+          "tenure": 3,
+          "price": 71.45
+        }
+      ],
+      "features": {
+        "cpanel": "cPanel & WHM",
+        "website": true,
+        "free_ssl": true,
+        "storage": 80,
+        "bandwidth": 4000,
+        "cpu_core": 2,
+        "ram": 4,
+        "account": 5,
+        "moneyback": 7,
+        "dedicated_ip": true,
+        "security": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 33,
+    "provider_name": "SiteGround",
+    "plan": {
+      "plan_name": "Super Power",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 400.0,
+          "price_eur": 320.0,
+          "price_gbp": 240.0
+        },
+        {
+          "tenure": 3,
+          "price": 380.0,
+          "price_eur": 304.0,
+          "price_gbp": 228.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 400.0,
+          "price_eur": 320.0,
+          "price_gbp": 240.0
+        },
+        {
+          "tenure": 3,
+          "price": 400.0,
+          "price_eur": 320.0,
+          "price_gbp": 240.0
+        }
+      ],
+      "features": {
+        "cpu_core": 16,
+        "cpu_type": "cpu_core Cores",
+        "ram": 20,
+        "storage": 160,
+        "storage_type": "GB SSD",
+        "bandwidth": 5120,
+        "bandwidth_type": "GB",
+        "website": true,
+        "dedicated_resources": true,
+        "free_ssl": true,
+        "free_email": true,
+        "free_cdn": true,
+        "dedicated_ip": true,
+        "backup": true,
+        "client_access": true,
+        "white_label": true,
+        "git": true,
+        "web_application_firewall": true,
+        "money_back_guarantee": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 34,
+    "provider_name": "Unknown provider",
+    "plan": {
+      "plan_name": "20iCloud 16X Large",
+      "type": "managed_cloud_server",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 999.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 916.65
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 999.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 916.65
+        }
+      ],
+      "features": {
+        "cpu_core": 32,
+        "ram": 96,
+        "ram_unit": "GB",
+        "storage": 1440,
+        "storage_unit": "GB",
+        "storage_type": "SSD",
+        "bandwidth": 40000,
+        "bandwidth_type": "TB",
+        "website": true,
+        "cpanel": "My20i",
+        "cdn": true,
+        "backup": true,
+        "free_ssl": true,
+        "git": true,
+        "cron_jobs": true,
+        "waf": true,
+        "anti_bot_protection": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 35,
+    "provider_name": "Unknown provider",
+    "plan": {
+      "plan_name": "20iCloud 2X Large",
+      "type": "managed_cloud_server",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 229.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 210.82
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 229.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 210.82
+        }
+      ],
+      "features": {
+        "cpu_core": 12,
+        "ram": 32,
+        "ram_unit": "GB",
+        "storage": 640,
+        "storage_unit": "GB",
+        "storage_type": "SSD",
+        "bandwidth": 20000,
+        "bandwidth_type": "TB",
+        "website": true,
+        "cpanel": "My20i",
+        "cdn": true,
+        "backup": true,
+        "free_ssl": true,
+        "git": true,
+        "cron_jobs": true,
+        "waf": true,
+        "anti_bot_protection": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 36,
+    "provider_name": "Unknown provider",
+    "plan": {
+      "plan_name": "20iCloud 32X Large",
+      "type": "managed_cloud_server",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 1599.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 1466.65
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 1599.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 1466.65
+        }
+      ],
+      "features": {
+        "cpu_core": 48,
+        "ram": 128,
+        "ram_unit": "GB",
+        "storage": 1920,
+        "storage_unit": "GB",
+        "storage_type": "SSD",
+        "bandwidth": 40000,
+        "bandwidth_type": "TB",
+        "website": true,
+        "cpanel": "My20i",
+        "cdn": true,
+        "backup": true,
+        "free_ssl": true,
+        "git": true,
+        "cron_jobs": true,
+        "waf": true,
+        "anti_bot_protection": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 37,
+    "provider_name": "Unknown provider",
+    "plan": {
+      "plan_name": "20iCloud 4X Large",
+      "type": "managed_cloud_server",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 399.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 366.65
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 399.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 366.65
+        }
+      ],
+      "features": {
+        "cpu_core": 16,
+        "ram": 32,
+        "ram_unit": "GB",
+        "storage": 640,
+        "storage_unit": "GB",
+        "storage_type": "SSD",
+        "bandwidth": 30000,
+        "bandwidth_type": "TB",
+        "website": true,
+        "cpanel": "My20i",
+        "cdn": true,
+        "backup": true,
+        "free_ssl": true,
+        "git": true,
+        "cron_jobs": true,
+        "waf": true,
+        "anti_bot_protection": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 38,
+    "provider_name": "Unknown provider",
+    "plan": {
+      "plan_name": "20iCloud 8X Large",
+      "type": "managed_cloud_server",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 699.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 641.65
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 699.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 641.65
+        }
+      ],
+      "features": {
+        "cpu_core": 24,
+        "ram": 64,
+        "ram_unit": "GB",
+        "storage": 1280,
+        "storage_unit": "GB",
+        "storage_type": "SSD",
+        "bandwidth": 40000,
+        "bandwidth_type": "TB",
+        "website": true,
+        "cpanel": "My20i",
+        "cdn": true,
+        "backup": true,
+        "free_ssl": true,
+        "git": true,
+        "cron_jobs": true,
+        "waf": true,
+        "anti_bot_protection": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 39,
+    "provider_name": "Unknown provider",
+    "plan": {
+      "plan_name": "20iCloud Large",
+      "type": "managed_cloud_server",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 79.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 73.32
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 79.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 73.32
+        }
+      ],
+      "features": {
+        "cpu_core": 4,
+        "ram": 8,
+        "ram_unit": "GB",
+        "storage": 160,
+        "storage_unit": "GB",
+        "storage_type": "SSD",
+        "bandwidth": 5000,
+        "bandwidth_type": "TB",
+        "website": true,
+        "cpanel": "My20i",
+        "cdn": true,
+        "backup": true,
+        "free_ssl": true,
+        "git": true,
+        "cron_jobs": true,
+        "waf": true,
+        "anti_bot_protection": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 40,
+    "provider_name": "Unknown provider",
+    "plan": {
+      "plan_name": "20iCloud Medium",
+      "type": "managed_cloud_server",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 39.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 36.65
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 39.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 36.65
+        }
+      ],
+      "features": {
+        "cpu_core": 2,
+        "ram": 4,
+        "ram_unit": "GB",
+        "storage": 80,
+        "storage_unit": "GB",
+        "storage_type": "SSD",
+        "bandwidth": 4000,
+        "bandwidth_type": "TB",
+        "website": true,
+        "cpanel": "My20i",
+        "cdn": true,
+        "backup": true,
+        "free_ssl": true,
+        "git": true,
+        "cron_jobs": true,
+        "waf": true,
+        "anti_bot_protection": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 41,
+    "provider_name": "Unknown provider",
+    "plan": {
+      "plan_name": "20iCloud Micro",
+      "type": "managed_cloud_server",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 9.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 9.15
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 9.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 9.15
+        }
+      ],
+      "features": {
+        "cpu_core": 1,
+        "ram": 1,
+        "ram_unit": "GB",
+        "storage": 25,
+        "storage_unit": "GB",
+        "storage_type": "SSD",
+        "bandwidth": 1024,
+        "bandwidth_type": "TB",
+        "website": true,
+        "cpanel": "My20i",
+        "cdn": true,
+        "backup": true,
+        "free_ssl": true,
+        "git": true,
+        "cron_jobs": true,
+        "waf": true,
+        "anti_bot_protection": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 42,
+    "provider_name": "Unknown provider",
+    "plan": {
+      "plan_name": "20iCloud Small",
+      "type": "managed_cloud_server",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 19.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 18.32
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 19.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 18.32
+        }
+      ],
+      "features": {
+        "cpu_core": 1,
+        "ram": 2,
+        "ram_unit": "GB",
+        "storage": 50,
+        "storage_unit": "GB",
+        "storage_type": "SSD",
+        "bandwidth": 2000,
+        "bandwidth_type": "TB",
+        "website": true,
+        "cpanel": "My20i",
+        "cdn": true,
+        "backup": true,
+        "free_ssl": true,
+        "git": true,
+        "cron_jobs": true,
+        "waf": true,
+        "anti_bot_protection": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 43,
+    "provider_name": "Unknown provider",
+    "plan": {
+      "plan_name": "20iCloud X Large",
+      "type": "managed_cloud_server",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_gbp": 119.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 109.99
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_gbp": 119.99
+        },
+        {
+          "tenure": 12,
+          "price_gbp": 109.99
+        }
+      ],
+      "features": {
+        "cpu_core": 8,
+        "ram": 16,
+        "ram_unit": "GB",
+        "storage": 320,
+        "storage_unit": "GB",
+        "storage_type": "SSD",
+        "bandwidth": 10000,
+        "bandwidth_type": "TB",
+        "website": true,
+        "cpanel": "My20i",
+        "cdn": true,
+        "backup": true,
+        "free_ssl": true,
+        "git": true,
+        "cron_jobs": true,
+        "waf": true,
+        "anti_bot_protection": true
+      }
+    },
+    "score": 8.0,
+    "bonus_points": 0,
+    "ranking_score": 8.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": null,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 44,
+    "provider_name": "kualo",
+    "plan": {
+      "plan_name": "XS",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 9.99,
+          "price_eur": 9.99,
+          "price_gbp": 9.99
+        },
+        {
+          "tenure": 12,
+          "price": 8.49,
+          "price_eur": 8.49,
+          "price_gbp": 8.49
+        }
+      ],
+      "renewal_price": null,
+      "features": {
+        "cpu_core": 1,
+        "ram": 1,
+        "storage": 20,
+        "storage_type": "SSD",
+        "bandwidth": 5120,
+        "bandwidth_type": "GB",
+        "dedicated_ip": 1,
+        "cpanel": false,
+        "whm": false,
+        "storage_redundancy": true,
+        "monitoring": "Ping Only"
+      }
+    },
+    "score": 7.787142857142857,
+    "bonus_points": 0,
+    "ranking_score": 7.787142857142857,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 8.49,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 45,
+    "provider_name": "kualo",
+    "plan": {
+      "plan_name": "Small",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 29.99,
+          "price_eur": 28.99,
+          "price_gbp": 24.99
+        },
+        {
+          "tenure": 12,
+          "price": 25.49,
+          "price_eur": 24.65,
+          "price_gbp": 21.24
+        }
+      ],
+      "renewal_price": null,
+      "features": {
+        "cpu_core": 2,
+        "ram": 2,
+        "storage": 40,
+        "storage_type": "SSD",
+        "bandwidth": 5120,
+        "bandwidth_type": "GB",
+        "dedicated_ip": 1,
+        "cpanel": false,
+        "whm": false,
+        "storage_redundancy": true,
+        "monitoring": "Ping Only"
+      }
+    },
+    "score": 7.3585714285714285,
+    "bonus_points": 0,
+    "ranking_score": 7.3585714285714285,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 25.49,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 46,
+    "provider_name": "KnownHost",
+    "plan": {
+      "plan_name": "Basic Cloud",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 30.0
+        },
+        {
+          "tenure": 3,
+          "price": 28.5
+        },
+        {
+          "tenure": 6,
+          "price": 27.0
+        },
+        {
+          "tenure": 12,
+          "price": 25.5
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 30.0
+        },
+        {
+          "tenure": 3,
+          "price": 28.5
+        },
+        {
+          "tenure": 6,
+          "price": 27.0
+        },
+        {
+          "tenure": 12,
+          "price": 25.5
+        }
+      ],
+      "features": {
+        "cpu_core": 4,
+        "cpu_type": "KVM cpu_core",
+        "ram": 6,
+        "storage": 80,
+        "storage_type": "NVMe",
+        "bandwidth": 4096,
+        "dedicated_ipv4": 2,
+        "ipv6_subnet": "/64",
+        "cpanel": false,
+        "cpanel_options": [
+          "DirectAdmin",
+          "cPanel/WHM"
+        ],
+        "white_label": true,
+        "balanced_servers": true,
+        "moneyback": 30
+      }
+    },
+    "score": 7.357142857142858,
+    "bonus_points": 0,
+    "ranking_score": 7.357142857142858,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 25.5,
+    "monthly_renewal_price": 25.5
+  },
+  {
+    "rank": 47,
+    "provider_name": "Hostycare",
+    "plan": {
+      "plan_name": "Cloud Hosting Business",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price_inr": 4999.0,
+          "price": 58.79,
+          "price_eur": 52.64
+        },
+        {
+          "tenure": 12,
+          "price_inr": 2499.0,
+          "price": 29.39,
+          "price_eur": 26.31
+        },
+        {
+          "tenure": 36,
+          "price_inr": 1699.0,
+          "price": 19.98,
+          "price_eur": 17.89
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price_inr": 4999.0,
+          "price": 58.79,
+          "price_eur": 52.64
+        },
+        {
+          "tenure": 12,
+          "price_inr": 2499.0,
+          "price": 29.39,
+          "price_eur": 26.31
+        },
+        {
+          "tenure": 36,
+          "price_inr": 1699.0,
+          "price": 19.98,
+          "price_eur": 17.89
+        }
+      ],
+      "features": {
+        "website": 200,
+        "cpu_core": 8,
+        "ram": 16,
+        "storage": 350,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "free_domain": true,
+        "cpanel": true,
+        "cdn": true,
+        "free_ssl": true,
+        "unlimited_ssl": true,
+        "backup": true,
+        "daily_malware_scan": true,
+        "git": true,
+        "moneyback": 7
+      }
+    },
+    "score": 6.801428571428572,
+    "bonus_points": 0,
+    "ranking_score": 6.801428571428572,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 29.39,
+    "monthly_renewal_price": 29.39
+  },
+  {
+    "rank": 48,
+    "provider_name": "Hosting",
+    "plan": {
+      "plan_name": "4GB Cloud Server",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 48.0,
+          "price_eur": 40.0,
+          "price_gbp": 35.73,
+          "price_inr": 4500
+        },
+        {
+          "tenure": 12,
+          "price": 40.0,
+          "price_eur": 33.33,
+          "price_gbp": 29.78,
+          "price_inr": 3750
+        },
+        {
+          "tenure": 24,
+          "price": 40.0,
+          "price_eur": 33.33,
+          "price_gbp": 29.78,
+          "price_inr": 3750
+        },
+        {
+          "tenure": 36,
+          "price": 40.0,
+          "price_eur": 33.33,
+          "price_gbp": 29.78,
+          "price_inr": 3750
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 48.0,
+          "price_eur": 40.0,
+          "price_gbp": 35.73,
+          "price_inr": 4500
+        },
+        {
+          "tenure": 12,
+          "price": 40.0,
+          "price_eur": 33.33,
+          "price_gbp": 29.78,
+          "price_inr": 3750
+        },
+        {
+          "tenure": 24,
+          "price": 40.0,
+          "price_eur": 33.33,
+          "price_gbp": 29.78,
+          "price_inr": 3750
+        },
+        {
+          "tenure": 36,
+          "price": 40.0,
+          "price_eur": 33.33,
+          "price_gbp": 29.78,
+          "price_inr": 3750
+        }
+      ],
+      "features": {
+        "cpu_core": 2,
+        "cpu_type": "Dedicated AMD EPYC",
+        "ram": 4,
+        "storage": 100,
+        "storage_type": "NVMe SSD",
+        "website": true,
+        "bandwidth": true,
+        "dedicated_ip": true,
+        "cpanel": "Hosting.com Panel",
+        "cpanel_available": true,
+        "free_ssl": true,
+        "backup": true,
+        "cdn": true,
+        "web_application_firewall": true,
+        "moneyback": 30
+      }
+    },
+    "score": 5.285714285714286,
+    "bonus_points": 0,
+    "ranking_score": 5.285714285714286,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 40.0,
+    "monthly_renewal_price": 40.0
+  },
+  {
+    "rank": 49,
+    "provider_name": "Doteasy",
+    "plan": {
+      "plan_name": "Budget Cloud",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 48.08,
+          "price_eur": 43.82,
+          "price_gbp": 36.58,
+          "price_inr": 4493.99
+        },
+        {
+          "tenure": 12,
+          "price_cad": 56.25,
+          "price": 41.21,
+          "price_eur": 37.56,
+          "price_gbp": 31.35,
+          "price_inr": 3851.99
+        },
+        {
+          "tenure": 24,
+          "price": 41.21,
+          "price_eur": 37.56,
+          "price_gbp": 31.35,
+          "price_inr": 3851.99
+        },
+        {
+          "tenure": 36,
+          "price": 48.08,
+          "price_eur": 43.82,
+          "price_gbp": 36.57,
+          "price_inr": 4493.99
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 68.69,
+          "price_eur": 62.6,
+          "price_gbp": 52.25,
+          "price_inr": 6419.98
+        },
+        {
+          "tenure": 12,
+          "price_cad": 93.75,
+          "price": 68.69,
+          "price_eur": 62.6,
+          "price_gbp": 52.25,
+          "price_inr": 6419.98
+        },
+        {
+          "tenure": 24,
+          "price": 68.69,
+          "price_eur": 62.6,
+          "price_gbp": 52.25,
+          "price_inr": 6419.98
+        },
+        {
+          "tenure": 36,
+          "price": 68.69,
+          "price_eur": 62.6,
+          "price_gbp": 52.25,
+          "price_inr": 6419.98
+        }
+      ],
+      "features": {
+        "cpu_core": 1,
+        "ram": 1,
+        "storage": 50,
+        "storage_type": "Disk",
+        "bandwidth": 250,
+        "cpanel": "cPanel",
+        "reseller_capability": true,
+        "unlimited_domains": true,
+        "unlimited_subdomains": true,
+        "unlimited_databases": true,
+        "unlimited_ftp_accounts": true,
+        "unlimited_email_accounts": true
+      }
+    },
+    "score": 5.112857142857143,
+    "bonus_points": 0,
+    "ranking_score": 5.112857142857143,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 41.21,
+    "monthly_renewal_price": 68.69
+  },
+  {
+    "rank": 50,
+    "provider_name": "kualo",
+    "plan": {
+      "plan_name": "Medium",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 49.99,
+          "price_eur": 48.99,
+          "price_gbp": 39.99
+        },
+        {
+          "tenure": 12,
+          "price": 42.49,
+          "price_eur": 41.64,
+          "price_gbp": 33.99
+        }
+      ],
+      "renewal_price": null,
+      "features": {
+        "cpu_core": 2,
+        "ram": 4,
+        "storage": 70,
+        "storage_type": "SSD",
+        "bandwidth": 5120,
+        "bandwidth_type": "GB",
+        "dedicated_ip": 1,
+        "cpanel": false,
+        "whm": false,
+        "storage_redundancy": true,
+        "monitoring": "Ping Only"
+      }
+    },
+    "score": 4.93,
+    "bonus_points": 0,
+    "ranking_score": 4.93,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 42.49,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 51,
+    "provider_name": "KnownHost",
+    "plan": {
+      "plan_name": "Standard Cloud",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 50.0
+        },
+        {
+          "tenure": 3,
+          "price": 47.5
+        },
+        {
+          "tenure": 6,
+          "price": 45.0
+        },
+        {
+          "tenure": 12,
+          "price": 42.5
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 50.0
+        },
+        {
+          "tenure": 3,
+          "price": 47.5
+        },
+        {
+          "tenure": 6,
+          "price": 45.0
+        },
+        {
+          "tenure": 12,
+          "price": 42.5
+        }
+      ],
+      "features": {
+        "cpu_core": 6,
+        "cpu_type": "KVM cpu_core",
+        "ram": 8,
+        "storage": 140,
+        "storage_type": "NVMe",
+        "bandwidth": 6144,
+        "dedicated_ipv4": 2,
+        "ipv6_subnet": "/64",
+        "cpanel": false,
+        "cpanel_options": [
+          "DirectAdmin",
+          "cPanel/WHM"
+        ],
+        "white_label": true,
+        "balanced_servers": true,
+        "moneyback": 30
+      }
+    },
+    "score": 4.928571428571429,
+    "bonus_points": 0,
+    "ranking_score": 4.928571428571429,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 42.5,
+    "monthly_renewal_price": 42.5
+  },
+  {
+    "rank": 52,
+    "provider_name": "Hosting",
+    "plan": {
+      "plan_name": "8GB Cloud Server",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 59.0,
+          "price_eur": 50.0,
+          "price_gbp": 43.92,
+          "price_inr": 5600.0
+        },
+        {
+          "tenure": 12,
+          "price": 50.0,
+          "price_eur": 41.67,
+          "price_gbp": 37.22,
+          "price_inr": 4666.67
+        },
+        {
+          "tenure": 24,
+          "price": 50.0,
+          "price_eur": 41.67,
+          "price_gbp": 37.22,
+          "price_inr": 4666.67
+        },
+        {
+          "tenure": 36,
+          "price": 50.0,
+          "price_eur": 41.67,
+          "price_gbp": 37.22,
+          "price_inr": 4666.67
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 59.0,
+          "price_eur": 50.0,
+          "price_gbp": 43.92,
+          "price_inr": 5600.0
+        },
+        {
+          "tenure": 12,
+          "price": 50.0,
+          "price_eur": 41.67,
+          "price_gbp": 37.22,
+          "price_inr": 4666.67
+        },
+        {
+          "tenure": 24,
+          "price": 50.0,
+          "price_eur": 41.67,
+          "price_gbp": 37.22,
+          "price_inr": 4666.67
+        },
+        {
+          "tenure": 36,
+          "price": 50.0,
+          "price_eur": 41.67,
+          "price_gbp": 37.22,
+          "price_inr": 4666.67
+        }
+      ],
+      "features": {
+        "cpu_core": 4,
+        "cpu_type": "Dedicated AMD EPYC",
+        "ram": 8,
+        "storage": 150,
+        "storage_type": "NVMe SSD",
+        "website": true,
+        "bandwidth": true,
+        "dedicated_ip": true,
+        "cpanel": "Hosting.com Panel",
+        "cpanel_available": true,
+        "free_ssl": true,
+        "backup": true,
+        "cdn": true,
+        "web_application_firewall": true,
+        "moneyback": 30
+      }
+    },
+    "score": 3.8571428571428568,
+    "bonus_points": 0,
+    "ranking_score": 3.8571428571428568,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 50.0,
+    "monthly_renewal_price": 50.0
+  },
+  {
+    "rank": 53,
+    "provider_name": "ChemiCloud",
+    "plan": {
+      "plan_name": "Cloud 1",
+      "type": "cloud hosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 32.95
+        },
+        {
+          "tenure": 3,
+          "price": 32.95
+        },
+        {
+          "tenure": 12,
+          "price": 54.95,
+          "free_domain": true
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 59.95
+        },
+        {
+          "tenure": 3,
+          "price": 59.95
+        },
+        {
+          "tenure": 12,
+          "price": 59.95
+        }
+      ],
+      "features": {
+        "website": true,
+        "storage": 80,
+        "bandwidth": 4000,
+        "cpu_core": 2,
+        "ram": 4,
+        "dedicated_ip": true,
+        "cpanel": true,
+        "moneyback": 7,
+        "cPanel": true,
+        "dedicated_ips": true
+      }
+    },
+    "score": 3.1499999999999995,
+    "bonus_points": 0,
+    "ranking_score": 3.1499999999999995,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 54.95,
+    "monthly_renewal_price": 59.95
+  },
+  {
+    "rank": 54,
+    "provider_name": "Doteasy",
+    "plan": {
+      "plan_name": "Power Cloud",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 65.39,
+          "price_eur": 59.6,
+          "price_gbp": 49.74,
+          "price_inr": 6111.82
+        },
+        {
+          "tenure": 12,
+          "price_cad": 76.5,
+          "price": 56.05,
+          "price_eur": 51.08,
+          "price_gbp": 42.63,
+          "price_inr": 5238.7
+        },
+        {
+          "tenure": 24,
+          "price": 56.05,
+          "price_eur": 51.08,
+          "price_gbp": 42.63,
+          "price_inr": 5238.7
+        },
+        {
+          "tenure": 36,
+          "price": 65.39,
+          "price_eur": 59.6,
+          "price_gbp": 49.74,
+          "price_inr": 6111.82
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 93.41,
+          "price_eur": 85.14,
+          "price_gbp": 71.06,
+          "price_inr": 8731.17
+        },
+        {
+          "tenure": 12,
+          "price_cad": 127.5,
+          "price": 93.41,
+          "price_eur": 85.14,
+          "price_gbp": 71.06,
+          "price_inr": 8731.17
+        },
+        {
+          "tenure": 24,
+          "price": 93.41,
+          "price_eur": 85.14,
+          "price_gbp": 71.06,
+          "price_inr": 8731.17
+        },
+        {
+          "tenure": 36,
+          "price": 93.41,
+          "price_eur": 85.14,
+          "price_gbp": 71.06,
+          "price_inr": 8731.17
+        }
+      ],
+      "features": {
+        "cpu_core": 2,
+        "ram": 2,
+        "storage": 100,
+        "storage_type": "Disk",
+        "bandwidth": 500,
+        "cpanel": "cPanel",
+        "reseller_capability": true,
+        "unlimited_domains": true,
+        "unlimited_subdomains": true,
+        "unlimited_databases": true,
+        "unlimited_ftp_accounts": true,
+        "unlimited_email_accounts": true
+      }
+    },
+    "score": 2.992857142857143,
+    "bonus_points": 0,
+    "ranking_score": 2.992857142857143,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 56.05,
+    "monthly_renewal_price": 93.41
+  },
+  {
+    "rank": 55,
+    "provider_name": "KnownHost",
+    "plan": {
+      "plan_name": "Professional Cloud",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 70.0
+        },
+        {
+          "tenure": 3,
+          "price": 66.5
+        },
+        {
+          "tenure": 6,
+          "price": 63.0
+        },
+        {
+          "tenure": 12,
+          "price": 59.5
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 70.0
+        },
+        {
+          "tenure": 3,
+          "price": 66.5
+        },
+        {
+          "tenure": 6,
+          "price": 63.0
+        },
+        {
+          "tenure": 12,
+          "price": 59.5
+        }
+      ],
+      "features": {
+        "cpu_core": 8,
+        "cpu_type": "KVM cpu_core",
+        "ram": 12,
+        "storage": 220,
+        "storage_type": "NVMe",
+        "bandwidth": 8192,
+        "dedicated_ipv4": 2,
+        "ipv6_subnet": "/64",
+        "cpanel": false,
+        "cpanel_options": [
+          "DirectAdmin",
+          "cPanel/WHM"
+        ],
+        "white_label": true,
+        "balanced_servers": true,
+        "moneyback": 30
+      }
+    },
+    "score": 2.5,
+    "bonus_points": 0,
+    "ranking_score": 2.5,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 59.5,
+    "monthly_renewal_price": 59.5
+  },
+  {
+    "rank": 56,
+    "provider_name": "kualo",
+    "plan": {
+      "plan_name": "Large",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 89.99,
+          "price_eur": 86.99,
+          "price_gbp": 69.99
+        },
+        {
+          "tenure": 12,
+          "price": 76.49,
+          "price_eur": 73.94,
+          "price_gbp": 59.49
+        }
+      ],
+      "renewal_price": null,
+      "features": {
+        "cpu_core": 4,
+        "ram": 8,
+        "storage": 90,
+        "storage_type": "SSD",
+        "bandwidth": 5120,
+        "bandwidth_type": "GB",
+        "dedicated_ip": 1,
+        "cpanel": false,
+        "whm": false,
+        "storage_redundancy": true,
+        "monitoring": "Ping Only"
+      }
+    },
+    "score": 0.07285714285714384,
+    "bonus_points": 0,
+    "ranking_score": 0.07285714285714384,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 76.49,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 57,
+    "provider_name": "FastComet",
+    "plan": {
+      "plan_name": "Cloud 2",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 53.87
+        },
+        {
+          "tenure": 12,
+          "price": 76.95
+        },
+        {
+          "tenure": 24,
+          "price": 76.95
+        },
+        {
+          "tenure": 36,
+          "price": 76.95
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 76.95
+        },
+        {
+          "tenure": 12,
+          "price": 76.95
+        },
+        {
+          "tenure": 24,
+          "price": 76.95
+        },
+        {
+          "tenure": 36,
+          "price": 76.95
+        }
+      ],
+      "features": {
+        "website": true,
+        "cpu_core": 2,
+        "ram": 4,
+        "ram_type": "ECC",
+        "storage": 80,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 4000,
+        "bandwidth_type": "GB",
+        "cpanel": "cPanel/WHM",
+        "dedicated_resources": true,
+        "web_application_firewall": true,
+        "backup": true,
+        "weekly_backups": true,
+        "free_domain_transfer": true,
+        "bash": true,
+        "storage_quota": null,
+        "dedicated_ip": null,
+        "security": true,
+        "free_ssl": true,
+        "cPanel": true
+      }
+    },
+    "score": 0.007142857142856229,
+    "bonus_points": 0,
+    "ranking_score": 0.007142857142856229,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 76.95,
+    "monthly_renewal_price": 76.95
+  },
+  {
+    "rank": 58,
+    "provider_name": "Doteasy",
+    "plan": {
+      "plan_name": "Extreme Cloud",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 92.95,
+          "price_eur": 84.72,
+          "price_gbp": 70.71,
+          "price_inr": 8688.37
+        },
+        {
+          "tenure": 12,
+          "price": 79.68,
+          "price_eur": 72.62,
+          "price_gbp": 60.61,
+          "price_inr": 7447.17
+        },
+        {
+          "tenure": 24,
+          "price": 79.68,
+          "price_eur": 72.62,
+          "price_gbp": 60.61,
+          "price_inr": 7447.17
+        },
+        {
+          "tenure": 36,
+          "price": 92.95,
+          "price_eur": 84.72,
+          "price_gbp": 70.71,
+          "price_inr": 8688.37
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 132.79,
+          "price_eur": 121.03,
+          "price_gbp": 101.01,
+          "price_inr": 12411.95
+        },
+        {
+          "tenure": 12,
+          "price": 132.79,
+          "price_eur": 121.03,
+          "price_gbp": 101.01,
+          "price_inr": 12411.95
+        },
+        {
+          "tenure": 24,
+          "price": 132.79,
+          "price_eur": 121.03,
+          "price_gbp": 101.01,
+          "price_inr": 12411.95
+        },
+        {
+          "tenure": 36,
+          "price": 132.79,
+          "price_eur": 121.03,
+          "price_gbp": 101.01,
+          "price_inr": 12411.95
+        }
+      ],
+      "features": {
+        "cpu_core": 4,
+        "ram": 4,
+        "storage": 200,
+        "storage_type": "Disk",
+        "bandwidth": 1000,
+        "cpanel": "cPanel",
+        "reseller_capability": true,
+        "unlimited_domains": true,
+        "unlimited_subdomains": true,
+        "unlimited_databases": true,
+        "unlimited_ftp_accounts": true,
+        "unlimited_email_accounts": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 79.68,
+    "monthly_renewal_price": 132.79
+  },
+  {
+    "rank": 59,
+    "provider_name": "kualo",
+    "plan": {
+      "plan_name": "Small",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 94.99,
+          "price_eur": 85.99,
+          "price_gbp": 79.99
+        },
+        {
+          "tenure": 12,
+          "price": 80.74,
+          "price_eur": 73.09,
+          "price_gbp": 67.99
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 94.99,
+          "price_eur": 85.99,
+          "price_gbp": 79.99
+        },
+        {
+          "tenure": 12,
+          "price": 80.74,
+          "price_eur": 73.09,
+          "price_gbp": 67.99
+        }
+      ],
+      "features": {
+        "cpu_core": 2,
+        "cpu_processor": "Intel Xeon",
+        "cpu_minimum_frequency_ghz": 2.26,
+        "storage": 40,
+        "storage_type": "SSD",
+        "bandwidth": 5000,
+        "ram": 2,
+        "dedicated_ip": 1,
+        "cPanel": true,
+        "WHM": true,
+        "basic_server_configuration": true,
+        "security_updates": true,
+        "security_patching": true,
+        "monitoring_type": "Full Monitoring",
+        "unlimited_system_administration": true,
+        "cPanel_backups": true,
+        "unlimited_email_aliases": true,
+        "unlimited_email_autoresponders": true,
+        "monthly_billing": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 80.74,
+    "monthly_renewal_price": 80.74
+  },
+  {
+    "rank": 60,
+    "provider_name": "ChemiCloud",
+    "plan": {
+      "plan_name": "Cloud 2",
+      "type": "cloud hosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 41.95
+        },
+        {
+          "tenure": 3,
+          "price": 41.95
+        },
+        {
+          "tenure": 12,
+          "price": 84.95,
+          "free_domain": true
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 92.95
+        },
+        {
+          "tenure": 3,
+          "price": 92.95
+        },
+        {
+          "tenure": 12,
+          "price": 92.95
+        }
+      ],
+      "features": {
+        "website": true,
+        "storage": 160,
+        "bandwidth": 5000,
+        "cpu_core": 4,
+        "ram": 8,
+        "dedicated_ip": true,
+        "cpanel": true,
+        "moneyback": 7,
+        "cPanel": true,
+        "dedicated_ips": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 84.95,
+    "monthly_renewal_price": 92.95
+  },
+  {
+    "rank": 61,
+    "provider_name": "KnownHost",
+    "plan": {
+      "plan_name": "Premium Cloud",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 100.0
+        },
+        {
+          "tenure": 3,
+          "price": 95.0
+        },
+        {
+          "tenure": 6,
+          "price": 90.0
+        },
+        {
+          "tenure": 12,
+          "price": 85.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 100.0
+        },
+        {
+          "tenure": 3,
+          "price": 95.0
+        },
+        {
+          "tenure": 6,
+          "price": 90.0
+        },
+        {
+          "tenure": 12,
+          "price": 85.0
+        }
+      ],
+      "features": {
+        "cpu_core": 10,
+        "cpu_type": "KVM cpu_core",
+        "ram": 16,
+        "storage": 280,
+        "storage_type": "NVMe",
+        "bandwidth": 10240,
+        "dedicated_ipv4": 2,
+        "ipv6_subnet": "/64",
+        "cpanel": false,
+        "cpanel_options": [
+          "DirectAdmin",
+          "cPanel/WHM"
+        ],
+        "white_label": true,
+        "balanced_servers": true,
+        "moneyback": 30
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 85.0,
+    "monthly_renewal_price": 85.0
+  },
+  {
+    "rank": 62,
+    "provider_name": "SiteGround",
+    "plan": {
+      "plan_name": "Jump Start",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 100.0,
+          "price_eur": 80.0,
+          "price_gbp": 60.0
+        },
+        {
+          "tenure": 3,
+          "price": 95.0,
+          "price_eur": 76.0,
+          "price_gbp": 57.0
+        },
+        {
+          "tenure": 6,
+          "price": 90.0,
+          "price_eur": 72.0,
+          "price_gbp": 54.0
+        },
+        {
+          "tenure": 12,
+          "price": 90.0,
+          "price_eur": 72.0,
+          "price_gbp": 54.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 100.0,
+          "price_eur": 80.0,
+          "price_gbp": 60.0
+        },
+        {
+          "tenure": 3,
+          "price": 100.0,
+          "price_eur": 80.0,
+          "price_gbp": 60.0
+        },
+        {
+          "tenure": 6,
+          "price": 100.0,
+          "price_eur": 80.0,
+          "price_gbp": 60.0
+        },
+        {
+          "tenure": 12,
+          "price": 100.0,
+          "price_eur": 80.0,
+          "price_gbp": 60.0
+        }
+      ],
+      "features": {
+        "cpu_core": 4,
+        "cpu_type": "cpu_core Cores",
+        "ram": 8,
+        "storage": 40,
+        "storage_type": "GB SSD",
+        "bandwidth": 5120,
+        "bandwidth_type": "GB",
+        "website": true,
+        "dedicated_resources": true,
+        "free_ssl": true,
+        "free_email": true,
+        "free_cdn": true,
+        "dedicated_ip": true,
+        "backup": true,
+        "client_access": true,
+        "white_label": true,
+        "git": true,
+        "web_application_firewall": true,
+        "money_back_guarantee": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 90.0,
+    "monthly_renewal_price": 100.0
+  },
+  {
+    "rank": 63,
+    "provider_name": "FastComet",
+    "plan": {
+      "plan_name": "Cloud 3",
+      "type": "vpscloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 69.27
+        },
+        {
+          "tenure": 12,
+          "price": 98.95
+        },
+        {
+          "tenure": 24,
+          "price": 98.95
+        },
+        {
+          "tenure": 36,
+          "price": 98.95
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 98.95
+        },
+        {
+          "tenure": 12,
+          "price": 98.95
+        },
+        {
+          "tenure": 24,
+          "price": 98.95
+        },
+        {
+          "tenure": 36,
+          "price": 98.95
+        }
+      ],
+      "features": {
+        "website": true,
+        "cpu_core": 4,
+        "ram": 8,
+        "ram_type": "ECC",
+        "storage": 160,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 5000,
+        "bandwidth_type": "GB",
+        "cpanel": "cPanel/WHM",
+        "dedicated_resources": true,
+        "web_application_firewall": true,
+        "backup": true,
+        "weekly_backups": true,
+        "free_domain_transfer": true,
+        "bash": true,
+        "storage_quota": null,
+        "dedicated_ip": null,
+        "security": true,
+        "free_ssl": true,
+        "cPanel": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 98.95,
+    "monthly_renewal_price": 98.95
+  },
+  {
+    "rank": 64,
+    "provider_name": "Hosting",
+    "plan": {
+      "plan_name": "16GB Cloud Server",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 119.0,
+          "price_eur": 100.0,
+          "price_gbp": 88.58,
+          "price_inr": 11300
+        },
+        {
+          "tenure": 12,
+          "price": 100.0,
+          "price_eur": 83.33,
+          "price_gbp": 74.44,
+          "price_inr": 9416.67
+        },
+        {
+          "tenure": 24,
+          "price": 100.0,
+          "price_eur": 83.33,
+          "price_gbp": 74.44,
+          "price_inr": 9416.67
+        },
+        {
+          "tenure": 36,
+          "price": 100.0,
+          "price_eur": 83.33,
+          "price_gbp": 74.44,
+          "price_inr": 9416.67
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 119.0,
+          "price_eur": 100.0,
+          "price_gbp": 88.58,
+          "price_inr": 11300
+        },
+        {
+          "tenure": 12,
+          "price": 100.0,
+          "price_eur": 83.33,
+          "price_gbp": 74.44,
+          "price_inr": 9416.67
+        },
+        {
+          "tenure": 24,
+          "price": 100.0,
+          "price_eur": 83.33,
+          "price_gbp": 74.44,
+          "price_inr": 9416.67
+        },
+        {
+          "tenure": 36,
+          "price": 100.0,
+          "price_eur": 83.33,
+          "price_gbp": 74.44,
+          "price_inr": 9416.67
+        }
+      ],
+      "features": {
+        "cpu_core": 8,
+        "ram": 16,
+        "storage": 300,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "website": true,
+        "cpu_type": "AMD EPYC",
+        "cpanel": "Hosting Panel",
+        "cdn": true,
+        "unlimited_database_size": true,
+        "dedicated_ip": true,
+        "free_domain": true,
+        "anycast_dns": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 100.0,
+    "monthly_renewal_price": 100.0
+  },
+  {
+    "rank": 65,
+    "provider_name": "kualo",
+    "plan": {
+      "plan_name": "XL",
+      "type": "vps",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 129.99,
+          "price_eur": 125.99,
+          "price_gbp": 99.99
+        },
+        {
+          "tenure": 12,
+          "price": 110.49,
+          "price_eur": 107.09,
+          "price_gbp": 84.99
+        }
+      ],
+      "renewal_price": null,
+      "features": {
+        "cpu_core": 5,
+        "ram": 12,
+        "storage": 130,
+        "storage_type": "SSD",
+        "bandwidth": 5120,
+        "bandwidth_type": "GB",
+        "dedicated_ip": 1,
+        "cpanel": false,
+        "whm": false,
+        "storage_redundancy": true,
+        "monitoring": "Ping Only"
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 110.49,
+    "monthly_renewal_price": null
+  },
+  {
+    "rank": 66,
+    "provider_name": "kualo",
+    "plan": {
+      "plan_name": "Medium",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 149.99,
+          "price_eur": 136.99,
+          "price_gbp": 119.99
+        },
+        {
+          "tenure": 12,
+          "price": 127.49,
+          "price_eur": 116.44,
+          "price_gbp": 101.99
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 149.99,
+          "price_eur": 136.99,
+          "price_gbp": 119.99
+        },
+        {
+          "tenure": 12,
+          "price": 127.49,
+          "price_eur": 116.44,
+          "price_gbp": 101.99
+        }
+      ],
+      "features": {
+        "cpu_core": 2,
+        "cpu_processor": "Intel Xeon",
+        "cpu_minimum_frequency_ghz": 2.26,
+        "storage": 70,
+        "storage_type": "SSD",
+        "bandwidth": 5000,
+        "ram": 4,
+        "dedicated_ip": 1,
+        "cPanel": true,
+        "WHM": true,
+        "basic_server_configuration": true,
+        "security_updates": true,
+        "security_patching": true,
+        "monitoring_type": "Full Monitoring",
+        "unlimited_system_administration": true,
+        "cPanel_backups": true,
+        "unlimited_email_aliases": true,
+        "unlimited_email_autoresponders": true,
+        "monthly_billing": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 127.49,
+    "monthly_renewal_price": 127.49
+  },
+  {
+    "rank": 67,
+    "provider_name": "KnownHost",
+    "plan": {
+      "plan_name": "Extreme Cloud",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 160.0
+        },
+        {
+          "tenure": 3,
+          "price": 152.0
+        },
+        {
+          "tenure": 6,
+          "price": 144.0
+        },
+        {
+          "tenure": 12,
+          "price": 136.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 160.0
+        },
+        {
+          "tenure": 3,
+          "price": 152.0
+        },
+        {
+          "tenure": 6,
+          "price": 144.0
+        },
+        {
+          "tenure": 12,
+          "price": 136.0
+        }
+      ],
+      "features": {
+        "cpu_core": 16,
+        "cpu_type": "KVM cpu_core",
+        "ram": 32,
+        "storage": 400,
+        "storage_type": "NVMe",
+        "bandwidth": 12288,
+        "dedicated_ipv4": 2,
+        "ipv6_subnet": "/64",
+        "cpanel": false,
+        "cpanel_options": [
+          "DirectAdmin",
+          "cPanel/WHM"
+        ],
+        "white_label": true,
+        "balanced_servers": true,
+        "moneyback": 30
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 136.0,
+    "monthly_renewal_price": 136.0
+  },
+  {
+    "rank": 68,
+    "provider_name": "ChemiCloud",
+    "plan": {
+      "plan_name": "Cloud 3",
+      "type": "cloud hosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 105.95
+        },
+        {
+          "tenure": 3,
+          "price": 105.95
+        },
+        {
+          "tenure": 12,
+          "price": 149.95,
+          "free_domain": true
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 164.95
+        },
+        {
+          "tenure": 3,
+          "price": 164.95
+        },
+        {
+          "tenure": 12,
+          "price": 164.95
+        }
+      ],
+      "features": {
+        "website": true,
+        "storage": 320,
+        "storage_type": "NVMe",
+        "bandwidth": 6000,
+        "cpu_core": 6,
+        "ram": 16,
+        "dedicated_ip": true,
+        "cpanel": true,
+        "reseller_panel": true,
+        "free_ssl": true,
+        "white_label": true,
+        "moneyback": 7,
+        "web_server": true,
+        "web_application_firewall": true,
+        "remote_backup": true,
+        "remote_backup_included": false,
+        "remote_backup_monthly_price": 19.95,
+        "webmail": true,
+        "remote_mysql": true,
+        "git": true,
+        "cron_jobs": true,
+        "cPanel": true,
+        "dedicated_ips": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 149.95,
+    "monthly_renewal_price": 164.95
+  },
+  {
+    "rank": 69,
+    "provider_name": "FastComet",
+    "plan": {
+      "plan_name": "Cloud 4",
+      "type": "cloudhosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 107.77
+        },
+        {
+          "tenure": 12,
+          "price": 153.95
+        },
+        {
+          "tenure": 24,
+          "price": 153.95
+        },
+        {
+          "tenure": 36,
+          "price": 153.95
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 153.95
+        },
+        {
+          "tenure": 12,
+          "price": 153.95
+        },
+        {
+          "tenure": 24,
+          "price": 153.95
+        },
+        {
+          "tenure": 36,
+          "price": 153.95
+        }
+      ],
+      "features": {
+        "website": true,
+        "cpu_core": 6,
+        "ram": 16,
+        "ram_type": "ECC",
+        "storage": 320,
+        "storage_type": "NVMe SSD",
+        "bandwidth": 8000,
+        "bandwidth_type": "GB",
+        "cpanel": "cPanel/WHM",
+        "dedicated_resources": true,
+        "web_application_firewall": true,
+        "backup": true,
+        "weekly_backups": true,
+        "free_domain_transfer": true,
+        "bash": true,
+        "storage_quota": null,
+        "dedicated_ip": null,
+        "security": true,
+        "free_ssl": true,
+        "cPanel": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 153.95,
+    "monthly_renewal_price": 153.95
+  },
+  {
+    "rank": 70,
+    "provider_name": "kualo",
+    "plan": {
+      "plan_name": "Large",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 189.99,
+          "price_eur": 174.99,
+          "price_gbp": 149.99
+        },
+        {
+          "tenure": 12,
+          "price": 161.49,
+          "price_eur": 148.74,
+          "price_gbp": 127.49
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 189.99,
+          "price_eur": 174.99,
+          "price_gbp": 149.99
+        },
+        {
+          "tenure": 12,
+          "price": 161.49,
+          "price_eur": 148.74,
+          "price_gbp": 127.49
+        }
+      ],
+      "features": {
+        "ram": 8,
+        "cpu_core": 4,
+        "cpu_processor": "Intel Xeon",
+        "cpu_minimum_frequency_ghz": 2.26,
+        "storage": 90,
+        "storage_type": "SSD",
+        "bandwidth": 5000,
+        "dedicated_ip": 1,
+        "cPanel": true,
+        "WHM": true,
+        "basic_server_configuration": true,
+        "security_updates": true,
+        "security_patching": true,
+        "monitoring_type": "Full Monitoring",
+        "unlimited_system_administration": true,
+        "cPanel_backups": true,
+        "unlimited_email_aliases": true,
+        "unlimited_email_autoresponders": true,
+        "monthly_billing": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 161.49,
+    "monthly_renewal_price": 161.49
+  },
+  {
+    "rank": 71,
+    "provider_name": "SiteGround",
+    "plan": {
+      "plan_name": "Business",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 200.0,
+          "price_eur": 160.0,
+          "price_gbp": 120.0
+        },
+        {
+          "tenure": 3,
+          "price": 190.0,
+          "price_eur": 152.0,
+          "price_gbp": 114.0
+        },
+        {
+          "tenure": 6,
+          "price": 180.0,
+          "price_eur": 144.0,
+          "price_gbp": 108.0
+        },
+        {
+          "tenure": 12,
+          "price": 180.0,
+          "price_eur": 144.0,
+          "price_gbp": 108.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 200.0,
+          "price_eur": 160.0,
+          "price_gbp": 120.0
+        },
+        {
+          "tenure": 3,
+          "price": 200.0,
+          "price_eur": 160.0,
+          "price_gbp": 120.0
+        },
+        {
+          "tenure": 6,
+          "price": 200.0,
+          "price_eur": 160.0,
+          "price_gbp": 120.0
+        },
+        {
+          "tenure": 12,
+          "price": 200.0,
+          "price_eur": 160.0,
+          "price_gbp": 120.0
+        }
+      ],
+      "features": {
+        "cpu_core": 8,
+        "cpu_type": "cpu_core Cores",
+        "ram": 12,
+        "storage": 80,
+        "storage_type": "GB SSD",
+        "bandwidth": 5120,
+        "bandwidth_type": "GB",
+        "website": true,
+        "dedicated_resources": true,
+        "free_ssl": true,
+        "free_email": true,
+        "free_cdn": true,
+        "dedicated_ip": true,
+        "backup": true,
+        "client_access": true,
+        "white_label": true,
+        "git": true,
+        "web_application_firewall": true,
+        "money_back_guarantee": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 180.0,
+    "monthly_renewal_price": 200.0
+  },
+  {
+    "rank": 72,
+    "provider_name": "kualo",
+    "plan": {
+      "plan_name": "XL",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 229.99,
+          "price_eur": 213.99,
+          "price_gbp": 179.99
+        },
+        {
+          "tenure": 12,
+          "price": 195.49,
+          "price_eur": 181.89,
+          "price_gbp": 152.99
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 229.99,
+          "price_eur": 213.99,
+          "price_gbp": 179.99
+        },
+        {
+          "tenure": 12,
+          "price": 195.49,
+          "price_eur": 181.89,
+          "price_gbp": 152.99
+        }
+      ],
+      "features": {
+        "ram": 12,
+        "cpu_core": 5,
+        "cpu_processor": "Intel Xeon",
+        "cpu_minimum_frequency_ghz": 2.26,
+        "storage": 130,
+        "storage_type": "SSD",
+        "bandwidth": 5000,
+        "dedicated_ip": 1,
+        "cPanel": true,
+        "WHM": true,
+        "basic_server_configuration": true,
+        "security_updates": true,
+        "security_patching": true,
+        "monitoring_type": "Full Monitoring",
+        "unlimited_system_administration": true,
+        "cPanel_backups": true,
+        "unlimited_email_aliases": true,
+        "unlimited_email_autoresponders": true,
+        "monthly_billing": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 195.49,
+    "monthly_renewal_price": 195.49
+  },
+  {
+    "rank": 73,
+    "provider_name": "Hosting",
+    "plan": {
+      "plan_name": "32GB Cloud Server",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 239.0,
+          "price_eur": 205.0,
+          "price_gbp": 177.91,
+          "price_inr": 22800.0
+        },
+        {
+          "tenure": 12,
+          "price": 200.0,
+          "price_eur": 170.83,
+          "price_gbp": 148.88,
+          "price_inr": 19000.0
+        },
+        {
+          "tenure": 24,
+          "price": 200.0,
+          "price_eur": 170.83,
+          "price_gbp": 148.88,
+          "price_inr": 19000.0
+        },
+        {
+          "tenure": 36,
+          "price": 200.0,
+          "price_eur": 170.83,
+          "price_gbp": 148.88,
+          "price_inr": 19000.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 239.0,
+          "price_eur": 205.0,
+          "price_gbp": 177.91,
+          "price_inr": 22800.0
+        },
+        {
+          "tenure": 12,
+          "price": 200.0,
+          "price_eur": 170.83,
+          "price_gbp": 148.88,
+          "price_inr": 19000.0
+        },
+        {
+          "tenure": 24,
+          "price": 200.0,
+          "price_eur": 170.83,
+          "price_gbp": 148.88,
+          "price_inr": 19000.0
+        },
+        {
+          "tenure": 36,
+          "price": 200.0,
+          "price_eur": 170.83,
+          "price_gbp": 148.88,
+          "price_inr": 19000.0
+        }
+      ],
+      "features": {
+        "cpu_core": 16,
+        "ram": 32,
+        "storage": 400,
+        "storage_type": "NVMe",
+        "bandwidth": true,
+        "website": true,
+        "cpu_type": "AMD EPYC",
+        "cpanel": "Hosting Panel",
+        "cdn": true,
+        "unlimited_database_size": true,
+        "dedicated_ip": true,
+        "free_domain": true,
+        "anycast_dns": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 200.0,
+    "monthly_renewal_price": 200.0
+  },
+  {
+    "rank": 74,
+    "provider_name": "kualo",
+    "plan": {
+      "plan_name": "XXL",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 289.99,
+          "price_eur": 270.99,
+          "price_gbp": 224.99
+        },
+        {
+          "tenure": 12,
+          "price": 246.49,
+          "price_eur": 230.34,
+          "price_gbp": 191.24
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 289.99,
+          "price_eur": 270.99,
+          "price_gbp": 224.99
+        },
+        {
+          "tenure": 12,
+          "price": 246.49,
+          "price_eur": 230.34,
+          "price_gbp": 191.24
+        }
+      ],
+      "features": {
+        "ram": 16,
+        "cpu_core": 8,
+        "cpu_processor": "Intel Xeon",
+        "cpu_minimum_frequency_ghz": 2.26,
+        "storage": 180,
+        "storage_type": "SSD",
+        "bandwidth": 5000,
+        "dedicated_ip": 1,
+        "cPanel": true,
+        "WHM": true,
+        "basic_server_configuration": true,
+        "security_updates": true,
+        "security_patching": true,
+        "monitoring_type": "Full Monitoring",
+        "unlimited_system_administration": true,
+        "cPanel_backups": true,
+        "unlimited_email_aliases": true,
+        "unlimited_email_autoresponders": true,
+        "monthly_billing": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 246.49,
+    "monthly_renewal_price": 246.49
+  },
+  {
+    "rank": 75,
+    "provider_name": "SiteGround",
+    "plan": {
+      "plan_name": "Business Plus",
+      "type": "cloud",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 300.0,
+          "price_eur": 240.0,
+          "price_gbp": 180.0
+        },
+        {
+          "tenure": 3,
+          "price": 295.0,
+          "price_eur": 228.0,
+          "price_gbp": 171.0
+        },
+        {
+          "tenure": 6,
+          "price": 270.0,
+          "price_eur": 216.0,
+          "price_gbp": 162.0
+        },
+        {
+          "tenure": 12,
+          "price": 270.0,
+          "price_eur": 216.0,
+          "price_gbp": 162.0
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 300.0,
+          "price_eur": 240.0,
+          "price_gbp": 180.0
+        },
+        {
+          "tenure": 3,
+          "price": 300.0,
+          "price_eur": 240.0,
+          "price_gbp": 180.0
+        },
+        {
+          "tenure": 6,
+          "price": 300.0,
+          "price_eur": 240.0,
+          "price_gbp": 180.0
+        },
+        {
+          "tenure": 12,
+          "price": 300.0,
+          "price_eur": 240.0,
+          "price_gbp": 180.0
+        }
+      ],
+      "features": {
+        "cpu_core": 12,
+        "cpu_type": "cpu_core Cores",
+        "ram": 16,
+        "storage": 120,
+        "storage_type": "GB SSD",
+        "bandwidth": 5120,
+        "bandwidth_type": "GB",
+        "website": true,
+        "dedicated_resources": true,
+        "free_ssl": true,
+        "free_email": true,
+        "free_cdn": true,
+        "dedicated_ip": true,
+        "backup": true,
+        "client_access": true,
+        "white_label": true,
+        "git": true,
+        "web_application_firewall": true,
+        "money_back_guarantee": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 270.0,
+    "monthly_renewal_price": 300.0
+  },
+  {
+    "rank": 76,
+    "provider_name": "ChemiCloud",
+    "plan": {
+      "plan_name": "Cloud 4",
+      "type": "cloud hosting",
+      "prices": [
+        {
+          "tenure": 1,
+          "price": 194.95
+        },
+        {
+          "tenure": 3,
+          "price": 194.95
+        },
+        {
+          "tenure": 12,
+          "price": 274.95,
+          "free_domain": true
+        }
+      ],
+      "renewal_price": [
+        {
+          "tenure": 1,
+          "price": 299.95
+        },
+        {
+          "tenure": 3,
+          "price": 299.95
+        },
+        {
+          "tenure": 12,
+          "price": 299.95
+        }
+      ],
+      "features": {
+        "website": true,
+        "storage": 640,
+        "storage_type": "NVMe",
+        "bandwidth": 7000,
+        "cpu_core": 8,
+        "ram": 32,
+        "dedicated_ip": true,
+        "cpanel": true,
+        "reseller_panel": true,
+        "free_ssl": true,
+        "white_label": true,
+        "moneyback": 7,
+        "web_server": true,
+        "web_application_firewall": true,
+        "remote_backup": true,
+        "remote_backup_included": false,
+        "remote_backup_monthly_price": 24.95,
+        "webmail": true,
+        "remote_mysql": true,
+        "git": true,
+        "cron_jobs": true,
+        "cPanel": true,
+        "dedicated_ips": true
+      }
+    },
+    "score": 0.0,
+    "bonus_points": 0,
+    "ranking_score": 0.0,
+    "tenure": 12,
+    "currency": "usd",
+    "monthly_price": 274.95,
+    "monthly_renewal_price": 299.95
+  }
+]

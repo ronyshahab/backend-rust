@@ -1,0 +1,786 @@
+  [
+    {
+      "provider": "Liquid Web",
+      "plans": [
+        {
+          "plan_name": "Intel Xeon E-2134",
+          "type": "dedicated_server",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 163.25
+            },
+            {
+              "tenure": 12,
+              "price": 146.93
+            },
+            {
+              "tenure": 24,
+              "price": 138.76
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 163.25
+            },
+            {
+              "tenure": 12,
+              "price": 163.25
+            },
+            {
+              "tenure": 24,
+              "price": 163.25
+            }
+          ],
+          "features": {
+            "cpu_model": "Intel Xeon E-2134",
+            "cpu_core": 4,
+            "cpu_base_frequency_ghz": 3.5,
+            "ram": 12,
+            "storage": 383,
+            "storage_type": "SSD",
+            "bandwidth": 10000,
+            "website": true,
+            "cpanel": true,
+            "dedicated_ip": true,
+            "remote_management": true
+          }
+        },
+        {
+          "plan_name": "Intel Xeon E-2246G",
+          "type": "dedicated_server",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 232.0
+            },
+            {
+              "tenure": 12,
+              "price": 208.8
+            },
+            {
+              "tenure": 24,
+              "price": 197.2
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 232.0
+            },
+            {
+              "tenure": 12,
+              "price": 232.0
+            },
+            {
+              "tenure": 24,
+              "price": 232.0
+            }
+          ],
+          "features": {
+            "cpu_model": "Intel Xeon E-2246G",
+            "cpu_core": 6,
+            "cpu_base_frequency_ghz": 3.6,
+            "ram": 32,
+            "storage": 792,
+            "storage_type": "SSD",
+            "bandwidth": 10000,
+            "website": true,
+            "cpanel": true,
+            "dedicated_ip": true,
+            "remote_management": true
+          }
+        },
+        {
+          "plan_name": "Intel Xeon 6226R Single",
+          "type": "dedicated_server",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 503.5
+            },
+            {
+              "tenure": 12,
+              "price": 453.15
+            },
+            {
+              "tenure": 24,
+              "price": 427.98
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 503.5
+            },
+            {
+              "tenure": 12,
+              "price": 503.5
+            },
+            {
+              "tenure": 24,
+              "price": 503.5
+            }
+          ],
+          "features": {
+            "cpu_model": "Intel Xeon 6226R",
+            "cpu_count": 1,
+            "cpu_core": 16,
+            "cpu_base_frequency_ghz": 2.9,
+            "ram": 64,
+            "storage": 1700,
+            "storage_type": "SSD",
+            "bandwidth": 10000,
+            "website": true,
+            "cpanel": true,
+            "dedicated_ip": true,
+            "remote_management": true
+          }
+        },
+        {
+          "plan_name": "Intel Xeon 6226R Dual",
+          "type": "dedicated_server",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 622.25
+            },
+            {
+              "tenure": 12,
+              "price": 560.03
+            },
+            {
+              "tenure": 24,
+              "price": 528.91
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 622.25
+            },
+            {
+              "tenure": 12,
+              "price": 622.25
+            },
+            {
+              "tenure": 24,
+              "price": 622.25
+            }
+          ],
+          "features": {
+            "cpu_model": "Intel Xeon 6226R",
+            "cpu_count": 2,
+            "cpu_core": 32,
+            "cpu_base_frequency_ghz": 2.9,
+            "ram": 128,
+            "storage": 3200,
+            "storage_type": "SSD",
+            "bandwidth": 10000,
+            "website": true,
+            "cpanel": true,
+            "dedicated_ip": true,
+            "remote_management": true
+          }
+        }
+      ]
+    },
+    {
+      "provider_name": "Stablepoint",
+      "plans": [
+        {
+          "plan_name": "4GB Optimised",
+          "type": "dedicated_server",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 34.5,
+              "price_eur": 29.5,
+              "price_gbp": 25.5,
+              "price_inr": 3290.12
+            },
+            {
+              "tenure": 12,
+              "price": 28.75,
+              "price_eur": 24.58,
+              "price_gbp": 21.25,
+              "price_inr": 2741.77
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 69.0,
+              "price_eur": 59.0,
+              "price_gbp": 51.0,
+              "price_inr": 6580.24
+            },
+            {
+              "tenure": 12,
+              "price": 57.5,
+              "price_eur": 49.17,
+              "price_gbp": 42.5,
+              "price_inr": 5483.53
+            }
+          ],
+          "features": {
+            "cpu_core": 2,
+            "ram": 4,
+            "storage": 100,
+            "cpanel": "cPanel",
+            "backup": true,
+            "ssl": "Free Let's Encrypt",
+            "bandwidth": true
+          }
+        },
+        {
+          "plan_name": "8GB Optimised",
+          "type": "dedicated_server",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 54.5,
+              "price_eur": 47.5,
+              "price_gbp": 39.5,
+              "price_inr": 5096.46
+            },
+            {
+              "tenure": 12,
+              "price": 45.42,
+              "price_eur": 39.58,
+              "price_gbp": 32.92,
+              "price_inr": 4247.05
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 109.0,
+              "price_eur": 95.0,
+              "price_gbp": 79.0,
+              "price_inr": 10192.92
+            },
+            {
+              "tenure": 12,
+              "price": 90.83,
+              "price_eur": 79.17,
+              "price_gbp": 65.83,
+              "price_inr": 8494.1
+            }
+          ],
+          "features": {
+            "cpu_core": 4,
+            "ram": 8,
+            "storage": 150,
+            "cpanel": "cPanel",
+            "backup": true,
+            "ssl": "Free Let's Encrypt",
+            "bandwidth": true
+          }
+        },
+        {
+          "plan_name": "16GB Optimised",
+          "type": "dedicated_server",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 84.5,
+              "price_eur": 74.5,
+              "price_gbp": 64.5,
+              "price_inr": 8322.07
+            },
+            {
+              "tenure": 12,
+              "price": 70.42,
+              "price_eur": 62.08,
+              "price_gbp": 53.75,
+              "price_inr": 6935.06
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 169.0,
+              "price_eur": 149.0,
+              "price_gbp": 129.0,
+              "price_inr": 16644.14
+            },
+            {
+              "tenure": 12,
+              "price": 140.83,
+              "price_eur": 124.17,
+              "price_gbp": 107.5,
+              "price_inr": 13870.12
+            }
+          ],
+          "features": {
+            "cpu_core": 8,
+            "ram": 16,
+            "storage": 300,
+            "cpanel": "cPanel",
+            "backup": true,
+            "ssl": "Free Let's Encrypt",
+            "bandwidth": true
+          }
+        },
+        {
+          "plan_name": "32GB Optimised",
+          "type": "dedicated_server",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 139.5,
+              "price_eur": 119.5,
+              "price_gbp": 104.5,
+              "price_inr": 13483.05
+            },
+            {
+              "tenure": 12,
+              "price": 116.25,
+              "price_eur": 99.58,
+              "price_gbp": 87.08,
+              "price_inr": 11235.87
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 279.0,
+              "price_eur": 239.0,
+              "price_gbp": 209.0,
+              "price_inr": 26966.06
+            },
+            {
+              "tenure": 12,
+              "price": 232.5,
+              "price_eur": 199.17,
+              "price_gbp": 174.17,
+              "price_inr": 22471.74
+            }
+          ],
+          "features": {
+            "cpu_core": 16,
+            "ram": 32,
+            "storage": 400,
+            "cpanel": "cPanel",
+            "backup": true,
+            "ssl": "Free Let's Encrypt",
+            "bandwidth": true
+          }
+        },
+        {
+          "plan_name": "64GB Optimised",
+          "type": "dedicated_server",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 249.5,
+              "price_eur": 224.5,
+              "price_gbp": 194.5,
+              "price_inr": 25095.23
+            },
+            {
+              "tenure": 12,
+              "price": 207.92,
+              "price_eur": 187.08,
+              "price_gbp": 162.08,
+              "price_inr": 20912.69
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 499.0,
+              "price_eur": 449.0,
+              "price_gbp": 389.0,
+              "price_inr": 50190.46
+            },
+            {
+              "tenure": 12,
+              "price": 415.83,
+              "price_eur": 374.17,
+              "price_gbp": 324.17,
+              "price_inr": 41825.39
+            }
+          ],
+          "features": {
+            "cpu_core": 24,
+            "ram": 64,
+            "storage": 800,
+            "cpanel": "cPanel",
+            "backup": true,
+            "ssl": "Free Let's Encrypt",
+            "bandwidth": true
+          }
+        },
+        {
+          "plan_name": "128GB Optimised",
+          "type": "dedicated_server",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 549.5,
+              "price_eur": 474.5,
+              "price_gbp": 409.5,
+              "price_inr": 52835.47
+            },
+            {
+              "tenure": 12,
+              "price": 457.92,
+              "price_eur": 395.42,
+              "price_gbp": 341.25,
+              "price_inr": 44029.55
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 1099.0,
+              "price_eur": 949.0,
+              "price_gbp": 819.0,
+              "price_inr": 105670.93
+            },
+            {
+              "tenure": 12,
+              "price": 915.83,
+              "price_eur": 790.83,
+              "price_gbp": 682.5,
+              "price_inr": 88059.11
+            }
+          ],
+          "features": {
+            "cpu_core": 32,
+            "ram": 128,
+            "storage": 1200,
+            "cpanel": "cPanel",
+            "backup": true,
+            "ssl": "Free Let's Encrypt",
+            "bandwidth": true
+          }
+        },
+        {
+          "plan_name": "160GB Optimised",
+          "type": "dedicated_server",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 699.5,
+              "price_eur": 599.5,
+              "price_gbp": 519.5,
+              "price_inr": 67028.14
+            },
+            {
+              "tenure": 12,
+              "price": 582.92,
+              "price_eur": 499.58,
+              "price_gbp": 432.92,
+              "price_inr": 55856.78
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 1399.0,
+              "price_eur": 1199.0,
+              "price_gbp": 1039.0,
+              "price_inr": 134056.28
+            },
+            {
+              "tenure": 12,
+              "price": 1165.83,
+              "price_eur": 999.17,
+              "price_gbp": 865.83,
+              "price_inr": 111713.57
+            }
+          ],
+          "features": {
+            "cpu_core": 48,
+            "ram": 160,
+            "storage": 1400,
+            "cpanel": "cPanel",
+            "backup": true,
+            "ssl": "Free Let's Encrypt",
+            "bandwidth": true
+          }
+        },
+        {
+          "plan_name": "256GB Optimised",
+          "type": "dedicated_server",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price": 1099.5,
+              "price_eur": 949.5,
+              "price_gbp": 799.5,
+              "price_inr": 103154.96
+            },
+            {
+              "tenure": 12,
+              "price": 916.25,
+              "price_eur": 791.25,
+              "price_gbp": 666.25,
+              "price_inr": 85962.46
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price": 2199.0,
+              "price_eur": 1899.0,
+              "price_gbp": 1599.0,
+              "price_inr": 206309.91
+            },
+            {
+              "tenure": 12,
+              "price": 1832.5,
+              "price_eur": 1582.5,
+              "price_gbp": 1332.5,
+              "price_inr": 171924.92
+            }
+          ],
+          "features": {
+            "cpu_core": 64,
+            "ram": 256,
+            "storage": 2000,
+            "cpanel": "cPanel",
+            "backup": true,
+            "ssl": "Free Let's Encrypt",
+            "bandwidth": true
+          }
+        }
+      ]
+    },
+    {
+      "provider_name": "VHosting Solutions",
+      "plans": [
+        {
+          "plan_name": "Managed P2.0",
+          "type": "dedicated_server",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_eur": 289
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_eur": 289
+            }
+          ],
+          "features": {
+            "cpu_core": 6,
+            "cpu_threads": 12,
+            "cpu_frequency_ghz": 4.7,
+            "ram": 64,
+            "ram_type": "DDR5 ECC",
+            "storage": 2000,
+            "traffic": true,
+            "dedicated_ipv4": 1,
+            "ipv6_subnet": "/64 configurable",
+            "cpanel": "Plesk included or optional"
+          }
+        },
+        {
+          "plan_name": "Managed P2.1",
+          "type": "dedicated_server",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_eur": 379
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_eur": 379
+            }
+          ],
+          "features": {
+            "cpu_core": 12,
+            "cpu_threads": 24,
+            "cpu_frequency_ghz": 4.4,
+            "ram": 128,
+            "ram_type": "DDR5 ECC",
+            "storage": 2000,
+            "traffic": true,
+            "dedicated_ipv4": 1,
+            "ipv6_subnet": "/64 configurable",
+            "cpanel": "Plesk included or optional"
+          }
+        },
+        {
+          "plan_name": "Managed P3.0",
+          "type": "dedicated_server",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_eur": 209
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_eur": 209
+            }
+          ],
+          "features": {
+            "cpu_core": 6,
+            "cpu_threads": 12,
+            "cpu_frequency_ghz": 4.0,
+            "ram": 64,
+            "ram_type": "DDR4 ECC",
+            "storage": 2000,
+            "storage_options": "2x1TB or 2x2TB NVMe SSD",
+            "traffic": true,
+            "dedicated_ipv4": 1,
+            "ipv6_subnet": "/64 configurable",
+            "cpanel": "Plesk included or optional"
+          }
+        },
+        {
+          "plan_name": "Managed P4.0",
+          "type": "dedicated_server",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_eur": 342
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_eur": 342
+            }
+          ],
+          "features": {
+            "cpu_core": 16,
+            "cpu_threads": 32,
+            "cpu_frequency_ghz": 2.8,
+            "ram": 128,
+            "ram_type": "DDR4 ECC",
+            "storage": 4000,
+            "traffic": true,
+            "dedicated_ipv4": 1,
+            "ipv6_subnet": "/64 configurable",
+            "cpanel": "Plesk included or optional"
+          }
+        },
+        {
+          "plan_name": "Managed P5.0",
+          "type": "dedicated_server",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_eur": 442
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_eur": 442
+            }
+          ],
+          "features": {
+            "cpu_core": 32,
+            "cpu_threads": 64,
+            "cpu_frequency_ghz": 2.8,
+            "ram": 256,
+            "ram_type": "DDR4 ECC",
+            "storage": 4000,
+            "traffic": true,
+            "dedicated_ipv4": 1,
+            "ipv6_subnet": "/64 configurable",
+            "cpanel": "Plesk included or optional"
+          }
+        },
+        {
+          "plan_name": "Managed L1.0",
+          "type": "dedicated_server",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_eur": 139
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_eur": 139
+            }
+          ],
+          "features": {
+            "cpu_core": 6,
+            "cpu_threads": 12,
+            "cpu_frequency_ghz": 3.7,
+            "ram": 64,
+            "ram_type": "DDR4 ECC",
+            "storage": 2000,
+            "traffic": true,
+            "dedicated_ipv4": 1,
+            "ipv6_subnet": "/64 configurable",
+            "cpanel": "Plesk included or optional"
+          }
+        },
+        {
+          "plan_name": "Managed L1.1",
+          "type": "dedicated_server",
+          "management_type": "managed",
+          "operating_system_family": "Linux",
+          "prices": [
+            {
+              "tenure": 1,
+              "price_eur": 209
+            }
+          ],
+          "renewal_price": [
+            {
+              "tenure": 1,
+              "price_eur": 209
+            }
+          ],
+          "features": {
+            "cpu_core": 12,
+            "cpu_threads": 24,
+            "cpu_frequency_ghz": 3.7,
+            "ram": 128,
+            "ram_type": "DDR4 ECC",
+            "storage": 2000,
+            "traffic": true,
+            "dedicated_ipv4": 1,
+            "ipv6_subnet": "/64 configurable",
+            "cpanel": "Plesk included or optional"
+          }
+        }
+      ]
+    }
+  ]

@@ -1,0 +1,246 @@
+MochaHost
+    - Soho
+    - Business
+    - Mocha
+    - Ultimate
+
+NameCheap
+    - Stellar
+    - Stellar Plus
+    - Stellar Business
+
+StableHost
+    - Mini
+    - Starter
+    - Pro
+    - Platinum
+
+HostArmada
+    - Start Dock
+    - Web Warp
+    - Speed Reaper
+
+Hostinger
+    - Single
+    - Premium
+    - True
+    - Cloud Startup
+
+ChemiCloud
+    - Starter
+    - Pro
+    - Turbo
+
+FastComet
+    - Starter
+    - Essential
+    - Plus
+    - Extra
+
+HostPapa
+    - Essentials
+    - Growth
+    - Premium
+    - Elite
+
+DreamHost
+    - Launch
+    - Growth
+    - Scale
+
+TMDHosting
+    - Starter
+    - Business
+    - Enterprise
+    - Starter
+    - Business
+    - Enterprise
+
+Verpex
+    - Bronze
+    - Silver
+    - Gold
+
+ScalaHosting
+    - Mini
+    - Start
+    - Advanced
+
+InterServer
+    - Standard Web Hosting
+    - Boost 2
+    - Boost 4
+    - Boost X
+
+IONOS
+    - Essential
+    - Starter
+    - Plus
+    - Ultimate
+
+SiteGround
+    - StartUp
+    - GrowBig
+    - GoGeek
+
+GreenGeeks
+    - Lite
+    - Pro
+    - Premium
+
+Hosting
+    - Starter
+    - Pro
+    - Max
+
+NameHero
+    - Starter Cloud
+    - Plus Cloud
+    - Turbo Cloud
+    - Business Cloud
+
+KnownHost
+    - Basic
+    - Standard
+    - Professional
+    - Premium
+
+Kualo
+    - Solo
+    - Startup
+    - Performance
+    - Performance Plus
+    - Performance Pro
+    - Performance Max
+
+krystal
+    - Amethyst
+    - Ruby
+    - Emerald
+    - Sapphire
+    - Diamond
+    - Tanzanite
+
+20i hosting
+    - Startup
+    - Plan 1
+    - Plan 2
+    - Plan 3
+    - Plan 4
+    - Plan 5
+
+eukhost
+    - Basic
+    - Intermediate
+    - Advanced
+
+webhosting uk
+    - Launch
+    - Business
+    - Pro
+    - Scale
+
+fasthosts
+    - Start
+    - Grow
+    - Scale
+    - Pro
+
+Heart Internet
+    - Plus
+    - Advanced
+    - Elite
+    - Agency
+
+SpidyHost
+    - Baby
+    - Younger
+    - Hero
+
+Big Rock
+    - Standard
+    - Business
+    - Pro
+    - Ultimate
+
+Ceohost
+    - Starter
+    - Growth
+    - Professional
+    - Business
+    - Ultimate
+
+GoDaddy
+    - Starter
+    - Economy
+    - Deluxe
+    - Ultimate
+
+Unlimited Web Hosting UK
+    - Solo Hosting
+    - Standard Hosting
+    - Premium Hosting
+
+Hostingial
+    - Starter
+    - Plus
+    - Deluxe
+    - Ultimate
+
+Hostycare
+    - Basic
+    - Starter
+    - Business
+    - Enterprise
+
+Webcentral
+    - Starter
+    - Plus
+    - Pro
+    - Max
+
+Stablepoint
+    - Go Web Package
+    - Starter Web Hosting
+    - Medium Web Hosting
+    - Advanced Web Hosting
+
+HostKoala
+    - Medium Plan
+    - Premium Plan
+    - Enterprise Plan
+
+Host.co.in
+    - L-Nano
+    - L-Mega
+    - L-Giga
+
+MilesWeb
+    - Starter
+    - Premium
+    - True
+    - Cloud Startup
+
+HostingRaja
+    - Silver
+    - Gold
+    - True
+
+Cloudexter
+    - Single
+    - Launch
+    - Thrive
+    - Elevate
+
+Doteasy
+    - Starter
+    - Plus
+    - Pro
+    - Max
+
+Zomro
+    - Affordable
+    - Favourable
+    - Optimal
+    - Corporate
+

@@ -1,317 +1,190 @@
-following important feature are :-
+remove unnecessary feature later for optimization
 
-ram / RAM Ram 
-website
-storage / 
-backup
-cdn 
-cpu
+
+
+type: "webhosting" / "wordpress" / windowsvps / linuxvps / dedicatedwindows / dedicatedlinux / cloud /reseller
+
+
+
+commmon parameter : 
+
+ram 
+storage
+cpu_core
+price 
+currency : usd , inr , eur, gbp
+renewal_price
+traffic
+priority: 
+    cost
+    easy to use
+    fast
+    support
+    future growth
+
+include domain: yes / no 
+
+what frustrate you most:
+    slow website
+    high renewal cost
+    poor customer support
+    frequen downtime
+    security concern
+    limited resources
+    difficult to use
+
+do you use cdn:
+    cloudfare
+    cdn
+    no 
+    not sure
+
+experience in website:
+            naive
+            beginer
+            intermediate
+            developer
+
+how will you managed backups:
+manually
+automatic monthly
+automatic weekly 
+autamatic biweekly
+autmatic daily
+
+
+** webhosting **
+
+
+goal: learn 
+        start blog
+        buisness website    
+        researching
+        comparing
+        curious
+
+experience in website:
+            0
+            1
+            few
+            developer
+
+topics:
+    web hosting
+    wordpress
+
+
+
+
+
+websites
+bandwidth
+security
+backups
+control_panel
 cpanel
+free_domain
+free_ssl
+ssl
+
+
+*cloud hosting*
+website
+free_ssl
+storage
+bandwidth
+cpu_core
+ram
+moneyback
+control_panel
+dedicated_ip
+cron_jobs
+free_domain
+ip_addresses
+git
+backup
+
+
+*dedicated linux server*
+cpu_core
+ram
+storage
+bandwidth
+website
+dedicated_ip,
+cpanel
+control_panel
+ssl
+type: managed/ unmanaged
+
+"dedicated window server*
+cpu_core
+ram
+storage
+bandwidth
+dedicated_ip
+
+
+
+*linux vps server*
+cpu_core
+ram
+storage
+dedicated_ip
+bandwidth
+moneyback
+control_panel
+backup  
+type: managed/ unmanaged
+
+*windows vps server*
+cpu_core
+ram
+storage
+bandwidth
+dedicated_ip
+control_panel
+backup
+
+*reseller hosting*
+ram
+storage
+cpu_core
+backup
+bandwidth
+websites
+ssl
+free_ssl
+free_domain
+cpanel_accounts
+
+
+*webhosting*
+ram
+storage
+cpu_core
+website
+bandwidth
+backup
+free_domain
+dedicated_ip
+control_panel
+cdn
+ssl
+
+*wordpress*
+ram
+storage
+cpu_core
+website
+backup
+bandwidth
+control_panel
+cdn
+ssl
+free_domain
+monthly_visit
 
 
 
-//also handle the true values keys 
-like set :-
-            "5 MariaDB Databases": true,
-            to:
-            MariaDb : 5 
-
-            100GB SSD Space
-            to 
-            storage : 100gb
-
-
-
-requirements:-
-questions:- 
-    types:- wordpress, ecommerce, blog, website, web_apps
-    experience:- newbie, handson, experience
-    traffic:- 5k, 20k, 50k, 100k
-    location:- eurpian, north american, south american, asian, soutasain, oceania
-    budget:- $3, $5, etc
-    priority:- ease of use, high performance, 
-    tenure:- 1, 12, 48, etc
-
-
-
-
-common requirements:- free_domain, free_ssl, backups, cdn, email_accounts, websites, web_apps, ai_tools, price, inodes
-
-e-commerce:-  ram             cpu            storage
-    20k         2                2              30
-    50k         4               3                40
-    100k        6               4                50
-    
-
-blog/websites:-         ram             cpu            storage
-    20k         1               1              10
-    50k         1               1                15
-    100k        2               2                20
-
-
-wordpress:-     ram             cpu            storage
-    20k         1               1              10
-    50k         2               2                15
-    100k        3               3                20
-
-
-
-let req = r#"{
-        "types": "wordpress",
-        "experience": "newbie",
-        "traffic": "50k",
-        "location": "european",
-        "budget": "$4",
-        "priority": "high performance",
-        "tenure": 12
-    }"#;
-
-
-
-
-
-
-
-
-fix the prices features for the plans, TMDHosting, Verpex, Fastcomet, Hostinger, NameCheap, StableHost, hostpapa, mochahost
-
-issues:
-hostpapa and hostinger has prices in rupees which is not currently supported
-tmdhosting tenure is just for 2 months and is not normalized
-fastcomet and StableHost doesn't have tenure
-verpex and mochahost price hasn't been extracted
-namecheap prices are nested and not normalized
-
-
-
-the pickprice, is depeneded on tenure, that shouldn't be the case
-
-
-
-
-
-
-
-
-
-previous main functions:-
-
-
-#[tokio::main]
-async fn main() -> Result<(), Box<dyn Error>> {
-    // let contents =
-    //     tokio::fs::read_to_string("src/json/target.json").await?;
-
-    // let providers: Vec<Providers> = serde_json::from_str(&contents)?;
-
-    // let playwright = Playwright::launch().await?;
-    // let browser = playwright.firefox().launch().await?;
-
-    // let mut tasks = JoinSet::new();
-
-    // // Create a separate page and task for each provider.
-    // for provider in providers {
-    //     println!("Starting provider: {}", provider.provider);
-
-    //     let page = browser.new_page().await?;
-
-    //     let provider_name = provider.provider;
-    //     let url = provider.url;
-
-    //     tasks.spawn(async move {
-    //         let result = scrape_provider(
-    //             page,
-    //             provider_name.clone(),
-    //             url,
-    //         )
-    //         .await;
-
-    //         (provider_name, result)
-    //     });
-    // }
-
-    // let mut all_plans: Vec<Value> = Vec::new();
-
-    // // Collect results as each provider finishes.
-    // while let Some(result) = tasks.join_next().await {
-    //     match result {
-    //         Ok((provider_name, Ok(provider_result))) => {
-    //             println!("Finished: {}", provider_name);
-    //             all_plans.push(provider_result);
-    //         }
-    //         Ok((provider_name, Err(error))) => {
-    //             eprintln!("Failed to scrape {}: {}", provider_name, error);
-    //         }
-    //         Err(error) => {
-    //             eprintln!("Provider task failed: {}", error);
-    //         }
-    //     }
-    // }
-
-    // browser.close().await?;
-
-    let json_data = serde_json::to_string_pretty(&all_plans)?;
-
-    tokio::fs::write(
-        "src/json/output.json",
-        json_data,
-    )
-    .await?;
-
-    println!("All providers processed.");
-
-    println!("Starting data preprocessing...");
-
-    data_preprocessing::preprocess_data()?;
-
-    println!("Data preprocessing completed.");
-
-
-    let app = Router::new()
-        .route("/api/plans", get(get_plans))
-        .route("/api/recommendations", post(recommend))
-        .layer(
-            CorsLayer::new()
-                .allow_origin("http://localhost:5173".parse::<axum::http::HeaderValue>().unwrap())
-                .allow_methods([Method::GET, Method::POST])
-                .allow_headers([axum::http::header::CONTENT_TYPE]),
-        );
-
-    let listener = tokio::net::TcpListener::bind("127.0.0.1:3000")
-        .await
-        .unwrap();
-
-    println!("API running at http://127.0.0.1:3000");
-
-    axum::serve(listener, app).await.unwrap();
-
-    Ok(())
-}
-
-
-
-async fn scrape_provider(
-    page: Page,
-    provider_name: String,
-    url: String,
-) -> Result<Value, String> {
-    page.goto(&url, None)
-        .await
-        .map_err(|e| e.to_string())?;
-
-    let plans = match provider_name.to_lowercase().as_str() {
-        "hostinger" => {
-            scraper::hostinger::extract(&page)
-                .await
-                .map_err(|e| e.to_string())?
-        }
-        "namecheap" => {
-            scraper::name_cheap::extract(&page)
-                .await
-                .map_err(|e| e.to_string())?
-        }
-        "chemicloud" => {
-                    let field_mapping: HashMap<String, String> = HashMap::from([
-            ("plan_name".to_string(), ".package__body > .package__title".to_string()),
-            ("price".to_string(), ".package__body".to_string()),
-            ("old_price".to_string(), ".pricing__old".to_string()),
-            ("renewal_price".to_string(), ".h-pricing-card__renewal-price".to_string()),
-            ("features".to_string(), ".plan__column.plan__body.plan__cell".to_string()),
-            ("storage".to_string(), ".h-compare-table-data__feature".to_string()),
-        ]);
-
-        scraper::chemi_cloud::extract(&page, &field_mapping)
-            .await
-            .map_err(|e| e.to_string())?
-                }
-
-        
-        "dreamhost" => {
-            scraper::dream_host::extract(&page)
-                .await
-                .map_err(|e| e.to_string())?
-        }
-        "fastcomet" => {
-            let field_mapping: HashMap<String, String> = HashMap::from([
-            ("plan_name".to_string(), ".plan-header .plan-title".to_string()),
-            ("price".to_string(), ".plan-price-box strong".to_string()),
-            ("renewal_price".to_string(), ".plan-price-box p span".to_string()),
-            ("features".to_string(), "tbody".to_string()),
-        ]);
-
-        scraper::fast_comet::extract(&page, &field_mapping)
-            .await
-            .map_err(|e| e.to_string())?
-                }
-        "hostarmada" => {
-            let field_mapping: HashMap<String, String> = HashMap::from([
-    ("plan_name".to_string(), ".cart-hosting .header h4".to_string()),
-    ("price".to_string(), ".promo-pricing".to_string()),
-    ("features".to_string(), ".wh-plan-features".to_string()),
-]);
-
-            scraper::host_armada::extract(&page, &field_mapping)
-                .await
-                .map_err(|e| e.to_string())?
-        }
-        "hostpapa" => {
-            scraper::host_papa::extract(&page)
-                .await
-                .map_err(|e| e.to_string())?
-        }
-        "interserver" => {
-            scraper::interserver::extract(&page)
-                .await
-                .map_err(|e| e.to_string())?
-        }
-        // "namehero" => {
-        //     scraper::name_hero::extract(&page)
-        //         .await
-        //         .map_err(|e| e.to_string())?
-        // }
-        "scalahosting" => {
-            scraper::scala_host::extract(&page)
-                .await
-                .map_err(|e| e.to_string())?
-        }
-        "mochahost" => {
-            scraper::mochahost::extract(&page)
-                .await
-                .map_err(|e| e.to_string())?
-        }
-        "stablehost" => {
-    let field_mapping: HashMap<String, String> = HashMap::from([
-    ("plan_name".to_string(), ".package-head h4".to_string()),
-    ("price".to_string(), ".orignal-price strong".to_string()),
-    ("old_price".to_string(), ".off-plan-price".to_string()),
-    ("renewal_price".to_string(), ".plan-price-box p span".to_string()),
-    ("features".to_string(), ".large-only".to_string()),
-]);
-
-    scraper::stable_host::extract(&page, &field_mapping)
-        .await
-        .map_err(|e| e.to_string())?
-}
-        "tmdhosting" => {
-            scraper::tmd::extract(&page)
-                .await
-                .map_err(|e| e.to_string())?
-        }
-        "verpex" => {
-            scraper::verpex::extract(&page)
-                .await
-                .map_err(|e| e.to_string())?
-        }
-        _ => {
-            return Err(format!(
-                "No extractor implemented for {}",
-                provider_name
-            ));
-        }
-    };
-
-    Ok(json!({
-        "provider_name": provider_name,
-        "plans": plans
-    }))
-}
+priority cost tha but overkill product recommend hua
